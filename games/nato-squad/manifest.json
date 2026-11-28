@@ -1,6 +1,10 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "files": [
+    {
+      "path": "games/nato-squad/emote-moods.json",
+      "sha": "05bb1a186bb708ef5e8f00c9e032d57a13481516"
+    },
     {
       "path": "games/nato-squad/stickers.json",
       "sha": "3cd180dc530336e7b2f0489d3d980b5aaca9b7d4"
@@ -15,7 +19,7 @@
     },
     {
       "path": "games/nato-squad/sets/modern-era.json",
-      "sha": "8e6d27173a3f54b9bfab1651a6c6521d44c865a8"
+      "sha": "3803047776ecc7772cf4073b882dce1ec8ab430c"
     },
     {
       "path": "games/nato-squad/sets/world-war-2.json",
