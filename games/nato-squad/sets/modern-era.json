@@ -567,7 +567,7 @@
     "fireInterval": 0.12,
     "hull": 144,
     "speed": 8.4,
-    "regen": 6.0
+    "regen": 6.0, "stealth": 5
    },
    "colors": {
     "body": "#8F9AA6",
@@ -588,7 +588,7 @@
     "fireInterval": 0.114,
     "hull": 165,
     "speed": 8.6,
-    "regen": 6.9
+    "regen": 6.9, "stealth": 7
    },
    "colors": {
     "body": "#7E8A96",
@@ -609,7 +609,7 @@
     "fireInterval": 0.15,
     "hull": 169,
     "speed": 7.6,
-    "regen": 7.0
+    "regen": 7.0, "stealth": 6
    },
    "colors": {
     "body": "#8C96A0",
@@ -630,7 +630,7 @@
     "fireInterval": 0.142,
     "hull": 194,
     "speed": 7.8,
-    "regen": 8.0
+    "regen": 8.0, "stealth": 8
    },
    "colors": {
     "body": "#7C8792",
@@ -651,7 +651,7 @@
     "fireInterval": 0.123,
     "hull": 180,
     "speed": 8.4,
-    "regen": 8.0
+    "regen": 8.0, "stealth": 20
    },
    "colors": {
     "body": "#5F666E",
@@ -672,7 +672,7 @@
     "fireInterval": 0.117,
     "hull": 206,
     "speed": 8.6,
-    "regen": 9.2
+    "regen": 9.2, "stealth": 25
    },
    "colors": {
     "body": "#4F565E",
@@ -693,7 +693,7 @@
     "fireInterval": 0.126,
     "hull": 231,
     "speed": 8.4,
-    "regen": 7.9
+    "regen": 7.9, "stealth": 10
    },
    "colors": {
     "body": "#7A8C9A",
@@ -714,7 +714,7 @@
     "fireInterval": 0.085,
     "hull": 252,
     "speed": 9.6,
-    "regen": 10.8
+    "regen": 10.8, "stealth": 30
    },
    "colors": {
     "body": "#6A737C",
