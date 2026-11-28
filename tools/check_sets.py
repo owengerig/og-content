@@ -110,9 +110,12 @@ def check_nato(it, err, models):
             err(f"model {it.get('model')!r} isn't in this set's models")
         if it.get("gun") not in NATO_GUNS:
             err(f"gun must be one of {sorted(NATO_GUNS)}")
-        st = it.get("stats", {})
+        st = dict(it.get("stats", {}))
+        stealth = st.pop("stealth", 0)   # optional: Modern Era jets only (World War II planes have none)
         if set(st) != NATO_PLANE_STATS or any(not isinstance(v, (int, float)) or v <= 0 for v in st.values()):
-            err(f"plane stats must be positive numbers for exactly {sorted(NATO_PLANE_STATS)}")
+            err(f"plane stats must be positive numbers for exactly {sorted(NATO_PLANE_STATS)} (plus an optional stealth)")
+        if not isinstance(stealth, (int, float)) or not 0 <= stealth <= 50:
+            err("stealth must be a percent from 0 to 50")
         cols = it.get("colors", {})
         if not all(HEX.match(str(cols.get(k, ""))) for k in ("body", "accent")):
             err("colors.body and colors.accent must be #RRGGBB")
