@@ -1,6 +1,7 @@
 {
  "id": "world-war-2",
  "name": "World War II",
+ "era": "ww2",
  "order": 1,
  "minMission": 0,
  "description": "The first jet fighters (Me 262, Gloster Meteor, He 162) with cannon upgrades, bombs and the first missiles.",

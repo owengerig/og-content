@@ -1,6 +1,7 @@
 {
  "id": "modern-era",
  "name": "Modern Era",
+ "era": "modern",
  "order": 2,
  "minMission": 10,
  "description": "Today's fighters (F-35, F-22, F-15EX, F/A-18E/F, F-16V) with firepower upgrades, drone wingmen and the Warthog gun.",
