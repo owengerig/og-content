@@ -5,7 +5,9 @@ Every set: id (matches the file name), name, order, items. Every item: a unique 
 ids are saved in players' inventories, so never rename or reuse one), a name, a rarity (common, rare, epic,
 mythic) and #RRGGBB colors. Then the game's own rules:
 
-  2d-clash     category weapon / armor / relic, a base the game can draw (BASES below), stats, armor material,
+  2d-clash     category weapon / armor / relic, a base the game can draw (BASES below: every 2D Clash ItemType a
+               set can use; the Iron Age and Golden Age types need the app build that added those eras), stats,
+               armor material (cloth, hide, fur, or the metals bronze, steel / iron, silver, gold),
                mythic items are elemental (fire / ice / poison, level 1-4)
   card-combat  cards: color, type, cost, attack / health / armor, keywords, target and effects the game knows
   nato-squad   category plane (model drawn from the set's "models": shapes {op, c, ...} in 0..1, gun pattern,
@@ -22,12 +24,19 @@ HEX = re.compile(r"^#[0-9A-F]{6}$")
 
 CLASH_BASES = {
     "weapon": {"StoneAxe", "StoneClub", "FlintSpear", "FlintKnife", "CopperAxe", "CopperDagger", "CopperMace",
-               "CopperHalberd", "CopperSpear"},
-    "armor": {"ChestArmor", "Coif", "Pilos", "Hachigane", "PhrygianHelmet", "TurbanHelmet"},
-    "relic": {"Circlet", "RoyalCrown", "SpikedCrown", "ImperialCrown", "Figurine", "CaveTablet", "BoneFlute", "Amulet",
-              "Idol", "CopperIngot", "Totem"},
+               "CopperHalberd", "CopperSpear", "IronAxe", "IronSpear", "Dagger",
+               "Gladius", "ArmingSword", "Longsword", "Zweihander", "Greatsword", "Rapier", "Sabre", "Cutlass",
+               "Claymore", "Katana", "Wakizashi", "Tanto", "Jian", "Dao", "Talwar", "Shamshir", "Kilij", "Khopesh"},
+    "armor": {"ChestArmor", "GreatHelm", "Bascinet", "Sallet", "Barbute", "Armet", "CloseHelm", "KettleHat", "NasalHelm",
+              "Spangenhelm", "Cervelliere", "Coif", "Burgonet", "Morion", "Cabasset", "LobsterTailedPot", "Zischagge",
+              "Secrete", "Pickelhaube", "CorinthianHelmet", "ChalcidianHelmet", "AtticHelmet", "BoeotianHelmet",
+              "PhrygianHelmet", "Pilos", "Galea", "Montefortino", "Coolus", "ImperialGallic", "Gjermundbu",
+              "SuttonHooHelmet", "VendelHelmet", "Kabuto", "Jingasa", "Hachigane", "KulahKhud", "TurbanHelmet"},
+    "relic": {"Circlet", "RoyalCrown", "SpikedCrown", "ImperialCrown", "Tome", "Grimoire", "Codex", "Spellbook",
+              "Figurine", "CaveTablet", "BoneFlute", "Amulet", "Idol", "CopperIngot", "Totem",
+              "IronBar", "Torc", "GoldNugget", "Collar", "SunDisc"},
 }
-CLASH_MATERIALS = {"cloth", "hide", "fur"}
+CLASH_MATERIALS = {"cloth", "hide", "fur", "bronze", "steel", "iron", "silver", "gold"}
 CLASH_STATS = {"health", "strength", "agility", "defense", "crit"}
 ELEMENTS = {"fire", "ice", "poison"}
 
