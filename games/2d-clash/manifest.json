@@ -1,5 +1,5 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "files": [
     {
       "path": "games/2d-clash/emote-moods.json",
@@ -11,7 +11,7 @@
     },
     {
       "path": "games/2d-clash/tattoos.json",
-      "sha": "5bec680a5ebeec0dafc6e71827506a044d4b1f61"
+      "sha": "6dfe723ebc1ba2b54a4e97dde1dd9c20ad405ae1"
     },
     {
       "path": "games/2d-clash/floaters/cube.png",

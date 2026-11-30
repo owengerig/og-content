@@ -2169,6 +2169,285 @@
           "c": "#F2EEE0"
         }
       ]
+    },
+    {
+      "id": "tattoo-skull-crossbones",
+      "name": "Skull & Crossbones",
+      "rarity": "rare",
+      "era": "gold-age",
+      "desc": "The pirate's flag: no quarter given.",
+      "shapes": [
+        {
+          "s": "rect",
+          "x": 0.5,
+          "y": 0.35,
+          "w": 0.9,
+          "h": 0.08,
+          "r": 30,
+          "c": "#EDE3C8"
+        },
+        {
+          "s": "rect",
+          "x": 0.5,
+          "y": 0.35,
+          "w": 0.9,
+          "h": 0.08,
+          "r": -30,
+          "c": "#EDE3C8"
+        },
+        {
+          "s": "circle",
+          "x": 0.5,
+          "y": 0.65,
+          "w": 0.6,
+          "h": 0.4,
+          "r": 0,
+          "c": "#F2EEE0"
+        }
+      ]
+    },
+    {
+      "id": "tattoo-dragon",
+      "name": "Dragon",
+      "rarity": "epic",
+      "era": "iron-age",
+      "desc": "A horned dragon's head, breathing fire.",
+      "shapes": [
+        {
+          "s": "rect",
+          "x": 0.35,
+          "y": 0.3,
+          "w": 0.25,
+          "h": 0.6,
+          "r": 0,
+          "c": "#2F7A45"
+        },
+        {
+          "s": "circle",
+          "x": 0.5,
+          "y": 0.68,
+          "w": 0.6,
+          "h": 0.3,
+          "r": 0,
+          "c": "#2F7A45"
+        },
+        {
+          "s": "tri",
+          "x": 0.85,
+          "y": 0.66,
+          "w": 0.2,
+          "h": 0.2,
+          "r": -90,
+          "c": "#E06A20"
+        }
+      ]
+    },
+    {
+      "id": "tattoo-wolf-head",
+      "name": "Wolf Head",
+      "rarity": "rare",
+      "era": "paleolithic",
+      "desc": "The pack leader, fangs bared.",
+      "shapes": [
+        {
+          "s": "tri",
+          "x": 0.5,
+          "y": 0.5,
+          "w": 0.7,
+          "h": 0.7,
+          "r": 180,
+          "c": "#8C94A2"
+        },
+        {
+          "s": "tri",
+          "x": 0.25,
+          "y": 0.8,
+          "w": 0.2,
+          "h": 0.3,
+          "r": 0,
+          "c": "#8C94A2"
+        },
+        {
+          "s": "tri",
+          "x": 0.75,
+          "y": 0.8,
+          "w": 0.2,
+          "h": 0.3,
+          "r": 0,
+          "c": "#8C94A2"
+        }
+      ]
+    },
+    {
+      "id": "tattoo-devil-head",
+      "name": "Devil Head",
+      "rarity": "epic",
+      "era": "iron-age",
+      "desc": "Horns, a goatee and a wicked grin.",
+      "shapes": [
+        {
+          "s": "circle",
+          "x": 0.5,
+          "y": 0.5,
+          "w": 0.6,
+          "h": 0.55,
+          "r": 0,
+          "c": "#C42020"
+        },
+        {
+          "s": "tri",
+          "x": 0.25,
+          "y": 0.85,
+          "w": 0.15,
+          "h": 0.3,
+          "r": 20,
+          "c": "ink"
+        },
+        {
+          "s": "tri",
+          "x": 0.75,
+          "y": 0.85,
+          "w": 0.15,
+          "h": 0.3,
+          "r": -20,
+          "c": "ink"
+        }
+      ]
+    },
+    {
+      "id": "tattoo-angel-devil",
+      "name": "Angel & Devil",
+      "rarity": "epic",
+      "era": "gold-age",
+      "desc": "A smiling angel and a grinning devil: one on each shoulder.",
+      "shapes": [
+        {
+          "s": "circle",
+          "x": 0.33,
+          "y": 0.62,
+          "w": 0.4,
+          "h": 0.24,
+          "r": 0,
+          "c": "#F2C040"
+        },
+        {
+          "s": "circle",
+          "x": 0.67,
+          "y": 0.4,
+          "w": 0.4,
+          "h": 0.24,
+          "r": 0,
+          "c": "#C42020"
+        }
+      ]
+    },
+    {
+      "id": "tattoo-poison",
+      "name": "Poison",
+      "rarity": "rare",
+      "era": "copper-age",
+      "desc": "A bottle of green poison with a skull on the label.",
+      "shapes": [
+        {
+          "s": "circle",
+          "x": 0.5,
+          "y": 0.38,
+          "w": 0.66,
+          "h": 0.44,
+          "r": 0,
+          "c": "#3CA040"
+        },
+        {
+          "s": "rect",
+          "x": 0.5,
+          "y": 0.72,
+          "w": 0.24,
+          "h": 0.18,
+          "r": 0,
+          "c": "#6A4428"
+        }
+      ]
+    },
+    {
+      "id": "tattoo-eyeball",
+      "name": "Eyeball",
+      "rarity": "common",
+      "era": "copper-age",
+      "desc": "An eyeball that's seen too much.",
+      "shapes": [
+        {
+          "s": "circle",
+          "x": 0.5,
+          "y": 0.52,
+          "w": 0.6,
+          "h": 0.36,
+          "r": 0,
+          "c": "#F2EEE0"
+        },
+        {
+          "s": "circle",
+          "x": 0.56,
+          "y": 0.54,
+          "w": 0.26,
+          "h": 0.16,
+          "r": 0,
+          "c": "#2A56B8"
+        }
+      ]
+    },
+    {
+      "id": "tattoo-mushroom",
+      "name": "Mushroom",
+      "rarity": "common",
+      "era": "paleolithic",
+      "desc": "A red-capped toadstool. Don't eat it.",
+      "shapes": [
+        {
+          "s": "rect",
+          "x": 0.5,
+          "y": 0.35,
+          "w": 0.2,
+          "h": 0.34,
+          "r": 0,
+          "c": "#EDE3C8"
+        },
+        {
+          "s": "circle",
+          "x": 0.5,
+          "y": 0.65,
+          "w": 0.76,
+          "h": 0.36,
+          "r": 0,
+          "c": "#C42020"
+        }
+      ]
+    },
+    {
+      "id": "tattoo-theater-masks",
+      "name": "Laugh Now, Cry Later",
+      "rarity": "epic",
+      "era": "copper-age",
+      "desc": "The comedy and tragedy masks.",
+      "shapes": [
+        {
+          "s": "circle",
+          "x": 0.4,
+          "y": 0.66,
+          "w": 0.44,
+          "h": 0.3,
+          "r": -12,
+          "c": "#F2C040"
+        },
+        {
+          "s": "circle",
+          "x": 0.6,
+          "y": 0.36,
+          "w": 0.44,
+          "h": 0.3,
+          "r": 12,
+          "c": "#5A4E72"
+        }
+      ]
     }
   ]
 }
