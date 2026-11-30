@@ -767,65 +767,29 @@
       ]
     },
     {
-      "id": "tattoo-ochre-hand",
-      "name": "Ochre Handprint",
+      "id": "tattoo-bone-club",
+      "name": "Bone Club",
       "rarity": "rare",
       "era": "paleolithic",
-      "desc": "A cave painter's ochre handprint.",
+      "desc": "A mammoth-bone club, knotted and cracked from a hundred fights.",
       "shapes": [
         {
+          "s": "rect",
+          "x": 0.5,
+          "y": 0.45,
+          "w": 0.14,
+          "h": 0.7,
+          "r": -20,
+          "c": "#EDE3C8"
+        },
+        {
           "s": "circle",
-          "x": 0.52,
-          "y": 0.38,
-          "w": 0.6,
-          "h": 0.3,
-          "r": 0,
-          "c": "#C8762E"
-        },
-        {
-          "s": "rect",
-          "x": 0.3,
-          "y": 0.66,
-          "w": 0.11,
+          "x": 0.6,
+          "y": 0.78,
+          "w": 0.34,
           "h": 0.24,
-          "r": 6,
-          "c": "#C8762E"
-        },
-        {
-          "s": "rect",
-          "x": 0.44,
-          "y": 0.7,
-          "w": 0.11,
-          "h": 0.28,
-          "r": 2,
-          "c": "#C8762E"
-        },
-        {
-          "s": "rect",
-          "x": 0.58,
-          "y": 0.7,
-          "w": 0.11,
-          "h": 0.28,
-          "r": -2,
-          "c": "#C8762E"
-        },
-        {
-          "s": "rect",
-          "x": 0.72,
-          "y": 0.64,
-          "w": 0.11,
-          "h": 0.22,
-          "r": -8,
-          "c": "#C8762E"
-        },
-        {
-          "s": "rect",
-          "x": 0.16,
-          "y": 0.44,
-          "w": 0.1,
-          "h": 0.2,
-          "r": 42,
-          "c": "#C8762E"
+          "r": -20,
+          "c": "#EDE3C8"
         }
       ]
     },
@@ -1793,173 +1757,92 @@
       ]
     },
     {
-      "id": "tattoo-scarab",
-      "name": "Scarab",
+      "id": "tattoo-dagger-heart",
+      "name": "Dagger Heart",
       "rarity": "rare",
       "era": "gold-age",
-      "desc": "The beetle that rolls the sun across the sky.",
+      "desc": "A heart run through with a dagger, dripping red.",
       "shapes": [
         {
           "s": "circle",
-          "x": 0.5,
-          "y": 0.46,
-          "w": 0.46,
-          "h": 0.52,
+          "x": 0.38,
+          "y": 0.58,
+          "w": 0.36,
+          "h": 0.3,
           "r": 0,
-          "c": "#2A7A8A"
-        },
-        {
-          "s": "rect",
-          "x": 0.5,
-          "y": 0.46,
-          "w": 0.03,
-          "h": 0.48,
-          "r": 0,
-          "c": "ink"
+          "c": "#C42020"
         },
         {
           "s": "circle",
+          "x": 0.62,
+          "y": 0.58,
+          "w": 0.36,
+          "h": 0.3,
+          "r": 0,
+          "c": "#C42020"
+        },
+        {
+          "s": "tri",
           "x": 0.5,
-          "y": 0.78,
-          "w": 0.22,
-          "h": 0.14,
-          "r": 0,
-          "c": "#2A7A8A"
+          "y": 0.4,
+          "w": 0.6,
+          "h": 0.34,
+          "r": 180,
+          "c": "#C42020"
         },
         {
-          "s": "circle",
+          "s": "rect",
           "x": 0.5,
-          "y": 0.9,
-          "w": 0.22,
-          "h": 0.16,
-          "r": 0,
-          "c": "#F2C230"
-        },
-        {
-          "s": "rect",
-          "x": 0.22,
-          "y": 0.6,
-          "w": 0.16,
-          "h": 0.04,
-          "r": -30,
-          "c": "ink"
-        },
-        {
-          "s": "rect",
-          "x": 0.22,
-          "y": 0.42,
-          "w": 0.16,
-          "h": 0.04,
-          "r": 0,
-          "c": "ink"
-        },
-        {
-          "s": "rect",
-          "x": 0.22,
-          "y": 0.24,
-          "w": 0.16,
-          "h": 0.04,
+          "y": 0.5,
+          "w": 0.07,
+          "h": 0.9,
           "r": 30,
-          "c": "ink"
-        },
-        {
-          "s": "rect",
-          "x": 0.78,
-          "y": 0.6,
-          "w": 0.16,
-          "h": 0.04,
-          "r": 30,
-          "c": "ink"
-        },
-        {
-          "s": "rect",
-          "x": 0.78,
-          "y": 0.42,
-          "w": 0.16,
-          "h": 0.04,
-          "r": 0,
-          "c": "ink"
-        },
-        {
-          "s": "rect",
-          "x": 0.78,
-          "y": 0.24,
-          "w": 0.16,
-          "h": 0.04,
-          "r": -30,
           "c": "ink"
         }
       ]
     },
     {
-      "id": "tattoo-lotus",
-      "name": "Blue Lotus",
+      "id": "tattoo-mom-heart",
+      "name": "Mom",
       "rarity": "rare",
       "era": "gold-age",
-      "desc": "The lotus that opens with the morning sun.",
+      "desc": "The classic: a red heart with a banner for Mom.",
       "shapes": [
         {
-          "s": "tri",
-          "x": 0.5,
+          "s": "circle",
+          "x": 0.38,
           "y": 0.6,
-          "w": 0.2,
-          "h": 0.5,
+          "w": 0.36,
+          "h": 0.3,
           "r": 0,
-          "c": "#3A6AB0"
+          "c": "#C42020"
+        },
+        {
+          "s": "circle",
+          "x": 0.62,
+          "y": 0.6,
+          "w": 0.36,
+          "h": 0.3,
+          "r": 0,
+          "c": "#C42020"
         },
         {
           "s": "tri",
-          "x": 0.36,
-          "y": 0.56,
-          "w": 0.18,
-          "h": 0.42,
-          "r": 25,
-          "c": "#3A6AB0"
-        },
-        {
-          "s": "tri",
-          "x": 0.64,
-          "y": 0.56,
-          "w": 0.18,
-          "h": 0.42,
-          "r": -25,
-          "c": "#3A6AB0"
-        },
-        {
-          "s": "tri",
-          "x": 0.24,
-          "y": 0.5,
-          "w": 0.16,
+          "x": 0.5,
+          "y": 0.42,
+          "w": 0.6,
           "h": 0.34,
-          "r": 50,
-          "c": "#3A6AB0"
-        },
-        {
-          "s": "tri",
-          "x": 0.76,
-          "y": 0.5,
-          "w": 0.16,
-          "h": 0.34,
-          "r": -50,
-          "c": "#3A6AB0"
+          "r": 180,
+          "c": "#C42020"
         },
         {
           "s": "rect",
           "x": 0.5,
-          "y": 0.3,
-          "w": 0.5,
-          "h": 0.06,
+          "y": 0.52,
+          "w": 0.9,
+          "h": 0.14,
           "r": 0,
-          "c": "ink"
-        },
-        {
-          "s": "rect",
-          "x": 0.5,
-          "y": 0.14,
-          "w": 0.05,
-          "h": 0.26,
-          "r": 0,
-          "c": "#3A8A4A"
+          "c": "#E8E0C0"
         }
       ]
     },
@@ -2203,6 +2086,87 @@
           "h": 0.03,
           "r": 0,
           "c": "ink"
+        }
+      ]
+    },
+    {
+      "id": "tattoo-battle-axe",
+      "name": "Battle Axe",
+      "rarity": "epic",
+      "era": "copper-age",
+      "desc": "A copper battle-axe, its edge still bright.",
+      "shapes": [
+        {
+          "s": "rect",
+          "x": 0.5,
+          "y": 0.45,
+          "w": 0.07,
+          "h": 0.85,
+          "r": 0,
+          "c": "#6A4428"
+        },
+        {
+          "s": "circle",
+          "x": 0.66,
+          "y": 0.74,
+          "w": 0.34,
+          "h": 0.3,
+          "r": 0,
+          "c": "#D07A40"
+        }
+      ]
+    },
+    {
+      "id": "tattoo-crossed-swords",
+      "name": "Crossed Swords",
+      "rarity": "epic",
+      "era": "iron-age",
+      "desc": "Two iron swords crossed: never back down.",
+      "shapes": [
+        {
+          "s": "rect",
+          "x": 0.5,
+          "y": 0.5,
+          "w": 0.08,
+          "h": 0.9,
+          "r": 35,
+          "c": "#B8C0CC"
+        },
+        {
+          "s": "rect",
+          "x": 0.5,
+          "y": 0.5,
+          "w": 0.08,
+          "h": 0.9,
+          "r": -35,
+          "c": "#B8C0CC"
+        }
+      ]
+    },
+    {
+      "id": "tattoo-flaming-skull",
+      "name": "Flaming Skull",
+      "rarity": "mythic",
+      "era": "gold-age",
+      "desc": "A skull wreathed in fire: the last thing a challenger sees.",
+      "shapes": [
+        {
+          "s": "tri",
+          "x": 0.5,
+          "y": 0.75,
+          "w": 0.7,
+          "h": 0.5,
+          "r": 0,
+          "c": "#E06A20"
+        },
+        {
+          "s": "circle",
+          "x": 0.5,
+          "y": 0.5,
+          "w": 0.5,
+          "h": 0.4,
+          "r": 0,
+          "c": "#F2EEE0"
         }
       ]
     }
