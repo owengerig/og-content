@@ -1,0 +1,387 @@
+{
+  "id": "iron-age",
+  "name": "Iron Age",
+  "order": 3,
+  "minLevel": 21,
+  "description": "Iron for everyone: forged swords and spears, mail shirts and plaid wool, and the torcs and bog offerings of the Celts and their neighbours.",
+  "items": [
+    {
+      "id": "iron-dagger",
+      "name": "Iron Dagger",
+      "category": "weapon",
+      "base": "Dagger",
+      "rarity": "common",
+      "color": "#8A8F96",
+      "accent": "#4A3426",
+      "flavor": "Hammered out of a bloom of bog iron.",
+      "stats": {
+        "strength": 3,
+        "agility": 7,
+        "crit": 7.5
+      }
+    },
+    {
+      "id": "iron-axe",
+      "name": "Iron Axe",
+      "category": "weapon",
+      "base": "IronAxe",
+      "rarity": "common",
+      "color": "#7E848C",
+      "accent": "#6E4B2E",
+      "flavor": "A socketed head on an ash haft.",
+      "stats": {
+        "strength": 11,
+        "defense": 1,
+        "crit": 2.0
+      }
+    },
+    {
+      "id": "iron-spear",
+      "name": "Iron Spear",
+      "category": "weapon",
+      "base": "IronSpear",
+      "rarity": "common",
+      "color": "#868C94",
+      "accent": "#7B5534",
+      "flavor": "The weapon every farmer kept by the door.",
+      "stats": {
+        "strength": 12,
+        "defense": 3
+      }
+    },
+    {
+      "id": "iron-longsword",
+      "name": "La Tène Longsword",
+      "category": "weapon",
+      "base": "Longsword",
+      "rarity": "rare",
+      "color": "#A4AAB2",
+      "accent": "#5A3A22",
+      "flavor": "Long, straight and made for slashing from horseback.",
+      "stats": {
+        "strength": 20,
+        "crit": 4.0
+      }
+    },
+    {
+      "id": "iron-gladius",
+      "name": "Legion Gladius",
+      "category": "weapon",
+      "base": "Gladius",
+      "rarity": "rare",
+      "color": "#B0B6BE",
+      "accent": "#6B4A2E",
+      "flavor": "Short enough to stab inside a shield wall.",
+      "stats": {
+        "strength": 11,
+        "agility": 5,
+        "crit": 7.0
+      }
+    },
+    {
+      "id": "iron-hallstatt",
+      "name": "Hallstatt Sword",
+      "category": "weapon",
+      "base": "ArmingSword",
+      "rarity": "epic",
+      "color": "#9AA4B0",
+      "accent": "#C9A24A",
+      "element": "ice",
+      "elementLevel": 2,
+      "flavor": "Found in a salt mine, still bright.",
+      "stats": {
+        "strength": 24,
+        "defense": 3,
+        "crit": 4.0
+      }
+    },
+    {
+      "id": "iron-pilum",
+      "name": "Barbed Pilum",
+      "category": "weapon",
+      "base": "IronSpear",
+      "rarity": "epic",
+      "color": "#6E7680",
+      "accent": "#5A3A22",
+      "element": "poison",
+      "elementLevel": 2,
+      "flavor": "It bends on impact, so nobody can throw it back.",
+      "stats": {
+        "strength": 28,
+        "defense": 5
+      }
+    },
+    {
+      "id": "iron-kirkburn",
+      "name": "The Kirkburn Sword",
+      "category": "weapon",
+      "base": "Longsword",
+      "rarity": "mythic",
+      "color": "#C8CED6",
+      "accent": "#B5452C",
+      "element": "fire",
+      "elementLevel": 4,
+      "flavor": "Its scabbard is inlaid with red glass and bronze.",
+      "stats": {
+        "strength": 61,
+        "crit": 11.5
+      }
+    },
+    {
+      "id": "iron-plaid-tunic",
+      "name": "Plaid Wool Tunic",
+      "category": "armor",
+      "base": "ChestArmor",
+      "rarity": "common",
+      "color": "#3E6B4A",
+      "material": "cloth",
+      "flavor": "Checked green and red, the height of fashion.",
+      "stats": {
+        "health": 22,
+        "agility": 3,
+        "defense": 4,
+        "crit": 0.5
+      }
+    },
+    {
+      "id": "iron-leather-jerkin",
+      "name": "Leather Jerkin",
+      "category": "armor",
+      "base": "ChestArmor",
+      "rarity": "common",
+      "color": "#7A5236",
+      "material": "hide",
+      "flavor": "Oiled leather, stiff as a board.",
+      "stats": {
+        "health": 22,
+        "agility": 3,
+        "defense": 4,
+        "crit": 0.5
+      }
+    },
+    {
+      "id": "iron-cap",
+      "name": "Iron Cap",
+      "category": "armor",
+      "base": "Cervelliere",
+      "rarity": "common",
+      "color": "#7E848C",
+      "material": "steel",
+      "flavor": "A plain bowl of iron under a felt lining.",
+      "stats": {
+        "health": 12,
+        "agility": 7,
+        "defense": 3,
+        "crit": 0.5
+      }
+    },
+    {
+      "id": "iron-mail",
+      "name": "Mail Shirt",
+      "category": "armor",
+      "base": "ChestArmor",
+      "rarity": "rare",
+      "color": "#8E949C",
+      "material": "steel",
+      "flavor": "Thousands of riveted rings: a Celtic invention.",
+      "stats": {
+        "health": 32,
+        "agility": 4,
+        "defense": 7,
+        "crit": 1.5
+      }
+    },
+    {
+      "id": "iron-montefortino",
+      "name": "Montefortino Helm",
+      "category": "armor",
+      "base": "Montefortino",
+      "rarity": "rare",
+      "color": "#B0803E",
+      "material": "bronze",
+      "flavor": "A bronze bowl with a knob on top.",
+      "stats": {
+        "health": 31,
+        "agility": 7,
+        "defense": 5
+      }
+    },
+    {
+      "id": "iron-lorica",
+      "name": "Lorica Hamata",
+      "category": "armor",
+      "base": "ChestArmor",
+      "rarity": "epic",
+      "color": "#9AA2AC",
+      "material": "steel",
+      "element": "ice",
+      "elementLevel": 2,
+      "flavor": "Double mail on the shoulders, as the legions wore it.",
+      "stats": {
+        "health": 47,
+        "agility": 7,
+        "defense": 9,
+        "crit": 2.0
+      }
+    },
+    {
+      "id": "iron-raven-helm",
+      "name": "Raven Crest Helm",
+      "category": "armor",
+      "base": "Coolus",
+      "rarity": "epic",
+      "color": "#6A7078",
+      "material": "steel",
+      "element": "fire",
+      "elementLevel": 1,
+      "flavor": "A bronze raven on top flaps its wings in battle.",
+      "stats": {
+        "health": 27,
+        "agility": 15,
+        "defense": 5,
+        "crit": 2.0
+      }
+    },
+    {
+      "id": "iron-vendel-helm",
+      "name": "Boar Crest Helm",
+      "category": "armor",
+      "base": "VendelHelmet",
+      "rarity": "mythic",
+      "color": "#A8AEB6",
+      "material": "steel",
+      "element": "poison",
+      "elementLevel": 4,
+      "flavor": "A boar on the crest guards the wearer.",
+      "stats": {
+        "health": 81,
+        "agility": 16,
+        "defense": 16,
+        "crit": 4.0
+      }
+    },
+    {
+      "id": "iron-circlet",
+      "name": "Iron Circlet",
+      "category": "relic",
+      "base": "Circlet",
+      "rarity": "common",
+      "color": "#8A9098",
+      "flavor": "A band of black iron, plain and strong.",
+      "stats": {
+        "health": 22,
+        "agility": 7,
+        "crit": 4.0
+      }
+    },
+    {
+      "id": "iron-currency-bar",
+      "name": "Iron Currency Bar",
+      "category": "relic",
+      "base": "IronBar",
+      "rarity": "common",
+      "color": "#8A8F96",
+      "flavor": "Money you can melt into a sword.",
+      "stats": {
+        "strength": 8,
+        "defense": 3,
+        "crit": 2.0
+      }
+    },
+    {
+      "id": "iron-torc",
+      "name": "Twisted Torc",
+      "category": "relic",
+      "base": "Torc",
+      "rarity": "common",
+      "color": "#A8AEB6",
+      "flavor": "Twisted rods of metal worn around the neck.",
+      "stats": {
+        "health": 34,
+        "defense": 7
+      }
+    },
+    {
+      "id": "iron-chieftain-crown",
+      "name": "Chieftain's Crown",
+      "category": "relic",
+      "base": "SpikedCrown",
+      "rarity": "rare",
+      "color": "#6E747C",
+      "flavor": "Iron spikes for a leader of spears.",
+      "stats": {
+        "health": 45,
+        "strength": 7,
+        "defense": 3,
+        "crit": 6.0
+      }
+    },
+    {
+      "id": "iron-druid-lore",
+      "name": "Druid's Lore",
+      "category": "relic",
+      "base": "Tome",
+      "rarity": "rare",
+      "color": "#4A6A3A",
+      "flavor": "Never written down, until now.",
+      "stats": {
+        "health": 26,
+        "strength": 3,
+        "agility": 3,
+        "defense": 3,
+        "crit": 6.0
+      }
+    },
+    {
+      "id": "iron-gundestrup",
+      "name": "Gundestrup Figure",
+      "category": "relic",
+      "base": "Figurine",
+      "rarity": "epic",
+      "color": "#B8BCC0",
+      "element": "poison",
+      "elementLevel": 2,
+      "flavor": "A silver god holding a serpent with a ram's head.",
+      "stats": {
+        "health": 55,
+        "defense": 9,
+        "crit": 4.5
+      }
+    },
+    {
+      "id": "iron-oak-idol",
+      "name": "Oak Idol",
+      "category": "relic",
+      "base": "Idol",
+      "rarity": "epic",
+      "color": "#6E4B2E",
+      "element": "ice",
+      "elementLevel": 1,
+      "flavor": "Carved from a bog oak, and left in the bog.",
+      "stats": {
+        "health": 36,
+        "strength": 4,
+        "agility": 4,
+        "defense": 4,
+        "crit": 9.5
+      }
+    },
+    {
+      "id": "iron-snettisham",
+      "name": "Snettisham Great Torc",
+      "category": "relic",
+      "base": "Torc",
+      "rarity": "mythic",
+      "color": "#F2C230",
+      "element": "fire",
+      "elementLevel": 4,
+      "flavor": "A kilo of gold, twisted into a ring.",
+      "stats": {
+        "health": 132,
+        "strength": 19,
+        "defense": 9,
+        "crit": 19.0
+      }
+    }
+  ]
+}
