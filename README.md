@@ -131,5 +131,8 @@ Every main menu's bottom-right corner shows `content <shared version> · game <g
 
 ## TODO
 
+- [ ] **Review all store-required images** (all apps). Go through every image each store asks for (Google Play,
+  Apple App Store, Microsoft Store): app icon, feature graphic, screenshots for each device size, and so on. Check
+  that each one exists, is the right size, and shows the app as it is now.
 - [ ] **Turn on "Automatically delete head branches"** (Settings → General → Pull Requests), so merged branches go
   away on their own.
