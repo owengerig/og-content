@@ -1,0 +1,1341 @@
+{
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": "cosmetics.json",
+      "sha": "26f430a423a3c7dcc7ebeafe9f04b152258bbcb0"
+    },
+    {
+      "path": "economy.json",
+      "sha": "040212a32764f3f6782a559dcc48da63c70df646"
+    },
+    {
+      "path": "headlines.json",
+      "sha": "a5bb68b499c7689b7a8e6146b1038a88a5834341"
+    },
+    {
+      "path": "themes.json",
+      "sha": "8bedc7112656f64f43f77361243167c3c2b0695f"
+    },
+    {
+      "path": "avatars/ace.png",
+      "sha": "5800c8fb46e28ed8604a32096bdc2670af7e1169"
+    },
+    {
+      "path": "avatars/astro.png",
+      "sha": "409d48fe4ee12c36c8f7005b4a200e69c48144d7"
+    },
+    {
+      "path": "avatars/bear-pro.png",
+      "sha": "373ae74adc11bcb8cbbb8a3eac09d8f17a8dc68d"
+    },
+    {
+      "path": "avatars/birdie.png",
+      "sha": "e454538090dd4cc58f8ffa0c91972c9461e7858e"
+    },
+    {
+      "path": "avatars/bolt.png",
+      "sha": "c4e78dc8e341251c317ffc2273dd993efa5ba28e"
+    },
+    {
+      "path": "avatars/captain.png",
+      "sha": "fd2ee4cc96febf1e2ba838b70f3293b96225d948"
+    },
+    {
+      "path": "avatars/cool-cat.png",
+      "sha": "27a23d09cce2b355c08605c9156a8da182123e47"
+    },
+    {
+      "path": "avatars/cowgirl.png",
+      "sha": "bb12797bc002f72c13c6d5e3653aec9275eb5bf7"
+    },
+    {
+      "path": "avatars/crimson.png",
+      "sha": "963c5388fdf8c24a5a2e2c4e8fb8fa6111cf601d"
+    },
+    {
+      "path": "avatars/cyber-cat.png",
+      "sha": "ac0f14b5adb0a7136952babb977adc9a5db826a2"
+    },
+    {
+      "path": "avatars/diamond-birdie.png",
+      "sha": "f5dd4a708a4f8c61c3795f4fb416d9003a03e4d8"
+    },
+    {
+      "path": "avatars/dj-panda.png",
+      "sha": "97d43ccdf71cbb2edb464bca87c331b561239d07"
+    },
+    {
+      "path": "avatars/eagle.png",
+      "sha": "83ce0106773f61967a842db6069239fdd18a7e4f"
+    },
+    {
+      "path": "avatars/galaxy-fox.png",
+      "sha": "8ec65ad65f4a7df364472aab1f4e495d017685f0"
+    },
+    {
+      "path": "avatars/gold-shadow.png",
+      "sha": "cddc9963650c7227f843f32eedfff290da5aac5f"
+    },
+    {
+      "path": "avatars/grizzly.png",
+      "sha": "840897d40bdfef6127b6bf4df06f269b2fd9b8e8"
+    },
+    {
+      "path": "avatars/groovy.png",
+      "sha": "fa0686b408a355d6b4a50252e7e9f4bcb769706c"
+    },
+    {
+      "path": "avatars/hog-adventurer.png",
+      "sha": "248f5cd720eaeac9c53389d2665254ab8157eaa4"
+    },
+    {
+      "path": "avatars/hog-armored-knight.png",
+      "sha": "366bc445813ce5ae3c0725742ceaea3ba822f9b4"
+    },
+    {
+      "path": "avatars/hog-astronaut.png",
+      "sha": "96f15001423fcaacd760da3b4331d3783432c890"
+    },
+    {
+      "path": "avatars/hog-ball-gown.png",
+      "sha": "2ee715dc945a126bdf5042a942dd47562b125971"
+    },
+    {
+      "path": "avatars/hog-banker.png",
+      "sha": "929cb17728213292d4c44bf1e65837f4c68a54d9"
+    },
+    {
+      "path": "avatars/hog-bat-wings.png",
+      "sha": "48409639caa05784785a770f21e2f8187b3632b5"
+    },
+    {
+      "path": "avatars/hog-biker.png",
+      "sha": "89dc6f55a05fdc598210e75b9941bf9b556253e1"
+    },
+    {
+      "path": "avatars/hog-black-leather.png",
+      "sha": "9e6192384090a7482aaa718609209ad123fa22f6"
+    },
+    {
+      "path": "avatars/hog-blossom.png",
+      "sha": "1f98c20c6087868a11ec51115208f40fd3580ec2"
+    },
+    {
+      "path": "avatars/hog-blue-sweater.png",
+      "sha": "53e3c51fc6229d9df772a6176b9a4fff07327416"
+    },
+    {
+      "path": "avatars/hog-book-nap.png",
+      "sha": "108bba72c53e33d3538eb1f56c957345c710345a"
+    },
+    {
+      "path": "avatars/hog-book-nook.png",
+      "sha": "08b2bedc0c9d54f0b876220d4d3d9e4a1a192d6e"
+    },
+    {
+      "path": "avatars/hog-bookworm.png",
+      "sha": "3c5f57097aede79f26b2ef063c65cb10799e71e1"
+    },
+    {
+      "path": "avatars/hog-bowler-hat.png",
+      "sha": "53fead14f86a0fcd28bae39a19fd3d097b98f3af"
+    },
+    {
+      "path": "avatars/hog-brown-suit.png",
+      "sha": "e9ecc67b856142dfd9fb30f7641e821c7281164e"
+    },
+    {
+      "path": "avatars/hog-business-ink.png",
+      "sha": "8bc3955be8eecfc31634b7f545bbc301f611b274"
+    },
+    {
+      "path": "avatars/hog-classic.png",
+      "sha": "eaf43830788497993095c9a7e3b94a4041a5015c"
+    },
+    {
+      "path": "avatars/hog-cool-sketch.png",
+      "sha": "dd99111c826a11cb76edd1c21621dcfc68cca9ff"
+    },
+    {
+      "path": "avatars/hog-cosmic-rider.png",
+      "sha": "805e2b9d63f1718ca2e7ce9c01561bccc4bc0934"
+    },
+    {
+      "path": "avatars/hog-crowned-king.png",
+      "sha": "9ee6f7bbf2fe83aeb5c3808883e41713f483c638"
+    },
+    {
+      "path": "avatars/hog-cupboard-reader.png",
+      "sha": "669dbd46885f31c2bf252bc510c01807f4fefb00"
+    },
+    {
+      "path": "avatars/hog-cyber-alley.png",
+      "sha": "ad12c11f1d1b4bb0289d97f7268dbf94e1c0bf94"
+    },
+    {
+      "path": "avatars/hog-cyber-goggles.png",
+      "sha": "6c99e31ea45fadb08950dcac9ba053a5beecb60f"
+    },
+    {
+      "path": "avatars/hog-dapper.png",
+      "sha": "bf4fdc73334b107fcef72d245cf1073af107b9c4"
+    },
+    {
+      "path": "avatars/hog-daydreamer.png",
+      "sha": "0979b213d65927e5c0df481ea5b84d71b0444893"
+    },
+    {
+      "path": "avatars/hog-doll-eyes.png",
+      "sha": "290d83a51b93b2d0defbdc60e55af1c87a2e75c1"
+    },
+    {
+      "path": "avatars/hog-ember-eyes.png",
+      "sha": "0b881bae42f7addb05a758aa6ef1198217b639ec"
+    },
+    {
+      "path": "avatars/hog-ember-spikes.png",
+      "sha": "b2603fcd7eda8bfe40f5508c1182430cb7686de1"
+    },
+    {
+      "path": "avatars/hog-fiesta.png",
+      "sha": "492ce784686d75253633d8e5c6d7cab7b70d96f0"
+    },
+    {
+      "path": "avatars/hog-filigree.png",
+      "sha": "cde63ffbaf56d53ec1df81d9e88e39daed500bcf"
+    },
+    {
+      "path": "avatars/hog-flat-cap.png",
+      "sha": "ac72c866ce5e4317fa769fe95faaeb829c1f3ed5"
+    },
+    {
+      "path": "avatars/hog-fluffball.png",
+      "sha": "045d1376f12057bafdddc7c8ccdba5177c3e5453"
+    },
+    {
+      "path": "avatars/hog-forest-card.png",
+      "sha": "cc07c136ab7478e2b00d7229f836b6cda5965041"
+    },
+    {
+      "path": "avatars/hog-forest-warrior.png",
+      "sha": "c398944027c33ddeb724f02d069f62af0f560b96"
+    },
+    {
+      "path": "avatars/hog-frost-etching.png",
+      "sha": "b358eeab2d16e4323ad1ee978b259fbaee956b32"
+    },
+    {
+      "path": "avatars/hog-fur-collar.png",
+      "sha": "52437d7cd0ce372dcd293f9c3ac4bb55734a041b"
+    },
+    {
+      "path": "avatars/hog-fuzzy-coat.png",
+      "sha": "a7fd881015ad4ee764a4a5e12dca8b49d7f87f84"
+    },
+    {
+      "path": "avatars/hog-gallery-portrait.png",
+      "sha": "068b66ad842b2f2a636e8bb5f2d27a2e72dfd52e"
+    },
+    {
+      "path": "avatars/hog-gentleman.png",
+      "sha": "6da32dfe7473db044276f2f778000e397a99eee4"
+    },
+    {
+      "path": "avatars/hog-ghost-sketch.png",
+      "sha": "b89239cc4ff42a2508e809572ed5dc22e66518fe"
+    },
+    {
+      "path": "avatars/hog-glow-keeper.png",
+      "sha": "9a36b2dcaa3fe34a4779c50031c5944bb280465b"
+    },
+    {
+      "path": "avatars/hog-goggle-pilot.png",
+      "sha": "5d4aff2fe02651b131db28cff8aece2ee9f96a2a"
+    },
+    {
+      "path": "avatars/hog-gold-mech.png",
+      "sha": "2285e9e7f5a00b6af45c38e3b0206a5e392a326a"
+    },
+    {
+      "path": "avatars/hog-golden-fleece.png",
+      "sha": "89b66641d68e7ced812eee276609f0432cb02fa7"
+    },
+    {
+      "path": "avatars/hog-golden-halo.png",
+      "sha": "145566ba71f77b430b96d7e13c41f95eb298a808"
+    },
+    {
+      "path": "avatars/hog-golden-mane.png",
+      "sha": "5f55a6eb0452be4c00e0c30dbccf7139737d18d8"
+    },
+    {
+      "path": "avatars/hog-golden-queen.png",
+      "sha": "5f16eac24650aaff10b173115bc522f92f519c20"
+    },
+    {
+      "path": "avatars/hog-green-jacket.png",
+      "sha": "258288ea74a1093b92dad88f3da90921ac743f18"
+    },
+    {
+      "path": "avatars/hog-hedgehog-sage.png",
+      "sha": "6c8039cfac9bd094a41572ed7b8f5013950914d9"
+    },
+    {
+      "path": "avatars/hog-hokusai-hog.png",
+      "sha": "dce7b38490f78f6b6ebbda050e33093f429947d9"
+    },
+    {
+      "path": "avatars/hog-hoodie.png",
+      "sha": "50c524e262451eaf0be5f1f96e6f734ad98ab59a"
+    },
+    {
+      "path": "avatars/hog-ink-portrait.png",
+      "sha": "bf45d96dd20c8a60aaaf5bca8c99ab1d37173597"
+    },
+    {
+      "path": "avatars/hog-ink-spikes.png",
+      "sha": "d4016fc376986161ad18251d12d322fead95b41d"
+    },
+    {
+      "path": "avatars/hog-iron-snout.png",
+      "sha": "4a1d477e087d7531d84457b2b4874903fa5e8291"
+    },
+    {
+      "path": "avatars/hog-jungle-brawler.png",
+      "sha": "eb79b18ce26911b92e603ed71bcc1d9ea76c946b"
+    },
+    {
+      "path": "avatars/hog-kimono.png",
+      "sha": "5f0a02d3566a5f9a749c64273b8a4f1238d6287a"
+    },
+    {
+      "path": "avatars/hog-laser-blaster.png",
+      "sha": "85dea82e166c863b89c43e6e297f477d3ba54149"
+    },
+    {
+      "path": "avatars/hog-lava-walker.png",
+      "sha": "61c5b7cf07f263ca0b421ab90311015626363feb"
+    },
+    {
+      "path": "avatars/hog-lavender-puff.png",
+      "sha": "be2509c26a6dbc36b6a8db328348abc863145f45"
+    },
+    {
+      "path": "avatars/hog-leather-ranger.png",
+      "sha": "78d70a9de0e94d80c0ef2cf3a9558a463b95dd32"
+    },
+    {
+      "path": "avatars/hog-leather-scout.png",
+      "sha": "12188ac5def731ce6a3a70250d1675efd86e7a79"
+    },
+    {
+      "path": "avatars/hog-librarian.png",
+      "sha": "d47cf5520b8bd74c2962c700400dfd34fc71c3d9"
+    },
+    {
+      "path": "avatars/hog-lilac-gown.png",
+      "sha": "e2356f98448664256db67224377f622d9ba25019"
+    },
+    {
+      "path": "avatars/hog-little-sepia.png",
+      "sha": "71b27b60b6fe9a55213b5d687a12f2446ee040b3"
+    },
+    {
+      "path": "avatars/hog-mandala.png",
+      "sha": "92e737fc56016d52c136dce525ee9f25ef6ecaa2"
+    },
+    {
+      "path": "avatars/hog-mariachi.png",
+      "sha": "53943e222894d21af075d80b21a5c238f4a6a8b6"
+    },
+    {
+      "path": "avatars/hog-midnight.png",
+      "sha": "74a324f66595f66088d64d043c5c0113c6b3b34b"
+    },
+    {
+      "path": "avatars/hog-mushroom-glen.png",
+      "sha": "0d9688c6e438a1132e1e0f825b66d0b3c7cca9d0"
+    },
+    {
+      "path": "avatars/hog-mushroom-hog.png",
+      "sha": "a52fb512ecb5cec1674f4d454e64a5d4c933a583"
+    },
+    {
+      "path": "avatars/hog-mystic-mane.png",
+      "sha": "0e3bb64b03f554cdff5c10e8223d1f74b699cf16"
+    },
+    {
+      "path": "avatars/hog-neon-runner.png",
+      "sha": "f3bd38680ed05fb5938dd479db933ff6bb441be1"
+    },
+    {
+      "path": "avatars/hog-neon-visor.png",
+      "sha": "8f65ae3262dbd0a40aba499b21fc0d4f12946981"
+    },
+    {
+      "path": "avatars/hog-night-garden.png",
+      "sha": "98a051a98261b2dcd5d80d98dd4d1887e1881349"
+    },
+    {
+      "path": "avatars/hog-night-prowler.png",
+      "sha": "66bf4cff8f517594e395fa501948be8f621bf15f"
+    },
+    {
+      "path": "avatars/hog-ninja-hog.png",
+      "sha": "3914ba60665b1699190a54eb445e37845de9c1dc"
+    },
+    {
+      "path": "avatars/hog-office-hog.png",
+      "sha": "4076c42a7864e3d318cf16d402d437c60abe1f3f"
+    },
+    {
+      "path": "avatars/hog-old-master.png",
+      "sha": "7606817eec19ffc608460c272c112980e56445ba"
+    },
+    {
+      "path": "avatars/hog-pencil-hog.png",
+      "sha": "07415a343218b2ebf655e6ec92a4496cefa3346d"
+    },
+    {
+      "path": "avatars/hog-professor.png",
+      "sha": "93514ad58f143f9a4991370ec916e8cb6f332410"
+    },
+    {
+      "path": "avatars/hog-psychedelic.png",
+      "sha": "19acc5d1360655bb47e85e58d46e1c9951ebb785"
+    },
+    {
+      "path": "avatars/hog-rain-hat.png",
+      "sha": "7d7be347213c018d89d37d8f25755c8de161424b"
+    },
+    {
+      "path": "avatars/hog-rainbow-meadow.png",
+      "sha": "fe5a33e40f482c6215536811fb12c6dac7f8cdf2"
+    },
+    {
+      "path": "avatars/hog-ranger.png",
+      "sha": "6b9d789e757c8bb42afa0f244829b29619983669"
+    },
+    {
+      "path": "avatars/hog-rebel.png",
+      "sha": "afb9abdaae6164f6b2e1a89a574ba8aa1a0fe756"
+    },
+    {
+      "path": "avatars/hog-red-coat.png",
+      "sha": "09fc7031d630b802af9adbe140830f1964b37d2c"
+    },
+    {
+      "path": "avatars/hog-red-dress.png",
+      "sha": "3f26ee035243595d6290dc5cbb22a83a976dfc5e"
+    },
+    {
+      "path": "avatars/hog-red-eye-visor.png",
+      "sha": "2e00f7405db670a265a18fff95d2fb68678c1a47"
+    },
+    {
+      "path": "avatars/hog-red-kimono.png",
+      "sha": "29098b4212f1633972e7a7872833e060f12e4460"
+    },
+    {
+      "path": "avatars/hog-red-scarf.png",
+      "sha": "4e29ec7d197f353bc8cfd3d04bbd53ea60339c45"
+    },
+    {
+      "path": "avatars/hog-red-suit.png",
+      "sha": "9b20ef7876a4395c962c10585d5ae231d3c3fc0a"
+    },
+    {
+      "path": "avatars/hog-rocker.png",
+      "sha": "d12c114abbca1b40773ce5c3baa0853ee47d033e"
+    },
+    {
+      "path": "avatars/hog-royal-portrait.png",
+      "sha": "08b7906df8dbd3f16d38d9549530fc29ee27a4a2"
+    },
+    {
+      "path": "avatars/hog-shades.png",
+      "sha": "c95ca5f04198194a56a02e59d65a995528fb3b07"
+    },
+    {
+      "path": "avatars/hog-shadow-glow.png",
+      "sha": "b4d8f419d003a7f2a93292625097a1d5d82711d5"
+    },
+    {
+      "path": "avatars/hog-silk-robe.png",
+      "sha": "0507995512793d0d4fe419a5e76a60368c8a1a94"
+    },
+    {
+      "path": "avatars/hog-silver-classic.png",
+      "sha": "a9ac0b88ed6250dff6d370563f2cc95d6d00c315"
+    },
+    {
+      "path": "avatars/hog-sitting-pretty.png",
+      "sha": "769afea2b1edbb033b4795059a4b375a145fe22f"
+    },
+    {
+      "path": "avatars/hog-skater.png",
+      "sha": "35611239063a33439b783cb2e0e1d2d3c37afc4c"
+    },
+    {
+      "path": "avatars/hog-sorcerer.png",
+      "sha": "582c3e29fcb5d224ff648c1e8844e99813382208"
+    },
+    {
+      "path": "avatars/hog-space-mechanic.png",
+      "sha": "85903621ac5aa492d4c02736d558b1a4dc06d470"
+    },
+    {
+      "path": "avatars/hog-spear-runner.png",
+      "sha": "48d76dff223f7da5a80d30958781d1bd848831b8"
+    },
+    {
+      "path": "avatars/hog-spike-burst.png",
+      "sha": "fd67a3cd676f90f3e65d4fd9d1861b82f3bdc906"
+    },
+    {
+      "path": "avatars/hog-spike-tunnel.png",
+      "sha": "583349e0252c3a23d7bcab634337a0d98743cd64"
+    },
+    {
+      "path": "avatars/hog-spirit-mandala.png",
+      "sha": "697a323164476f0688e9315a77f543f921bbde39"
+    },
+    {
+      "path": "avatars/hog-spotlight.png",
+      "sha": "1a6ab307a7d5c1630d4563cfb93d4b2ad165284b"
+    },
+    {
+      "path": "avatars/hog-stained-glass.png",
+      "sha": "2a6f2cc317a181c163596b8aa63202ed6fe83461"
+    },
+    {
+      "path": "avatars/hog-steampunk.png",
+      "sha": "fb45ce7330a991321256e7d6e0790eb542bfecc0"
+    },
+    {
+      "path": "avatars/hog-stone-mask.png",
+      "sha": "ee1c71058514186722c88c0034b0c7cd968e8064"
+    },
+    {
+      "path": "avatars/hog-street-style.png",
+      "sha": "47d470c3fe0eadfe3ad754952d6c9b65ad781d35"
+    },
+    {
+      "path": "avatars/hog-studded-jacket.png",
+      "sha": "31fc628108ba9235f8522448a2f96cf6d2280dd1"
+    },
+    {
+      "path": "avatars/hog-study-nook.png",
+      "sha": "694b20b2df8749f3379596f55a4fadb05e1b83ab"
+    },
+    {
+      "path": "avatars/hog-sunburst.png",
+      "sha": "3af25755fc63e01cbcba90092be7015dcc3d0f55"
+    },
+    {
+      "path": "avatars/hog-super-hog.png",
+      "sha": "6e47acc4ad3941f566f845041e46fdfb539fc204"
+    },
+    {
+      "path": "avatars/hog-swordmaster.png",
+      "sha": "e08646378671b3bf8608397bbe21b7aa4798c198"
+    },
+    {
+      "path": "avatars/hog-teacup.png",
+      "sha": "807e66ecfaf799035c94f467cc39362872fae316"
+    },
+    {
+      "path": "avatars/hog-teal-punk.png",
+      "sha": "fde7861aae5328e44c81ec1f7d8b5d0f5b14082a"
+    },
+    {
+      "path": "avatars/hog-temple-guardian.png",
+      "sha": "85300d758383d15ff7d8a3fbfc567387a7dffca3"
+    },
+    {
+      "path": "avatars/hog-tinkerer.png",
+      "sha": "d33ce9fe86c055d722fc660d7e15e7dcc23c5794"
+    },
+    {
+      "path": "avatars/hog-top-hat.png",
+      "sha": "e992bd74b3f8ba74cd818f0849b908c907e2ba77"
+    },
+    {
+      "path": "avatars/hog-toy-hog.png",
+      "sha": "33dcef81dfcaa8c343906e2d59b34f8069af2513"
+    },
+    {
+      "path": "avatars/hog-tree-stump.png",
+      "sha": "cf44ba158ab1c845fe5538198bcb7f0af7dcb441"
+    },
+    {
+      "path": "avatars/hog-tribal-hog.png",
+      "sha": "c33a78bbacb09d64daa4e798cd19fd56a4ddf2ef"
+    },
+    {
+      "path": "avatars/hog-tweed-gent.png",
+      "sha": "73a16c24b6b999f1c4040e71d6995a011bcb3f1e"
+    },
+    {
+      "path": "avatars/hog-ukiyo-e.png",
+      "sha": "09333c5eaf6e36e6c2e563f9e837ba08d9573407"
+    },
+    {
+      "path": "avatars/hog-vintage-plate.png",
+      "sha": "5657f4eefcd732f6e79f7ffb20ecd65b0637f94b"
+    },
+    {
+      "path": "avatars/hog-waistcoat.png",
+      "sha": "db42df79008145127d82a3c9a67e41eb93874fed"
+    },
+    {
+      "path": "avatars/hog-wanderer.png",
+      "sha": "00eba0ea6aa575c9b85c99c55524f4ec27db8eb1"
+    },
+    {
+      "path": "avatars/hog-watercolor.png",
+      "sha": "89e6f00a1a9a9adf71cd57dcaff8034ef1584968"
+    },
+    {
+      "path": "avatars/hog-white-shades.png",
+      "sha": "ae13dbda33e5e83f4f42ee29824d4c214aa98a18"
+    },
+    {
+      "path": "avatars/hog-wild-hunter.png",
+      "sha": "007f43ddb397c48e1eb4921b00a207fa44f8f05b"
+    },
+    {
+      "path": "avatars/hog-wild-spikes.png",
+      "sha": "accf62a2efbbbcb20a80faee8906bff4383cf878"
+    },
+    {
+      "path": "avatars/hog-woodland-path.png",
+      "sha": "824a02887a45b8ce84cc10c5cdb27e2a30ad98ab"
+    },
+    {
+      "path": "avatars/hog-yellow-collar.png",
+      "sha": "766c673eda764ff83a64f93446161e09720151b8"
+    },
+    {
+      "path": "avatars/inferno-sentinel.png",
+      "sha": "93d6974a973f34edda930859233d07bbbccbbec1"
+    },
+    {
+      "path": "avatars/jade.png",
+      "sha": "51dc4e90db7ae3f464cac0c2c0c52437f020d162"
+    },
+    {
+      "path": "avatars/little-green.png",
+      "sha": "0c8e805a16a735e4470b7a6dcb8553b80f5f6ed2"
+    },
+    {
+      "path": "avatars/monster.png",
+      "sha": "049ddaae6fe155a785f2e559c793dbeb8c194d14"
+    },
+    {
+      "path": "avatars/neon-fox.png",
+      "sha": "60c4021599906c00db9f3a1f2d6ad87c8e860c5b"
+    },
+    {
+      "path": "avatars/night-wolf.png",
+      "sha": "9d2e9902a0e2f8ecadb0aac0905a0c169a2fe962"
+    },
+    {
+      "path": "avatars/norseman.png",
+      "sha": "52af349cd6b00334999b4a8e52d19c28f0f65833"
+    },
+    {
+      "path": "avatars/owl-wing.png",
+      "sha": "befc36a3876a7986621eb65e91eab6062cea5888"
+    },
+    {
+      "path": "avatars/phantom.png",
+      "sha": "40ee2c5f73d155b019a5ceb571f89db51f181844"
+    },
+    {
+      "path": "avatars/pirate.png",
+      "sha": "8d294f8292d4cccd76fe97e04f9caee31432ab43"
+    },
+    {
+      "path": "avatars/reaper.png",
+      "sha": "37db4062a8d367d9dfdf5e28248060f135eed92d"
+    },
+    {
+      "path": "avatars/robo.png",
+      "sha": "343627e0dc7b2632f54195c51006fc9880cf29fe"
+    },
+    {
+      "path": "avatars/royal-ace.png",
+      "sha": "f9b1418b1b77767eb4371df0fc19b50bf4707cf1"
+    },
+    {
+      "path": "avatars/sentinel.png",
+      "sha": "62c395f58d3460375d8cb9146970bcf11a1a3059"
+    },
+    {
+      "path": "avatars/shadow.png",
+      "sha": "2b6701c5449c5480b5d7ffa686645e86b29909ad"
+    },
+    {
+      "path": "avatars/skye.png",
+      "sha": "0cacc26034c5e6cb641a325529b9c19380fde7dc"
+    },
+    {
+      "path": "avatars/static.png",
+      "sha": "a8532dacfa4b451b0b9cd402bdc476ce72c83175"
+    },
+    {
+      "path": "avatars/storm-viking.png",
+      "sha": "dd95a1f8b9018ac43a62d8ee2eb2f91d75b2f614"
+    },
+    {
+      "path": "avatars/viking.png",
+      "sha": "f67ccd30eb2a165bfb354281c4dc11e863d30497"
+    },
+    {
+      "path": "avatars/violet.png",
+      "sha": "551bb3ba6b579537fbead8d49501b3c2d839e2b6"
+    },
+    {
+      "path": "emotes/aghast.png",
+      "sha": "a5183ef2a2fd7654d55b0033dbb60521c732f16b"
+    },
+    {
+      "path": "emotes/alien.png",
+      "sha": "54abdd942a3fdee6354117ab760e107d2beb6537"
+    },
+    {
+      "path": "emotes/angel.png",
+      "sha": "dd0af2a6b073bb4ff1774844453945f2ce07d9d8"
+    },
+    {
+      "path": "emotes/annoyed.png",
+      "sha": "c8cd721cd264f437f087cccaeecf58151b8c3357"
+    },
+    {
+      "path": "emotes/beaming.png",
+      "sha": "515a2fd00815301de2c33be0ff9f9ec31d707471"
+    },
+    {
+      "path": "emotes/big-smile.png",
+      "sha": "decf12f4dbcb61ef80157df6079f0a291c083d1e"
+    },
+    {
+      "path": "emotes/biohazard.png",
+      "sha": "1ff07c2a7e6eb36642ccc26af87989e5e99c756c"
+    },
+    {
+      "path": "emotes/blah.png",
+      "sha": "86e2876cc8b1605789c6c8305032e906fc95f5ad"
+    },
+    {
+      "path": "emotes/blank.png",
+      "sha": "da1cf8aa3d0e5be2469944d7dbc5e2a99dd92d45"
+    },
+    {
+      "path": "emotes/bliss.png",
+      "sha": "e2fd86b46ccddaaa4cd3a180fd3d45fa01c19ac5"
+    },
+    {
+      "path": "emotes/blue-gasp.png",
+      "sha": "f4addcb593485fac6a89eed8a4b47574144ae3ad"
+    },
+    {
+      "path": "emotes/blue-grin.png",
+      "sha": "6e8785003c2a3b8c2bbb54611c26dcdedd84b5f1"
+    },
+    {
+      "path": "emotes/blue-smile.png",
+      "sha": "765aed507880500e5549b45d357fe2940719727f"
+    },
+    {
+      "path": "emotes/blush.png",
+      "sha": "4d185995ef2b0079ddbf710b574666ea08109ed3"
+    },
+    {
+      "path": "emotes/bonk.png",
+      "sha": "e31e0e678e038e1b5c8f0377282462bcf1896b32"
+    },
+    {
+      "path": "emotes/boss.png",
+      "sha": "f31f6ee144c70ba05aa9aeabd029ff9e4ee83ae8"
+    },
+    {
+      "path": "emotes/builder.png",
+      "sha": "1efe5baad3cd19453a8f71eaedad56c2c9afda31"
+    },
+    {
+      "path": "emotes/bye-bye.png",
+      "sha": "9e1938927ffe825f2ad8f6354013daf952f26294"
+    },
+    {
+      "path": "emotes/call-me.png",
+      "sha": "3ca0dcfc6b1e45a286e096bfe721af68ed71d6d5"
+    },
+    {
+      "path": "emotes/cat.png",
+      "sha": "f146557b3eff6e745c173f99183e6c10ad4223d4"
+    },
+    {
+      "path": "emotes/cheeky.png",
+      "sha": "c3c4e29bfd917c02b7f1a3d2ae2d8725d6ba9487"
+    },
+    {
+      "path": "emotes/cheery.png",
+      "sha": "f198bba392c26bb0ebc7671cbbf9057340635639"
+    },
+    {
+      "path": "emotes/clown.png",
+      "sha": "8351afe921a96731bb773e4bceefc56194c6544d"
+    },
+    {
+      "path": "emotes/confused.png",
+      "sha": "6724055f54c02321f3fdc95307615a268a10ece0"
+    },
+    {
+      "path": "emotes/cringe.png",
+      "sha": "05a8a02fa4c3bf36f5e8a9cf48895d1988d19f7a"
+    },
+    {
+      "path": "emotes/delight.png",
+      "sha": "655c64fb3fbb95548a9e11458bced4438d2ab25e"
+    },
+    {
+      "path": "emotes/devil.png",
+      "sha": "66b775fbe314e2d5e5659e51170b6452394e5772"
+    },
+    {
+      "path": "emotes/drool.png",
+      "sha": "a77e346338e256e54266b31a2990ec7e52b0aea6"
+    },
+    {
+      "path": "emotes/embarrassed.png",
+      "sha": "3f6e7fb7cbf5013af648b64f4806356e0b0604bb"
+    },
+    {
+      "path": "emotes/eye-roll.png",
+      "sha": "28d888d6c77d4ea14461186ec2c8028eaea82aec"
+    },
+    {
+      "path": "emotes/for-you.png",
+      "sha": "325eec21e237be17e75521e3d01b263598ef7702"
+    },
+    {
+      "path": "emotes/frown.png",
+      "sha": "39e9e2ac1b94b48f0f05f62157936d549b60c166"
+    },
+    {
+      "path": "emotes/furious.png",
+      "sha": "55515853828d16b91f2fd0912040a114979f0a6f"
+    },
+    {
+      "path": "emotes/gasp.png",
+      "sha": "331cce772b6d587cd0dc5ce3377724aae1259d76"
+    },
+    {
+      "path": "emotes/geek.png",
+      "sha": "d6aadbe24cd610d324519474a5570e95bcc5857c"
+    },
+    {
+      "path": "emotes/glum.png",
+      "sha": "ea5dfeedd1f318a331ccaa2c7067acfecbaedd69"
+    },
+    {
+      "path": "emotes/goofy.png",
+      "sha": "ef4e22c642fa7e5865fa511fea6622c8af7d4761"
+    },
+    {
+      "path": "emotes/grumpy.png",
+      "sha": "8b18a5d02dbf1c8d8b83294cd2760509ec44a14b"
+    },
+    {
+      "path": "emotes/heart-eyes.png",
+      "sha": "d5e8c8bd1ec46ac92e8725f7f060ef9741d4e7cb"
+    },
+    {
+      "path": "emotes/huh.png",
+      "sha": "75e7eaa2adefab39fac1ad36329414fa53649cbf"
+    },
+    {
+      "path": "emotes/jamming.png",
+      "sha": "3311b5c1e70d6445a23489f52919401579fb77b6"
+    },
+    {
+      "path": "emotes/kissy.png",
+      "sha": "4fed9d334dcfa271021f08525941ea76406eddb5"
+    },
+    {
+      "path": "emotes/knocked-out.png",
+      "sha": "c6e3c4cfb582b0f9603ae50149068775dfe818f0"
+    },
+    {
+      "path": "emotes/little-angel.png",
+      "sha": "318a8041530594fc7baf1a75819674ec4ebec507"
+    },
+    {
+      "path": "emotes/love-you.png",
+      "sha": "ae74f603ca2d3b42dab66d7ec5b3f6ce83de01a2"
+    },
+    {
+      "path": "emotes/masked.png",
+      "sha": "8e3ef0149eedb7abaf9116d7ea8ccbe918de6840"
+    },
+    {
+      "path": "emotes/meh.png",
+      "sha": "21bb35151b7a7656ba50b25f7b79c8827b0f68e1"
+    },
+    {
+      "path": "emotes/money.png",
+      "sha": "e735860e2b2d7036b42b73037143a6929e0047e4"
+    },
+    {
+      "path": "emotes/moo.png",
+      "sha": "461881ace9add94598a2ed374eb07abb3a068ad6"
+    },
+    {
+      "path": "emotes/nerd.png",
+      "sha": "fb15b4dfc96d05ce835515b59d2361e9fc30a502"
+    },
+    {
+      "path": "emotes/nervous.png",
+      "sha": "fedb09e9e32ec51035e91f7cb4d136f4c0ca1dcf"
+    },
+    {
+      "path": "emotes/no-comment.png",
+      "sha": "b6ccddf07d88ea7dce41492688496a89a02585f4"
+    },
+    {
+      "path": "emotes/no-way.png",
+      "sha": "ec89fa5b98b9bd5ab745fc50b7815adb5bcb56ba"
+    },
+    {
+      "path": "emotes/oh-my.png",
+      "sha": "2cad5095abe08f5b0ef9c1adb0144c035ad19214"
+    },
+    {
+      "path": "emotes/ooh.png",
+      "sha": "02ed6dac1fd38ea84ed0d8bf86f56c468ef75894"
+    },
+    {
+      "path": "emotes/ouch.png",
+      "sha": "950f72442ba2e4a16745e8f0b3eddeeb3e4d6d77"
+    },
+    {
+      "path": "emotes/pensive.png",
+      "sha": "2c67f018c27e0b142e276b2de99a41a00edf58e8"
+    },
+    {
+      "path": "emotes/phew.png",
+      "sha": "fcf401f52271874a1278a238ba7c8d6303ec5447"
+    },
+    {
+      "path": "emotes/piggy.png",
+      "sha": "5f1a178ab43723d87da0f6de37215d05feeb1adb"
+    },
+    {
+      "path": "emotes/pirate.png",
+      "sha": "6888d8fe1de4e6d9b34fafe4d6d4387da4e180c2"
+    },
+    {
+      "path": "emotes/puppy.png",
+      "sha": "1c1dc63d7ab887324f7fd5bdf7ff43f114e813cb"
+    },
+    {
+      "path": "emotes/radioactive.png",
+      "sha": "d3bc3720427b3cf9e7c01163bb97c0c90d641a81"
+    },
+    {
+      "path": "emotes/raspberry.png",
+      "sha": "b0098fa136b3d079982afb45563f35b87ac50e66"
+    },
+    {
+      "path": "emotes/sad.png",
+      "sha": "9a8da6ec7331a8d5ce19e20f5689f4d6244f70fe"
+    },
+    {
+      "path": "emotes/scheming.png",
+      "sha": "5bc1e28d1b43a7dafea903673abf17dad86c4efe"
+    },
+    {
+      "path": "emotes/scream.png",
+      "sha": "338f540ec86e5239163b92dd54bed4c41f995b2c"
+    },
+    {
+      "path": "emotes/serious.png",
+      "sha": "3169fdaf30326510ab296583dc7023781dda5111"
+    },
+    {
+      "path": "emotes/shh.png",
+      "sha": "06a3f6c16ba9e5ac1b2e0e21be02de5944ff06a1"
+    },
+    {
+      "path": "emotes/shocked.png",
+      "sha": "258a99eacfd11e99b19d947818d325f9c3a469c5"
+    },
+    {
+      "path": "emotes/sick.png",
+      "sha": "eecfdd23671e2c6c189eed6cde62a89f9ddf4d2a"
+    },
+    {
+      "path": "emotes/silly.png",
+      "sha": "76bfee0a4361e62032c5cd659c2e9397044fe5a5"
+    },
+    {
+      "path": "emotes/sleepy.png",
+      "sha": "45a53fcf3662441c9431a0d10d25ec957b307c76"
+    },
+    {
+      "path": "emotes/smooch.png",
+      "sha": "977eedfda196f2293b537236e5de059b586b97a9"
+    },
+    {
+      "path": "emotes/smug.png",
+      "sha": "6e7520d6c8522a2395c515c175f90f7c257ec5ed"
+    },
+    {
+      "path": "emotes/sneaky.png",
+      "sha": "98c07452539ad2eff78f4d821c88ccf0dffc689f"
+    },
+    {
+      "path": "emotes/snooze.png",
+      "sha": "35a67dcc0c8a99537ffd5a21e5acbded462c67ff"
+    },
+    {
+      "path": "emotes/sob.png",
+      "sha": "8744a4040a3aaef3957f94ff7981f95d53e5b081"
+    },
+    {
+      "path": "emotes/squint-grin.png",
+      "sha": "b3bf1d73a4f75a2eacb14c9fc4bff7c17cde7958"
+    },
+    {
+      "path": "emotes/stop.png",
+      "sha": "f18c43dd5d3f56b0ee09845fd7c8af8e8e2b3bf1"
+    },
+    {
+      "path": "emotes/sunglasses.png",
+      "sha": "305b618b290241bfebd6a4bd27c391e110c8424e"
+    },
+    {
+      "path": "emotes/tears-of-joy.png",
+      "sha": "f416e288904662d461f668ae36e8b31b1270f3c6"
+    },
+    {
+      "path": "emotes/teary.png",
+      "sha": "1d9973de696396f1e0568d372886041832468387"
+    },
+    {
+      "path": "emotes/thinking.png",
+      "sha": "5e03b084694c35169506c662fc4c2be98f255052"
+    },
+    {
+      "path": "emotes/thumbs-down.png",
+      "sha": "7f179fd79a840d7f8386b7cbad199f9d2462d2e0"
+    },
+    {
+      "path": "emotes/toothy-grin.png",
+      "sha": "ac28dd8e396a4410d86ee10403254c3e5e19eaef"
+    },
+    {
+      "path": "emotes/unimpressed.png",
+      "sha": "81854171c0c666051e5d704d34c0c1976f6fe286"
+    },
+    {
+      "path": "emotes/unsure.png",
+      "sha": "f05b037aa07ad1c27ebc8e1e097ea86ae968d701"
+    },
+    {
+      "path": "emotes/upset.png",
+      "sha": "f4e35a549183c5bfca7eb5ab866e7aa147937cb6"
+    },
+    {
+      "path": "emotes/vampire.png",
+      "sha": "5fb992411346ebc6d53886f046351e0ff86666be"
+    },
+    {
+      "path": "emotes/wave.png",
+      "sha": "67c85414d309f3ed9b7019d0a0b55eef4864ada4"
+    },
+    {
+      "path": "emotes/wf-ash-moth.png",
+      "sha": "3966a760931b57c71e1dfd4440e7a84251789873"
+    },
+    {
+      "path": "emotes/wf-bog-frog.png",
+      "sha": "580d5f0086a7833f3dff623d120dcd10faf0883a"
+    },
+    {
+      "path": "emotes/wf-bone-hollow-a.png",
+      "sha": "9baea8fbf6e611797d3a218138ca9d5ec19c0d65"
+    },
+    {
+      "path": "emotes/wf-bone-hollow-b.png",
+      "sha": "3c6a12b8de7e19af2320b9abc8438fc47618b07b"
+    },
+    {
+      "path": "emotes/wf-bone-raven.png",
+      "sha": "31c6cc6090cfca4a98e74bc70b0a94833cdca829"
+    },
+    {
+      "path": "emotes/wf-cinder-ridge-a.png",
+      "sha": "7318b540424e5c538828309a5f1bac21b826b9c1"
+    },
+    {
+      "path": "emotes/wf-cinder-ridge-b.png",
+      "sha": "2a78fbc28810d8da71e5467e51e14526d519ae11"
+    },
+    {
+      "path": "emotes/wf-cloud-sheep.png",
+      "sha": "7e960005c27ef7a8952e128f8d410dcbc138df36"
+    },
+    {
+      "path": "emotes/wf-crystal-beetle.png",
+      "sha": "e66ddbf8e03311985458a49f13839b28351b4654"
+    },
+    {
+      "path": "emotes/wf-crystal-cavern-a.png",
+      "sha": "166cab20fa91aed28f6472b038010f7587e05ae9"
+    },
+    {
+      "path": "emotes/wf-crystal-cavern-b.png",
+      "sha": "eadb60a905091d717f3644327dd824a9e878bd37"
+    },
+    {
+      "path": "emotes/wf-crystal-narwhal.png",
+      "sha": "43758d3862606ba7da79dc65d54604e3a0426ca6"
+    },
+    {
+      "path": "emotes/wf-ember-imp.png",
+      "sha": "d9b17bdb82bbb07840d5ad16b52de85cb436583f"
+    },
+    {
+      "path": "emotes/wf-emberpeak-a.png",
+      "sha": "285d70f77435bef995a92789839e19592ab0483c"
+    },
+    {
+      "path": "emotes/wf-emberpeak-b.png",
+      "sha": "44cf77a266beaafd27c4853ecb7d90cf6a54afe4"
+    },
+    {
+      "path": "emotes/wf-feather-canopy-a.png",
+      "sha": "6321e428c322c93848b6cb2212974d95fd30e6ff"
+    },
+    {
+      "path": "emotes/wf-feather-canopy-b.png",
+      "sha": "d453eed04ed41fcc3a66776218fe470ef80d148b"
+    },
+    {
+      "path": "emotes/wf-fire-griffin.png",
+      "sha": "54118767ae28a220f3e8cd4e1f00c2ab1257ba2d"
+    },
+    {
+      "path": "emotes/wf-fire-wisp.png",
+      "sha": "926268ea6e2ee626a500158e8faf037607d22d33"
+    },
+    {
+      "path": "emotes/wf-forest-unicorn.png",
+      "sha": "73e9dbcf4e101599789872ec82c7bd18229d7180"
+    },
+    {
+      "path": "emotes/wf-frost-owl.png",
+      "sha": "2a1512fe6f1ca9483c53efa42121dc95d8192f84"
+    },
+    {
+      "path": "emotes/wf-frost-yeti.png",
+      "sha": "574500f6b3452352364d7a2cf3f5fe06e3e0f417"
+    },
+    {
+      "path": "emotes/wf-frostmere-a.png",
+      "sha": "35ded15d3112abe9e12edb9ed40b5c3731f58a84"
+    },
+    {
+      "path": "emotes/wf-frostmere-b.png",
+      "sha": "ccfc4b163dea5b47f5df0ffcc0e5d7a8626aa487"
+    },
+    {
+      "path": "emotes/wf-gale-hawk.png",
+      "sha": "a786a78649a28c291b730d577c5fc44dc26ba91b"
+    },
+    {
+      "path": "emotes/wf-gale-spire-a.png",
+      "sha": "cb4620ad77da81d4f1b907ccf9c0a84c4d54ff42"
+    },
+    {
+      "path": "emotes/wf-gale-spire-b.png",
+      "sha": "5751823517a3c1fbe8272fd545c70776343008d1"
+    },
+    {
+      "path": "emotes/wf-geode-spirit.png",
+      "sha": "d68063f690b5bc861de88d291bfa12ee24e0bf2d"
+    },
+    {
+      "path": "emotes/wf-ghost-nautilus.png",
+      "sha": "e21f9d6fafb64c8b9b91cd0fd33a13265c54c417"
+    },
+    {
+      "path": "emotes/wf-glacier-deep-a.png",
+      "sha": "152b3df51b3b3ec7dd4e0e9c1c1743b165a4205d"
+    },
+    {
+      "path": "emotes/wf-glacier-deep-b.png",
+      "sha": "7f83398ee5b3661918274295eef6968b74a47593"
+    },
+    {
+      "path": "emotes/wf-gloom-marsh-a.png",
+      "sha": "bde7977ae2c2ba0be1e67501b1d50e55df4b6101"
+    },
+    {
+      "path": "emotes/wf-gloom-marsh-b.png",
+      "sha": "5ed9ba5c0cd9f32705d2fea67accf8571aa2ce7a"
+    },
+    {
+      "path": "emotes/wf-gloom-slime.png",
+      "sha": "1f422ce4d49c9b94a3ac729322cb38b084c50b7d"
+    },
+    {
+      "path": "emotes/wf-jungle-toad.png",
+      "sha": "dfcad35db95376c1c282c52caf151817d460abe6"
+    },
+    {
+      "path": "emotes/wf-magma-hollow-a.png",
+      "sha": "be06400a93eaf4f9ecb29b9ef5e3fd0f36f16b5c"
+    },
+    {
+      "path": "emotes/wf-magma-hollow-b.png",
+      "sha": "6b28d8debc4ddb990ec40a18f05291034ac72013"
+    },
+    {
+      "path": "emotes/wf-magma-tortoise.png",
+      "sha": "f156b8a48a0f03f8a805818a5ac20fe76ee9d6c3"
+    },
+    {
+      "path": "emotes/wf-moss-bear.png",
+      "sha": "8ed19d7b761ab521214c5b124955800a6a69c853"
+    },
+    {
+      "path": "emotes/wf-mushroom-myconid-sprite.png",
+      "sha": "5038452efbf9985c3e24c8da43a58d907775f4de"
+    },
+    {
+      "path": "emotes/wf-penguin-brute.png",
+      "sha": "7275c662a6670a909557ce45c1ca879f084f8630"
+    },
+    {
+      "path": "emotes/wf-rose-crowned-dryad.png",
+      "sha": "1ef5161d47532e0de987f3c7a23961e400c17f26"
+    },
+    {
+      "path": "emotes/wf-ruby-slug.png",
+      "sha": "706ca4c21bdb4e90b9c51a575684e8a730d4f3de"
+    },
+    {
+      "path": "emotes/wf-shadow-panther.png",
+      "sha": "804f1e7d543f6eebb53fce6727209d23886560e2"
+    },
+    {
+      "path": "emotes/wf-silver-tundra-a.png",
+      "sha": "3e8af2d06fb43728d284e700ba277595b121b697"
+    },
+    {
+      "path": "emotes/wf-silver-tundra-b.png",
+      "sha": "2f45f2e64e4871dd164e742ad2c4bdfd9c87961d"
+    },
+    {
+      "path": "emotes/wf-skeleton-warrior.png",
+      "sha": "c3f08645e7fb70cc801087b4ba4cedd801011f76"
+    },
+    {
+      "path": "emotes/wf-snow-hare.png",
+      "sha": "9e619e63b7e80f43ae4dec9a1c382dacbf6e4f52"
+    },
+    {
+      "path": "emotes/wf-snow-lynx.png",
+      "sha": "1047d588f8c64b0d60f02039558319e363e41c27"
+    },
+    {
+      "path": "emotes/wf-storm-crow.png",
+      "sha": "a455ac8dc107727d800c195b78c4edbce1f3c2d0"
+    },
+    {
+      "path": "emotes/wf-stormreach-a.png",
+      "sha": "7abf6e459b5e922de5bd5218f190e9782f6480b5"
+    },
+    {
+      "path": "emotes/wf-stormreach-b.png",
+      "sha": "d269c87c75df180ebbfe9871b8621587f13bfb26"
+    },
+    {
+      "path": "emotes/wf-thorn-hedgehog.png",
+      "sha": "1d8125082e554efed2b6b0ae3ee9136f5db5ca48"
+    },
+    {
+      "path": "emotes/wf-thorn-maze-a.png",
+      "sha": "750ff263d0e6f46cfd10b82e42c8632d9a0a6219"
+    },
+    {
+      "path": "emotes/wf-thorn-maze-b.png",
+      "sha": "98dc3c9fdcf4fc51d0bfae5e042379ea3b566ac4"
+    },
+    {
+      "path": "emotes/wf-thunder-ram.png",
+      "sha": "17c6d8fe4e378c99e2d8e405c61f2f98cc547db4"
+    },
+    {
+      "path": "emotes/wf-tide-abyss-a.png",
+      "sha": "5f3bf5121116e31afd25736f6e00a5dc6af58663"
+    },
+    {
+      "path": "emotes/wf-tide-abyss-b.png",
+      "sha": "4a96f76d65b23816e9bb81b827f8744a94982ad4"
+    },
+    {
+      "path": "emotes/wf-tide-anglerfish.png",
+      "sha": "9e765533878486c99a6c882949559c2081bb667b"
+    },
+    {
+      "path": "emotes/wf-umbral-depths-a.png",
+      "sha": "5c776210d8b9ee9da57f05d84e3c95c0e25a70c4"
+    },
+    {
+      "path": "emotes/wf-umbral-depths-b.png",
+      "sha": "7cb90d5324a0ec290abb0dfc155467a60c72afc4"
+    },
+    {
+      "path": "emotes/wf-umbral-moth.png",
+      "sha": "7230479ea328d33023bd34665822bd1bc378c70d"
+    },
+    {
+      "path": "emotes/wf-verdant-coil-a.png",
+      "sha": "581bc792706edcc947a574b442cc40009b147ecb"
+    },
+    {
+      "path": "emotes/wf-verdant-coil-b.png",
+      "sha": "1114d43644ceb46e1ab3c1e01f14ba47e7954b41"
+    },
+    {
+      "path": "emotes/whistle.png",
+      "sha": "39fdc31ebacd87efb6e65d3b0d5519f14c2ab54a"
+    },
+    {
+      "path": "emotes/wink.png",
+      "sha": "fac313b7651855e014a186f1ec6f03c8b3784a5c"
+    },
+    {
+      "path": "emotes/woozy.png",
+      "sha": "708e7ec304592717fbcb620e21840de66f2e1396"
+    },
+    {
+      "path": "emotes/worried.png",
+      "sha": "abfcb40313d550a40f1598391bebccc8b0d42f7d"
+    },
+    {
+      "path": "emotes/yikes.png",
+      "sha": "ad559557368fbd0040a258accd2e5236b10f97bf"
+    },
+    {
+      "path": "emotes/yum.png",
+      "sha": "f64e75be4caf959bea66f8501f3dd60d706f430d"
+    }
+  ]
+}

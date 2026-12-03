@@ -1,0 +1,43 @@
+# Sends content to players: fast-forwards the v1 branch (what released apps read) to main.
+# Run it by hand: Actions → Release content → Run workflow. Only commits already on main go to v1, so nothing on v1
+# is ever lost or rewritten; if v1 has a commit main doesn't (a fix made straight on v1), it stops and says so.
+# Also tags what v1 now holds as v<shared content version> (versions.json), when that tag doesn't exist yet, so it
+# can be found later. Never deletes tags or branches.
+name: Release content
+
+on:
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: Branch the apps read (v1 unless a v2 exists for newer apps)
+        type: string
+        default: v1
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Fast-forward the branch to main
+        env:
+          BRANCH: ${{ inputs.branch }}
+        run: |
+          BRANCH=$(echo "$BRANCH" | tr -d '[:space:]')
+          echo "$BRANCH" | grep -Eq '^v[0-9]+$' || { echo "::error::$BRANCH isn't a major-version branch like v1"; exit 1; }
+          git fetch -q origin "refs/heads/$BRANCH:refs/remotes/origin/$BRANCH" || { echo "::error::origin has no $BRANCH branch"; exit 1; }
+          if ! git merge-base --is-ancestor "origin/$BRANCH" HEAD; then
+            echo "::error::$BRANCH has commits that main doesn't: merge $BRANCH into main first, then run this again."; exit 1
+          fi
+          if [ "$(git rev-parse "origin/$BRANCH")" = "$(git rev-parse HEAD)" ]; then echo "$BRANCH already matches main"; exit 0; fi
+          git push origin "HEAD:refs/heads/$BRANCH"
+          v=$(python3 -c "import json;print(json.load(open('versions.json'))['shared'])")
+          tag="v$v"
+          if git ls-remote --exit-code --tags origin "refs/tags/$tag" >/dev/null; then echo "tag $tag already exists: not moved"; tag="(no new tag)"
+          else git tag "$tag"; git push origin "refs/tags/$tag"; fi
+          { echo "## $BRANCH now matches main ($(git rev-parse --short HEAD))"; echo "Tagged $tag. Players get it on their next launch."; } >> "$GITHUB_STEP_SUMMARY"

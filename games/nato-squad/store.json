@@ -1,0 +1,4 @@
+{
+  "_comment": "NATO Squad sells every plane and add-on of the sets the player has reached (games/nato-squad/sets/), priced by rarity. List an item id here to override its price ('price') or take it out of the store ('hidden'); it can still drop as loot.",
+  "items": []
+}

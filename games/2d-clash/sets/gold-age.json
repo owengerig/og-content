@@ -1,0 +1,387 @@
+{
+  "id": "gold-age",
+  "name": "Golden Age",
+  "order": 4,
+  "minLevel": 31,
+  "description": "The age of empires and their gold: sickle swords and jian, scale armor and gilded helms, collars, scarabs and crowns of the sun.",
+  "items": [
+    {
+      "id": "gold-dagger",
+      "name": "Gilded Dagger",
+      "category": "weapon",
+      "base": "Dagger",
+      "rarity": "common",
+      "color": "#E0B84A",
+      "accent": "#2A4A8A",
+      "flavor": "A gold hilt on a bronze blade.",
+      "stats": {
+        "strength": 4,
+        "agility": 9,
+        "crit": 10.0
+      }
+    },
+    {
+      "id": "gold-khopesh",
+      "name": "Sickle Sword",
+      "category": "weapon",
+      "base": "Khopesh",
+      "rarity": "common",
+      "color": "#C8964A",
+      "accent": "#3A2A1A",
+      "flavor": "Hooked like a sickle, cut like an axe.",
+      "stats": {
+        "strength": 14,
+        "defense": 2,
+        "crit": 2.5
+      }
+    },
+    {
+      "id": "gold-spear",
+      "name": "Palace Spear",
+      "category": "weapon",
+      "base": "IronSpear",
+      "rarity": "common",
+      "color": "#D4AE52",
+      "accent": "#5A3A22",
+      "flavor": "A gold pomegranate on the butt end.",
+      "stats": {
+        "strength": 16,
+        "defense": 4
+      }
+    },
+    {
+      "id": "gold-jian",
+      "name": "Han Jian",
+      "category": "weapon",
+      "base": "Jian",
+      "rarity": "rare",
+      "color": "#C8CCD2",
+      "accent": "#B5452C",
+      "flavor": "The gentleman of weapons, straight and double-edged.",
+      "stats": {
+        "strength": 27,
+        "crit": 5.5
+      }
+    },
+    {
+      "id": "gold-talwar",
+      "name": "Gupta Talwar",
+      "category": "weapon",
+      "base": "Talwar",
+      "rarity": "rare",
+      "color": "#D8DCE2",
+      "accent": "#E0B84A",
+      "flavor": "Curved for the cavalry of a golden empire.",
+      "stats": {
+        "strength": 14,
+        "agility": 7,
+        "crit": 9.0
+      }
+    },
+    {
+      "id": "gold-meteor-dagger",
+      "name": "Meteorite Dagger",
+      "category": "weapon",
+      "base": "Dagger",
+      "rarity": "epic",
+      "color": "#A8B0BC",
+      "accent": "#F2C230",
+      "element": "ice",
+      "elementLevel": 2,
+      "flavor": "Iron from the sky, in a sheath of gold.",
+      "stats": {
+        "strength": 32,
+        "defense": 4,
+        "crit": 5.5
+      }
+    },
+    {
+      "id": "gold-immortal-spear",
+      "name": "Spear of the Immortals",
+      "category": "weapon",
+      "base": "IronSpear",
+      "rarity": "epic",
+      "color": "#E8C25A",
+      "accent": "#3A2A5A",
+      "element": "fire",
+      "elementLevel": 2,
+      "flavor": "Ten thousand of them, never one fewer.",
+      "stats": {
+        "strength": 38,
+        "defense": 7
+      }
+    },
+    {
+      "id": "gold-sun-khopesh",
+      "name": "Sun King's Khopesh",
+      "category": "weapon",
+      "base": "Khopesh",
+      "rarity": "mythic",
+      "color": "#F6CC3A",
+      "accent": "#2A4A8A",
+      "element": "fire",
+      "elementLevel": 4,
+      "flavor": "It blazes like noon in the desert.",
+      "stats": {
+        "strength": 81,
+        "crit": 15.5
+      }
+    },
+    {
+      "id": "gold-linen-robe",
+      "name": "Pleated Linen Robe",
+      "category": "armor",
+      "base": "ChestArmor",
+      "rarity": "common",
+      "color": "#F2EEE2",
+      "material": "cloth",
+      "flavor": "Fine white linen, folded into a hundred pleats.",
+      "stats": {
+        "health": 29,
+        "agility": 4,
+        "defense": 5,
+        "crit": 1.0
+      }
+    },
+    {
+      "id": "gold-scale-shirt",
+      "name": "Bronze Scale Shirt",
+      "category": "armor",
+      "base": "ChestArmor",
+      "rarity": "common",
+      "color": "#B0803E",
+      "material": "bronze",
+      "flavor": "Overlapping bronze scales like a fish.",
+      "stats": {
+        "health": 29,
+        "agility": 4,
+        "defense": 5,
+        "crit": 1.0
+      }
+    },
+    {
+      "id": "gold-nemes",
+      "name": "Striped Headcloth",
+      "category": "armor",
+      "base": "TurbanHelmet",
+      "rarity": "common",
+      "color": "#2A4A8A",
+      "material": "cloth",
+      "flavor": "Blue and gold stripes, fit for a scribe.",
+      "stats": {
+        "health": 16,
+        "agility": 9,
+        "defense": 4,
+        "crit": 1.0
+      }
+    },
+    {
+      "id": "gold-silver-scale",
+      "name": "Silver Scale Armor",
+      "category": "armor",
+      "base": "ChestArmor",
+      "rarity": "rare",
+      "color": "#C8CCD2",
+      "material": "silver",
+      "flavor": "Polished silver, for the palace guard.",
+      "stats": {
+        "health": 43,
+        "agility": 5,
+        "defense": 9,
+        "crit": 2.0
+      }
+    },
+    {
+      "id": "gold-attic-helm",
+      "name": "Attic Helm",
+      "category": "armor",
+      "base": "AtticHelmet",
+      "rarity": "rare",
+      "color": "#B8873E",
+      "material": "bronze",
+      "flavor": "Open-faced, with hinged cheek guards.",
+      "stats": {
+        "health": 41,
+        "agility": 9,
+        "defense": 7
+      }
+    },
+    {
+      "id": "gold-breastplate",
+      "name": "Golden Breastplate",
+      "category": "armor",
+      "base": "ChestArmor",
+      "rarity": "epic",
+      "color": "#F2C230",
+      "material": "gold",
+      "element": "ice",
+      "elementLevel": 2,
+      "flavor": "Muscles beaten into gold.",
+      "stats": {
+        "health": 63,
+        "agility": 9,
+        "defense": 13,
+        "crit": 2.5
+      }
+    },
+    {
+      "id": "gold-chalcidian",
+      "name": "Gilded Chalcidian Helm",
+      "category": "armor",
+      "base": "ChalcidianHelmet",
+      "rarity": "epic",
+      "color": "#E8B830",
+      "material": "gold",
+      "element": "fire",
+      "elementLevel": 1,
+      "flavor": "Gold leaf over bronze, with a red crest.",
+      "stats": {
+        "health": 36,
+        "agility": 20,
+        "defense": 7,
+        "crit": 2.5
+      }
+    },
+    {
+      "id": "gold-mask-helm",
+      "name": "Helm of the Golden Mask",
+      "category": "armor",
+      "base": "CorinthianHelmet",
+      "rarity": "mythic",
+      "color": "#F6CC3A",
+      "material": "gold",
+      "element": "poison",
+      "elementLevel": 4,
+      "flavor": "Behind the gold face, nobody knows who fights.",
+      "stats": {
+        "health": 108,
+        "agility": 22,
+        "defense": 22,
+        "crit": 5.5
+      }
+    },
+    {
+      "id": "gold-circlet",
+      "name": "Gold Circlet",
+      "category": "relic",
+      "base": "Circlet",
+      "rarity": "common",
+      "color": "#F2C230",
+      "flavor": "A thin band of gold with a single lapis bead.",
+      "stats": {
+        "health": 29,
+        "agility": 9,
+        "crit": 5.5
+      }
+    },
+    {
+      "id": "gold-nugget",
+      "name": "Gold Nugget",
+      "category": "relic",
+      "base": "GoldNugget",
+      "rarity": "common",
+      "color": "#F2C230",
+      "flavor": "Washed out of a river by the dozen.",
+      "stats": {
+        "strength": 11,
+        "defense": 4,
+        "crit": 2.5
+      }
+    },
+    {
+      "id": "gold-scarab",
+      "name": "Scarab Amulet",
+      "category": "relic",
+      "base": "Amulet",
+      "rarity": "common",
+      "color": "#3A8A9A",
+      "flavor": "A beetle that rolls the sun across the sky.",
+      "stats": {
+        "health": 45,
+        "defense": 9
+      }
+    },
+    {
+      "id": "gold-collar",
+      "name": "Broad Collar",
+      "category": "relic",
+      "base": "Collar",
+      "rarity": "rare",
+      "color": "#E8B830",
+      "flavor": "Rows of gold and lapis lazuli across the chest.",
+      "stats": {
+        "health": 34,
+        "strength": 4,
+        "agility": 4,
+        "defense": 4,
+        "crit": 8.0
+      }
+    },
+    {
+      "id": "gold-scroll",
+      "name": "Papyrus Scroll",
+      "category": "relic",
+      "base": "Codex",
+      "rarity": "rare",
+      "color": "#D8C89A",
+      "flavor": "Spells for the journey through the underworld.",
+      "stats": {
+        "health": 59,
+        "strength": 9,
+        "defense": 4,
+        "crit": 8.0
+      }
+    },
+    {
+      "id": "gold-sun-disc",
+      "name": "Sun Disc",
+      "category": "relic",
+      "base": "SunDisc",
+      "rarity": "epic",
+      "color": "#F2C230",
+      "element": "fire",
+      "elementLevel": 2,
+      "flavor": "A disc of beaten gold that holds the light.",
+      "stats": {
+        "health": 49,
+        "strength": 5,
+        "agility": 5,
+        "defense": 5,
+        "crit": 12.5
+      }
+    },
+    {
+      "id": "gold-diadem",
+      "name": "Lapis Diadem",
+      "category": "relic",
+      "base": "RoyalCrown",
+      "rarity": "epic",
+      "color": "#2A4A8A",
+      "element": "ice",
+      "elementLevel": 1,
+      "flavor": "Lapis lazuli brought across the mountains.",
+      "stats": {
+        "health": 74,
+        "defense": 13,
+        "crit": 6.5
+      }
+    },
+    {
+      "id": "gold-sun-crown",
+      "name": "Crown of the Sun Emperor",
+      "category": "relic",
+      "base": "ImperialCrown",
+      "rarity": "mythic",
+      "color": "#F6CC3A",
+      "element": "poison",
+      "elementLevel": 4,
+      "flavor": "Rays of gold for the ruler of the world.",
+      "stats": {
+        "health": 176,
+        "strength": 25,
+        "defense": 13,
+        "crit": 25.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,645 @@
+{
+  "_comment": "2D Clash: the mood of each emote (og-content cosmetics.json emotes). Computer enemies can use any emote, picked at random but weighted by mood: when they win, mostly happy and gloat; when they lose, mostly angry and sad; any emote can still come up. Moods: happy, gloat, angry, sad, surprised, neutral. An emote not listed here counts as neutral.",
+  "moods": [
+    {
+      "id": "big-smile",
+      "mood": "happy"
+    },
+    {
+      "id": "beaming",
+      "mood": "happy"
+    },
+    {
+      "id": "blush",
+      "mood": "happy"
+    },
+    {
+      "id": "yum",
+      "mood": "happy"
+    },
+    {
+      "id": "tears-of-joy",
+      "mood": "gloat"
+    },
+    {
+      "id": "shocked",
+      "mood": "surprised"
+    },
+    {
+      "id": "yikes",
+      "mood": "surprised"
+    },
+    {
+      "id": "meh",
+      "mood": "neutral"
+    },
+    {
+      "id": "sunglasses",
+      "mood": "gloat"
+    },
+    {
+      "id": "angel",
+      "mood": "happy"
+    },
+    {
+      "id": "phew",
+      "mood": "happy"
+    },
+    {
+      "id": "love-you",
+      "mood": "happy"
+    },
+    {
+      "id": "bliss",
+      "mood": "happy"
+    },
+    {
+      "id": "wink",
+      "mood": "gloat"
+    },
+    {
+      "id": "silly",
+      "mood": "gloat"
+    },
+    {
+      "id": "nerd",
+      "mood": "neutral"
+    },
+    {
+      "id": "kissy",
+      "mood": "happy"
+    },
+    {
+      "id": "pensive",
+      "mood": "sad"
+    },
+    {
+      "id": "confused",
+      "mood": "neutral"
+    },
+    {
+      "id": "sob",
+      "mood": "sad"
+    },
+    {
+      "id": "eye-roll",
+      "mood": "neutral"
+    },
+    {
+      "id": "blank",
+      "mood": "neutral"
+    },
+    {
+      "id": "frown",
+      "mood": "sad"
+    },
+    {
+      "id": "furious",
+      "mood": "angry"
+    },
+    {
+      "id": "blue-smile",
+      "mood": "happy"
+    },
+    {
+      "id": "blue-gasp",
+      "mood": "surprised"
+    },
+    {
+      "id": "worried",
+      "mood": "sad"
+    },
+    {
+      "id": "blue-grin",
+      "mood": "happy"
+    },
+    {
+      "id": "delight",
+      "mood": "happy"
+    },
+    {
+      "id": "ooh",
+      "mood": "surprised"
+    },
+    {
+      "id": "scream",
+      "mood": "surprised"
+    },
+    {
+      "id": "upset",
+      "mood": "sad"
+    },
+    {
+      "id": "woozy",
+      "mood": "neutral"
+    },
+    {
+      "id": "unimpressed",
+      "mood": "neutral"
+    },
+    {
+      "id": "alien",
+      "mood": "neutral"
+    },
+    {
+      "id": "unsure",
+      "mood": "neutral"
+    },
+    {
+      "id": "goofy",
+      "mood": "surprised"
+    },
+    {
+      "id": "cringe",
+      "mood": "neutral"
+    },
+    {
+      "id": "geek",
+      "mood": "neutral"
+    },
+    {
+      "id": "squint-grin",
+      "mood": "gloat"
+    },
+    {
+      "id": "nervous",
+      "mood": "neutral"
+    },
+    {
+      "id": "gasp",
+      "mood": "surprised"
+    },
+    {
+      "id": "aghast",
+      "mood": "surprised"
+    },
+    {
+      "id": "raspberry",
+      "mood": "gloat"
+    },
+    {
+      "id": "annoyed",
+      "mood": "angry"
+    },
+    {
+      "id": "cheery",
+      "mood": "happy"
+    },
+    {
+      "id": "smug",
+      "mood": "gloat"
+    },
+    {
+      "id": "heart-eyes",
+      "mood": "happy"
+    },
+    {
+      "id": "thinking",
+      "mood": "neutral"
+    },
+    {
+      "id": "oh-my",
+      "mood": "surprised"
+    },
+    {
+      "id": "piggy",
+      "mood": "gloat"
+    },
+    {
+      "id": "sad",
+      "mood": "sad"
+    },
+    {
+      "id": "sneaky",
+      "mood": "gloat"
+    },
+    {
+      "id": "knocked-out",
+      "mood": "sad"
+    },
+    {
+      "id": "thumbs-down",
+      "mood": "angry"
+    },
+    {
+      "id": "drool",
+      "mood": "happy"
+    },
+    {
+      "id": "serious",
+      "mood": "neutral"
+    },
+    {
+      "id": "scheming",
+      "mood": "gloat"
+    },
+    {
+      "id": "huh",
+      "mood": "surprised"
+    },
+    {
+      "id": "teary",
+      "mood": "sad"
+    },
+    {
+      "id": "cheeky",
+      "mood": "gloat"
+    },
+    {
+      "id": "bonk",
+      "mood": "surprised"
+    },
+    {
+      "id": "cat",
+      "mood": "neutral"
+    },
+    {
+      "id": "grumpy",
+      "mood": "angry"
+    },
+    {
+      "id": "sleepy",
+      "mood": "neutral"
+    },
+    {
+      "id": "blah",
+      "mood": "angry"
+    },
+    {
+      "id": "whistle",
+      "mood": "neutral"
+    },
+    {
+      "id": "radioactive",
+      "mood": "angry"
+    },
+    {
+      "id": "glum",
+      "mood": "sad"
+    },
+    {
+      "id": "jamming",
+      "mood": "happy"
+    },
+    {
+      "id": "money",
+      "mood": "gloat"
+    },
+    {
+      "id": "snooze",
+      "mood": "neutral"
+    },
+    {
+      "id": "biohazard",
+      "mood": "angry"
+    },
+    {
+      "id": "for-you",
+      "mood": "happy"
+    },
+    {
+      "id": "clown",
+      "mood": "gloat"
+    },
+    {
+      "id": "little-angel",
+      "mood": "happy"
+    },
+    {
+      "id": "call-me",
+      "mood": "happy"
+    },
+    {
+      "id": "smooch",
+      "mood": "happy"
+    },
+    {
+      "id": "puppy",
+      "mood": "happy"
+    },
+    {
+      "id": "devil",
+      "mood": "gloat"
+    },
+    {
+      "id": "shh",
+      "mood": "neutral"
+    },
+    {
+      "id": "boss",
+      "mood": "gloat"
+    },
+    {
+      "id": "no-comment",
+      "mood": "neutral"
+    },
+    {
+      "id": "moo",
+      "mood": "neutral"
+    },
+    {
+      "id": "pirate",
+      "mood": "gloat"
+    },
+    {
+      "id": "sick",
+      "mood": "sad"
+    },
+    {
+      "id": "embarrassed",
+      "mood": "sad"
+    },
+    {
+      "id": "masked",
+      "mood": "surprised"
+    },
+    {
+      "id": "ouch",
+      "mood": "sad"
+    },
+    {
+      "id": "stop",
+      "mood": "angry"
+    },
+    {
+      "id": "bye-bye",
+      "mood": "happy"
+    },
+    {
+      "id": "wave",
+      "mood": "happy"
+    },
+    {
+      "id": "no-way",
+      "mood": "angry"
+    },
+    {
+      "id": "builder",
+      "mood": "neutral"
+    },
+    {
+      "id": "toothy-grin",
+      "mood": "gloat"
+    },
+    {
+      "id": "vampire",
+      "mood": "gloat"
+    },
+    {
+      "id": "wf-emberpeak-a",
+      "mood": "angry"
+    },
+    {
+      "id": "wf-emberpeak-b",
+      "mood": "gloat"
+    },
+    {
+      "id": "wf-magma-hollow-a",
+      "mood": "angry"
+    },
+    {
+      "id": "wf-magma-hollow-b",
+      "mood": "neutral"
+    },
+    {
+      "id": "wf-cinder-ridge-a",
+      "mood": "gloat"
+    },
+    {
+      "id": "wf-cinder-ridge-b",
+      "mood": "sad"
+    },
+    {
+      "id": "wf-frostmere-a",
+      "mood": "gloat"
+    },
+    {
+      "id": "wf-frostmere-b",
+      "mood": "angry"
+    },
+    {
+      "id": "wf-glacier-deep-a",
+      "mood": "surprised"
+    },
+    {
+      "id": "wf-glacier-deep-b",
+      "mood": "happy"
+    },
+    {
+      "id": "wf-silver-tundra-a",
+      "mood": "gloat"
+    },
+    {
+      "id": "wf-silver-tundra-b",
+      "mood": "neutral"
+    },
+    {
+      "id": "wf-verdant-coil-a",
+      "mood": "neutral"
+    },
+    {
+      "id": "wf-verdant-coil-b",
+      "mood": "happy"
+    },
+    {
+      "id": "wf-feather-canopy-a",
+      "mood": "happy"
+    },
+    {
+      "id": "wf-feather-canopy-b",
+      "mood": "happy"
+    },
+    {
+      "id": "wf-thorn-maze-a",
+      "mood": "gloat"
+    },
+    {
+      "id": "wf-thorn-maze-b",
+      "mood": "sad"
+    },
+    {
+      "id": "wf-stormreach-a",
+      "mood": "surprised"
+    },
+    {
+      "id": "wf-stormreach-b",
+      "mood": "angry"
+    },
+    {
+      "id": "wf-tide-abyss-a",
+      "mood": "sad"
+    },
+    {
+      "id": "wf-tide-abyss-b",
+      "mood": "neutral"
+    },
+    {
+      "id": "wf-gale-spire-a",
+      "mood": "happy"
+    },
+    {
+      "id": "wf-gale-spire-b",
+      "mood": "gloat"
+    },
+    {
+      "id": "wf-umbral-depths-a",
+      "mood": "gloat"
+    },
+    {
+      "id": "wf-umbral-depths-b",
+      "mood": "neutral"
+    },
+    {
+      "id": "wf-bone-hollow-a",
+      "mood": "sad"
+    },
+    {
+      "id": "wf-bone-hollow-b",
+      "mood": "gloat"
+    },
+    {
+      "id": "wf-gloom-marsh-a",
+      "mood": "neutral"
+    },
+    {
+      "id": "wf-gloom-marsh-b",
+      "mood": "surprised"
+    },
+    {
+      "id": "wf-crystal-cavern-a",
+      "mood": "happy"
+    },
+    {
+      "id": "wf-crystal-cavern-b",
+      "mood": "surprised"
+    },
+    {
+      "id": "wf-ember-imp",
+      "mood": "gloat"
+    },
+    {
+      "id": "wf-fire-griffin",
+      "mood": "gloat"
+    },
+    {
+      "id": "wf-magma-tortoise",
+      "mood": "neutral"
+    },
+    {
+      "id": "wf-ruby-slug",
+      "mood": "happy"
+    },
+    {
+      "id": "wf-fire-wisp",
+      "mood": "gloat"
+    },
+    {
+      "id": "wf-ash-moth",
+      "mood": "surprised"
+    },
+    {
+      "id": "wf-snow-hare",
+      "mood": "sad"
+    },
+    {
+      "id": "wf-frost-owl",
+      "mood": "neutral"
+    },
+    {
+      "id": "wf-penguin-brute",
+      "mood": "angry"
+    },
+    {
+      "id": "wf-crystal-narwhal",
+      "mood": "happy"
+    },
+    {
+      "id": "wf-snow-lynx",
+      "mood": "neutral"
+    },
+    {
+      "id": "wf-frost-yeti",
+      "mood": "gloat"
+    },
+    {
+      "id": "wf-moss-bear",
+      "mood": "neutral"
+    },
+    {
+      "id": "wf-forest-unicorn",
+      "mood": "happy"
+    },
+    {
+      "id": "wf-mushroom-myconid-sprite",
+      "mood": "happy"
+    },
+    {
+      "id": "wf-jungle-toad",
+      "mood": "gloat"
+    },
+    {
+      "id": "wf-thorn-hedgehog",
+      "mood": "surprised"
+    },
+    {
+      "id": "wf-rose-crowned-dryad",
+      "mood": "happy"
+    },
+    {
+      "id": "wf-thunder-ram",
+      "mood": "angry"
+    },
+    {
+      "id": "wf-storm-crow",
+      "mood": "gloat"
+    },
+    {
+      "id": "wf-tide-anglerfish",
+      "mood": "neutral"
+    },
+    {
+      "id": "wf-ghost-nautilus",
+      "mood": "surprised"
+    },
+    {
+      "id": "wf-cloud-sheep",
+      "mood": "happy"
+    },
+    {
+      "id": "wf-gale-hawk",
+      "mood": "gloat"
+    },
+    {
+      "id": "wf-shadow-panther",
+      "mood": "gloat"
+    },
+    {
+      "id": "wf-umbral-moth",
+      "mood": "neutral"
+    },
+    {
+      "id": "wf-bone-raven",
+      "mood": "neutral"
+    },
+    {
+      "id": "wf-skeleton-warrior",
+      "mood": "surprised"
+    },
+    {
+      "id": "wf-gloom-slime",
+      "mood": "happy"
+    },
+    {
+      "id": "wf-bog-frog",
+      "mood": "angry"
+    },
+    {
+      "id": "wf-crystal-beetle",
+      "mood": "surprised"
+    },
+    {
+      "id": "wf-geode-spirit",
+      "mood": "happy"
+    }
+  ]
+}

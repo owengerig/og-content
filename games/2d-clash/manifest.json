@@ -1,0 +1,37 @@
+{
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": "games/2d-clash/emote-moods.json",
+      "sha": "3e97af8a7437e3ae008885cd973767b312146853"
+    },
+    {
+      "path": "games/2d-clash/store.json",
+      "sha": "259c6228ff9d1dd3394d954d80265633b89a8461"
+    },
+    {
+      "path": "games/2d-clash/tattoos.json",
+      "sha": "6dfe723ebc1ba2b54a4e97dde1dd9c20ad405ae1"
+    },
+    {
+      "path": "games/2d-clash/floaters/cube.png",
+      "sha": "4cfe597c29e0dec9d7fc08ef6b88d8618b3d4254"
+    },
+    {
+      "path": "games/2d-clash/sets/copper-age.json",
+      "sha": "a9010fa8beb7351b22d7364da5dbbc0fbd45eabd"
+    },
+    {
+      "path": "games/2d-clash/sets/gold-age.json",
+      "sha": "6501b265d0e0c152c97e46c0fc1f1eb6432d96b5"
+    },
+    {
+      "path": "games/2d-clash/sets/iron-age.json",
+      "sha": "b8f88ed03df23c629f2f3108aa47645762310325"
+    },
+    {
+      "path": "games/2d-clash/sets/paleolithic.json",
+      "sha": "035d31d746693cf14da22d1d7c434cd7d3336cb1"
+    }
+  ]
+}
