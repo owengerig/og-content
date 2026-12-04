@@ -1,6 +1,10 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "files": [
+    {
+      "path": "games/og-games/poser.json",
+      "sha": "4f29bc3d2a8848c98fba440d2f56cf2ca76212d0"
+    },
     {
       "path": "games/og-games/store.json",
       "sha": "5693010ebb3bfd49d449adb7447a0cccead1d5e6"
