@@ -1,6 +1,10 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "files": [
+    {
+      "path": "games/og-games/poser-clues.json",
+      "sha": "cd42feeb14668a8e039e5b680ef9bf83073ee135"
+    },
     {
       "path": "games/og-games/poser.json",
       "sha": "4f29bc3d2a8848c98fba440d2f56cf2ca76212d0"
