@@ -32,6 +32,11 @@ Game folders: `2d-clash`, `nato-squad`, `card-combat`, `borderline`, `pintally`,
 An app only ever downloads the shared files and its own game folder; anything that only one game uses belongs in
 that game's folder. A new game needs just a new folder (with at least a `store.json`).
 
+OG Games also has `games/og-games/poser.json` (Poser's word categories) and `games/og-games/poser-clues.json` (about
+35,000 everyday words a Poser clue can be when players are apart: they pick one, never type it). The clue list is built
+by OG-Games' `tools/words/build.py` from ENABLE (public domain), ranked with wordfreq (Robyn Speer, CC BY-SA 4.0, so
+this file is CC BY-SA 4.0 too), with offensive, crude and insulting words taken out. Remove a word by deleting it here.
+
 ## How apps download it
 
 1. Fetch `versions.json` (a few hundred bytes). If the shared version and this game's version match the copies
