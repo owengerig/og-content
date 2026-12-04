@@ -1,11 +1,12 @@
 {
-  "shared": "1.0.0",
+  "shared": "1.0.1",
   "games": {
     "2d-clash": "1.0.0",
     "borderline": "1.0.0",
     "bumblore": "1.0.0",
     "card-combat": "1.0.0",
     "nato-squad": "1.0.0",
+    "og-games": "1.0.0",
     "pintally": "1.0.0",
     "storyhub": "1.0.0"
   }

@@ -1,0 +1,45 @@
+{
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": "games/og-games/store.json",
+      "sha": "5693010ebb3bfd49d449adb7447a0cccead1d5e6"
+    },
+    {
+      "path": "games/og-games/sets/diamond.json",
+      "sha": "705523de458aeca66403e2cc412c87589f99ce53"
+    },
+    {
+      "path": "games/og-games/sets/garden.json",
+      "sha": "778db6e20933842ca5cd7c402447ab89d254a0da"
+    },
+    {
+      "path": "games/og-games/sets/golden.json",
+      "sha": "bd1a8dd4b8c2af329d24ae41b90b01cba9591e15"
+    },
+    {
+      "path": "games/og-games/sets/lava.json",
+      "sha": "0e69276afd10e72ef56adddbd5aac6b3d464d0c1"
+    },
+    {
+      "path": "games/og-games/sets/marble.json",
+      "sha": "3612945b40d9919ba0e755427287f1c6dd32b3c8"
+    },
+    {
+      "path": "games/og-games/sets/neon.json",
+      "sha": "633356e4164150347fe961ed44b4cde13a621f88"
+    },
+    {
+      "path": "games/og-games/sets/ocean.json",
+      "sha": "08393ca5da45dcd6b9f0e478eb763bd82cb66508"
+    },
+    {
+      "path": "games/og-games/sets/retro.json",
+      "sha": "2a0c85c47012852d6c4b563e263fdffe061dfa2f"
+    },
+    {
+      "path": "games/og-games/sets/royal.json",
+      "sha": "b2ade1dfe00afed707e9122fd69697b498fa74a8"
+    }
+  ]
+}
