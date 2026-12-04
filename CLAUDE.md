@@ -19,12 +19,19 @@ Live content every app downloads at runtime. **Public repo: never put anything p
    each project's README.
 6. Secrets, keys, signing files and anything that needs backing up never go in a repo: they live in
    `C:\og\vault\software secrets` on Owen's PC.
-7. Content rules: cartoon violence only; no blood, crude humour or profanity, gambling, ads or analytics (only the
-   stores' own services), copyrighted characters or brands, or chat between players (emotes only).
+7. **Store listings:** every app's store age rating and privacy answers say cartoon violence only, no blood, crude
+   humour or profanity, no gambling, no ads, no analytics (only the stores' own services), no copyrighted characters
+   or brands, and no chat between players. Content or a feature that changes any of that is fine, but say so: the
+   age-rating and privacy answers in Google Play, App Store Connect and Partner Center must be updated before that
+   build is published.
 8. These repos belong to the personal GitHub account **owengerig**; never use or give access to any other account
    (never the work account OwenG-AVISPL).
 9. **Commits** are authored `OG Software <owengerig@hotmail.com>`, with no Claude co-author or session lines.
-   Changes go in pull requests that the chat merges once the checks pass, unless Owen says to wait (or the change
-   needs a kit / OG Core release first: then leave the PR open and say so).
+   Changes go in pull requests that the chat merges once the checks pass, unless Owen says to wait (see rule 10).
+10. **Shared code reaches apps only through a release.** Kit and OG Core changes go on their `main`; games and apps
+    get them only after Owen runs that repo's Release (which moves `v1`). A game change that needs unreleased kit or
+    core code waits for that release (leave its PR open and say so). Games and apps always point at `v1`, never
+    `main`, in what's committed (a local `#main` is fine for testing). Commit `packages-lock.json` /
+    `.og-core-version` with the change that updates them.
 
 How building, versions, store releases, tags and rebuilding work: project-default-unity's `docs/RELEASING.md`.
