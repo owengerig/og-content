@@ -1,0 +1,44 @@
+{
+  "id": "neon",
+  "name": "NEON",
+  "order": 4,
+  "rarity": "rare",
+  "items": [
+    {
+      "id": "neon-board",
+      "slot": "board",
+      "name": "Neon Grid",
+      "rarity": "rare",
+      "a": "#1B1F3B",
+      "b": "#00E5FF",
+      "blurb": "A board for chess and checkers."
+    },
+    {
+      "id": "neon-pieces",
+      "slot": "pieces",
+      "name": "Glow Pieces",
+      "rarity": "rare",
+      "a": "#FF4FD8",
+      "b": "#39FF88",
+      "blurb": "Pieces for chess and checkers."
+    },
+    {
+      "id": "neon-cardback",
+      "slot": "cardback",
+      "name": "Neon Back",
+      "rarity": "rare",
+      "a": "#140F2E",
+      "b": "#FF4FD8",
+      "blurb": "The back of every card."
+    },
+    {
+      "id": "neon-table",
+      "slot": "table",
+      "name": "Arcade Table",
+      "rarity": "rare",
+      "a": "#101225",
+      "b": "#2B1E6B",
+      "blurb": "The table the cards are dealt on."
+    }
+  ]
+}

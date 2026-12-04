@@ -1,0 +1,44 @@
+{
+  "id": "ocean",
+  "name": "OCEAN",
+  "order": 5,
+  "rarity": "rare",
+  "items": [
+    {
+      "id": "ocean-board",
+      "slot": "board",
+      "name": "Ocean Board",
+      "rarity": "rare",
+      "a": "#BFE9F2",
+      "b": "#1E7FA8",
+      "blurb": "A board for chess and checkers."
+    },
+    {
+      "id": "ocean-pieces",
+      "slot": "pieces",
+      "name": "Shell and Coral",
+      "rarity": "rare",
+      "a": "#FFF6E0",
+      "b": "#0E3D5C",
+      "blurb": "Pieces for chess and checkers."
+    },
+    {
+      "id": "ocean-cardback",
+      "slot": "cardback",
+      "name": "Wave Back",
+      "rarity": "rare",
+      "a": "#1E7FA8",
+      "b": "#BFE9F2",
+      "blurb": "The back of every card."
+    },
+    {
+      "id": "ocean-table",
+      "slot": "table",
+      "name": "Beach Table",
+      "rarity": "rare",
+      "a": "#D9C08C",
+      "b": "#1B5F7A",
+      "blurb": "The table the cards are dealt on."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "marble",
+  "name": "MARBLE",
+  "order": 1,
+  "rarity": "common",
+  "items": [
+    {
+      "id": "marble-board",
+      "slot": "board",
+      "name": "Marble Board",
+      "rarity": "common",
+      "a": "#EDEDEF",
+      "b": "#7E8794",
+      "blurb": "A board for chess and checkers."
+    },
+    {
+      "id": "marble-pieces",
+      "slot": "pieces",
+      "name": "Marble Pieces",
+      "rarity": "common",
+      "a": "#FFFFFF",
+      "b": "#3B4250",
+      "blurb": "Pieces for chess and checkers."
+    },
+    {
+      "id": "marble-cardback",
+      "slot": "cardback",
+      "name": "Marble Back",
+      "rarity": "common",
+      "a": "#5E6B7D",
+      "b": "#E6E9EE",
+      "blurb": "The back of every card."
+    },
+    {
+      "id": "marble-table",
+      "slot": "table",
+      "name": "Marble Table",
+      "rarity": "common",
+      "a": "#B9BEC7",
+      "b": "#34495E",
+      "blurb": "The table the cards are dealt on."
+    }
+  ]
+}

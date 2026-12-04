@@ -1,0 +1,44 @@
+{
+  "id": "lava",
+  "name": "LAVA",
+  "order": 7,
+  "rarity": "epic",
+  "items": [
+    {
+      "id": "lava-board",
+      "slot": "board",
+      "name": "Lava Board",
+      "rarity": "epic",
+      "a": "#3A2A2A",
+      "b": "#FF6A2B",
+      "blurb": "A board for chess and checkers."
+    },
+    {
+      "id": "lava-pieces",
+      "slot": "pieces",
+      "name": "Ember Pieces",
+      "rarity": "epic",
+      "a": "#FFB13B",
+      "b": "#2B1D1D",
+      "blurb": "Pieces for chess and checkers."
+    },
+    {
+      "id": "lava-cardback",
+      "slot": "cardback",
+      "name": "Lava Back",
+      "rarity": "epic",
+      "a": "#2B1D1D",
+      "b": "#FF6A2B",
+      "blurb": "The back of every card."
+    },
+    {
+      "id": "lava-table",
+      "slot": "table",
+      "name": "Volcano Table",
+      "rarity": "epic",
+      "a": "#241818",
+      "b": "#8A2A12",
+      "blurb": "The table the cards are dealt on."
+    }
+  ]
+}

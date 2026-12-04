@@ -1,0 +1,44 @@
+{
+  "id": "royal",
+  "name": "ROYAL",
+  "order": 6,
+  "rarity": "epic",
+  "items": [
+    {
+      "id": "royal-board",
+      "slot": "board",
+      "name": "Royal Board",
+      "rarity": "epic",
+      "a": "#F3E2B3",
+      "b": "#5B2A86",
+      "blurb": "A board for chess and checkers."
+    },
+    {
+      "id": "royal-pieces",
+      "slot": "pieces",
+      "name": "Crown Pieces",
+      "rarity": "epic",
+      "a": "#FFD86B",
+      "b": "#7A1E3A",
+      "blurb": "Pieces for chess and checkers."
+    },
+    {
+      "id": "royal-cardback",
+      "slot": "cardback",
+      "name": "Royal Back",
+      "rarity": "epic",
+      "a": "#5B2A86",
+      "b": "#FFD86B",
+      "blurb": "The back of every card."
+    },
+    {
+      "id": "royal-table",
+      "slot": "table",
+      "name": "Velvet Table",
+      "rarity": "epic",
+      "a": "#3A1F12",
+      "b": "#6C1E2E",
+      "blurb": "The table the cards are dealt on."
+    }
+  ]
+}

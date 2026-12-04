@@ -1,0 +1,4 @@
+{
+  "_comment": "OG Games' own store items: the STYLES (boards, piece sets, card backs, tables) from sets/. Rarity comes from the set and sets the price; list an item here only to override it: { \"id\": \"neon-board\", \"price\": 3000 } or { \"id\": \"...\", \"hidden\": true }.",
+  "items": []
+}

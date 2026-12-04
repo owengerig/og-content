@@ -1,0 +1,44 @@
+{
+  "id": "golden",
+  "name": "GOLDEN",
+  "order": 8,
+  "rarity": "mythic",
+  "items": [
+    {
+      "id": "golden-board",
+      "slot": "board",
+      "name": "Golden Board",
+      "rarity": "mythic",
+      "a": "#FFE9A8",
+      "b": "#C9952B",
+      "blurb": "A board for chess and checkers."
+    },
+    {
+      "id": "golden-pieces",
+      "slot": "pieces",
+      "name": "Golden Pieces",
+      "rarity": "mythic",
+      "a": "#FFF4CC",
+      "b": "#8C6516",
+      "blurb": "Pieces for chess and checkers."
+    },
+    {
+      "id": "golden-cardback",
+      "slot": "cardback",
+      "name": "Golden Back",
+      "rarity": "mythic",
+      "a": "#C9952B",
+      "b": "#FFF4CC",
+      "blurb": "The back of every card."
+    },
+    {
+      "id": "golden-table",
+      "slot": "table",
+      "name": "Golden Table",
+      "rarity": "mythic",
+      "a": "#4A3510",
+      "b": "#9C7A2B",
+      "blurb": "The table the cards are dealt on."
+    }
+  ]
+}

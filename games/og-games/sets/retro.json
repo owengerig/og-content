@@ -1,0 +1,44 @@
+{
+  "id": "retro",
+  "name": "RETRO",
+  "order": 3,
+  "rarity": "common",
+  "items": [
+    {
+      "id": "retro-board",
+      "slot": "board",
+      "name": "Retro Board",
+      "rarity": "common",
+      "a": "#F2C14E",
+      "b": "#F78154",
+      "blurb": "A board for chess and checkers."
+    },
+    {
+      "id": "retro-pieces",
+      "slot": "pieces",
+      "name": "Retro Pieces",
+      "rarity": "common",
+      "a": "#5FAD56",
+      "b": "#4D9078",
+      "blurb": "Pieces for chess and checkers."
+    },
+    {
+      "id": "retro-cardback",
+      "slot": "cardback",
+      "name": "Retro Back",
+      "rarity": "common",
+      "a": "#B4436C",
+      "b": "#F2C14E",
+      "blurb": "The back of every card."
+    },
+    {
+      "id": "retro-table",
+      "slot": "table",
+      "name": "Diner Table",
+      "rarity": "common",
+      "a": "#5C3C2E",
+      "b": "#F78154",
+      "blurb": "The table the cards are dealt on."
+    }
+  ]
+}

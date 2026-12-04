@@ -1,0 +1,45 @@
+{
+  "id": "diamond",
+  "name": "DIAMOND",
+  "order": 9,
+  "rarity": "mythic",
+  "limited": true,
+  "items": [
+    {
+      "id": "diamond-board",
+      "slot": "board",
+      "name": "Diamond Board",
+      "rarity": "mythic",
+      "a": "#E8F7FF",
+      "b": "#7FC8F0",
+      "blurb": "A board for chess and checkers."
+    },
+    {
+      "id": "diamond-pieces",
+      "slot": "pieces",
+      "name": "Diamond Pieces",
+      "rarity": "mythic",
+      "a": "#FFFFFF",
+      "b": "#5AA9D6",
+      "blurb": "Pieces for chess and checkers."
+    },
+    {
+      "id": "diamond-cardback",
+      "slot": "cardback",
+      "name": "Diamond Back",
+      "rarity": "mythic",
+      "a": "#BFE6FA",
+      "b": "#FFFFFF",
+      "blurb": "The back of every card."
+    },
+    {
+      "id": "diamond-table",
+      "slot": "table",
+      "name": "Diamond Table",
+      "rarity": "mythic",
+      "a": "#2D3E50",
+      "b": "#9FD8F5",
+      "blurb": "The table the cards are dealt on."
+    }
+  ]
+}

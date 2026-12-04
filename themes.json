@@ -485,6 +485,30 @@
         "name": "Honey Amber",
         "hex": "#E0962E"
       }
+    },
+    {
+      "app": "og-games",
+      "label": "OG Games",
+      "primary": {
+        "id": "felt-green",
+        "name": "Felt Green",
+        "hex": "#1F7F6E"
+      },
+      "secondary": {
+        "id": "card-blue",
+        "name": "Card Blue",
+        "hex": "#3B55B5"
+      },
+      "frame": {
+        "id": "brass",
+        "name": "Brass",
+        "hex": "#E2B858"
+      },
+      "ambient": {
+        "id": "lamp-teal",
+        "name": "Lamp Teal",
+        "hex": "#3AA6B0"
+      }
     }
   ]
 }

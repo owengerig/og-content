@@ -1,0 +1,44 @@
+{
+  "id": "garden",
+  "name": "GARDEN",
+  "order": 2,
+  "rarity": "common",
+  "items": [
+    {
+      "id": "garden-board",
+      "slot": "board",
+      "name": "Garden Board",
+      "rarity": "common",
+      "a": "#C9E7A9",
+      "b": "#5E9A4A",
+      "blurb": "A board for chess and checkers."
+    },
+    {
+      "id": "garden-pieces",
+      "slot": "pieces",
+      "name": "Garden Pieces",
+      "rarity": "common",
+      "a": "#FFE07A",
+      "b": "#B4452F",
+      "blurb": "Pieces for chess and checkers."
+    },
+    {
+      "id": "garden-cardback",
+      "slot": "cardback",
+      "name": "Leafy Back",
+      "rarity": "common",
+      "a": "#4E9A54",
+      "b": "#F7F1D6",
+      "blurb": "The back of every card."
+    },
+    {
+      "id": "garden-table",
+      "slot": "table",
+      "name": "Picnic Table",
+      "rarity": "common",
+      "a": "#8C6A43",
+      "b": "#5FA35A",
+      "blurb": "The table the cards are dealt on."
+    }
+  ]
+}
