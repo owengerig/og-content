@@ -3,6 +3,7 @@
   "name": "BEACH",
   "order": 10,
   "rarity": "mythic",
+  "limited": true,
   "season": "summer",
   "items": [
     {

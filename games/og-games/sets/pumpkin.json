@@ -3,6 +3,7 @@
   "name": "PUMPKIN",
   "order": 13,
   "rarity": "mythic",
+  "limited": true,
   "season": "halloween",
   "items": [
     {

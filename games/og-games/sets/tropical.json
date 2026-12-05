@@ -3,6 +3,7 @@
   "name": "TROPICAL",
   "order": 11,
   "rarity": "mythic",
+  "limited": true,
   "season": "summer",
   "items": [
     {

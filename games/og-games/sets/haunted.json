@@ -3,6 +3,7 @@
   "name": "HAUNTED",
   "order": 12,
   "rarity": "mythic",
+  "limited": true,
   "season": "halloween",
   "items": [
     {

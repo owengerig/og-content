@@ -98,7 +98,7 @@ Items come in themed sets, released over time (2D Clash: `paleolithic`, `copper-
   (damage, interval, count).
 
 - OG Games: one item per slot (`board`, `pieces`, `cardback`, `table`) with two colors `a` and `b`. `"limited": true`
-  is the year-round LIMITED TIME set (DIAMOND). A **seasonal set** has `"season"`: `summer`, `halloween` or
+  is the year-round LIMITED TIME set (DIAMOND). A **seasonal set** has `"season"` (and `"limited": true`, so app builds from before seasons keep it out of the stock): `summer`, `halloween` or
   `christmas`; two per season (BEACH and TROPICAL, HAUNTED and PUMPKIN, CANDY CANE and GINGERBREAD), sold only on the
   store's LIMITED TIME card in June, October and December, never in the stock or loot; once bought they stay.
 - Card Combat: `cards` (`games/card-combat/sets/zero.json` is Set Zero) with color, type, cost, attack / health /

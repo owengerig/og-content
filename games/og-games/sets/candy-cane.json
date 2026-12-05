@@ -3,6 +3,7 @@
   "name": "CANDY CANE",
   "order": 14,
   "rarity": "mythic",
+  "limited": true,
   "season": "christmas",
   "items": [
     {

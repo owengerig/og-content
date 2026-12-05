@@ -3,6 +3,7 @@
   "name": "GINGERBREAD",
   "order": 15,
   "rarity": "mythic",
+  "limited": true,
   "season": "christmas",
   "items": [
     {
