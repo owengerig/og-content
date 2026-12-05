@@ -1,0 +1,45 @@
+{
+  "id": "pumpkin",
+  "name": "PUMPKIN",
+  "order": 13,
+  "rarity": "mythic",
+  "season": "halloween",
+  "items": [
+    {
+      "id": "pumpkin-board",
+      "slot": "board",
+      "name": "Pumpkin Board",
+      "rarity": "mythic",
+      "a": "#FF8C1A",
+      "b": "#3A2414",
+      "blurb": "Pumpkin and dark earth squares."
+    },
+    {
+      "id": "pumpkin-pieces",
+      "slot": "pieces",
+      "name": "Pumpkin Pieces",
+      "rarity": "mythic",
+      "a": "#FFB347",
+      "b": "#2E1F12",
+      "blurb": "Candlelight orange and night brown."
+    },
+    {
+      "id": "pumpkin-cardback",
+      "slot": "cardback",
+      "name": "Pumpkin Back",
+      "rarity": "mythic",
+      "a": "#E86A10",
+      "b": "#2E1F12",
+      "blurb": "A grinning pumpkin on every card."
+    },
+    {
+      "id": "pumpkin-table",
+      "slot": "table",
+      "name": "Pumpkin Table",
+      "rarity": "mythic",
+      "a": "#4A2C16",
+      "b": "#E07A1F",
+      "blurb": "A harvest table."
+    }
+  ]
+}

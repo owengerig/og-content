@@ -1,0 +1,45 @@
+{
+  "id": "candy-cane",
+  "name": "CANDY CANE",
+  "order": 14,
+  "rarity": "mythic",
+  "season": "christmas",
+  "items": [
+    {
+      "id": "candy-cane-board",
+      "slot": "board",
+      "name": "Candy Cane Board",
+      "rarity": "mythic",
+      "a": "#FFFFFF",
+      "b": "#D62B2B",
+      "blurb": "Red and white stripes for chess and checkers."
+    },
+    {
+      "id": "candy-cane-pieces",
+      "slot": "pieces",
+      "name": "Candy Cane Pieces",
+      "rarity": "mythic",
+      "a": "#FFF5F5",
+      "b": "#C21F2F",
+      "blurb": "Peppermint white against candy red."
+    },
+    {
+      "id": "candy-cane-cardback",
+      "slot": "cardback",
+      "name": "Candy Cane Back",
+      "rarity": "mythic",
+      "a": "#D62B2B",
+      "b": "#FFFFFF",
+      "blurb": "Stripes on every card."
+    },
+    {
+      "id": "candy-cane-table",
+      "slot": "table",
+      "name": "Candy Cane Table",
+      "rarity": "mythic",
+      "a": "#7A1E1E",
+      "b": "#1E7A3C",
+      "blurb": "Holly-green felt."
+    }
+  ]
+}

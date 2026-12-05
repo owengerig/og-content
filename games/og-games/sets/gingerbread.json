@@ -1,0 +1,45 @@
+{
+  "id": "gingerbread",
+  "name": "GINGERBREAD",
+  "order": 15,
+  "rarity": "mythic",
+  "season": "christmas",
+  "items": [
+    {
+      "id": "gingerbread-board",
+      "slot": "board",
+      "name": "Gingerbread Board",
+      "rarity": "mythic",
+      "a": "#C98A4B",
+      "b": "#F5E6D3",
+      "blurb": "Cookie and icing squares."
+    },
+    {
+      "id": "gingerbread-pieces",
+      "slot": "pieces",
+      "name": "Gingerbread Pieces",
+      "rarity": "mythic",
+      "a": "#E3A15E",
+      "b": "#5A3418",
+      "blurb": "Fresh-baked against chocolate."
+    },
+    {
+      "id": "gingerbread-cardback",
+      "slot": "cardback",
+      "name": "Gingerbread Back",
+      "rarity": "mythic",
+      "a": "#A8642E",
+      "b": "#FFFFFF",
+      "blurb": "Iced cookie on every card."
+    },
+    {
+      "id": "gingerbread-table",
+      "slot": "table",
+      "name": "Gingerbread Table",
+      "rarity": "mythic",
+      "a": "#5A3418",
+      "b": "#2F8F5B",
+      "blurb": "A festive kitchen table."
+    }
+  ]
+}

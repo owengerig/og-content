@@ -1,0 +1,45 @@
+{
+  "id": "tropical",
+  "name": "TROPICAL",
+  "order": 11,
+  "rarity": "mythic",
+  "season": "summer",
+  "items": [
+    {
+      "id": "tropical-board",
+      "slot": "board",
+      "name": "Tropical Board",
+      "rarity": "mythic",
+      "a": "#7ED957",
+      "b": "#1F8A70",
+      "blurb": "Palm-leaf greens for chess and checkers."
+    },
+    {
+      "id": "tropical-pieces",
+      "slot": "pieces",
+      "name": "Tropical Pieces",
+      "rarity": "mythic",
+      "a": "#FFD23F",
+      "b": "#FF5E78",
+      "blurb": "Mango and hibiscus."
+    },
+    {
+      "id": "tropical-cardback",
+      "slot": "cardback",
+      "name": "Tropical Back",
+      "rarity": "mythic",
+      "a": "#FF8C42",
+      "b": "#2EC4B6",
+      "blurb": "A sunset over the lagoon."
+    },
+    {
+      "id": "tropical-table",
+      "slot": "table",
+      "name": "Tropical Table",
+      "rarity": "mythic",
+      "a": "#6B4226",
+      "b": "#20B2AA",
+      "blurb": "Bamboo and turquoise felt."
+    }
+  ]
+}
