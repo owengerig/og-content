@@ -1,0 +1,46 @@
+{
+  "id": "beach",
+  "name": "BEACH",
+  "order": 10,
+  "rarity": "mythic",
+  "limited": true,
+  "season": "summer",
+  "items": [
+    {
+      "id": "beach-board",
+      "slot": "board",
+      "name": "Beach Board",
+      "rarity": "mythic",
+      "a": "#F4E1B5",
+      "b": "#E0B97A",
+      "blurb": "Sandy squares for chess and checkers."
+    },
+    {
+      "id": "beach-pieces",
+      "slot": "pieces",
+      "name": "Beach Pieces",
+      "rarity": "mythic",
+      "a": "#FFFFFF",
+      "b": "#2FA4D6",
+      "blurb": "Seashell white against ocean blue."
+    },
+    {
+      "id": "beach-cardback",
+      "slot": "cardback",
+      "name": "Beach Back",
+      "rarity": "mythic",
+      "a": "#3FC1E8",
+      "b": "#FFE08A",
+      "blurb": "Sea and sunshine on every card."
+    },
+    {
+      "id": "beach-table",
+      "slot": "table",
+      "name": "Beach Table",
+      "rarity": "mythic",
+      "a": "#C9A46A",
+      "b": "#2E9CCA",
+      "blurb": "A beach towel to deal on."
+    }
+  ]
+}

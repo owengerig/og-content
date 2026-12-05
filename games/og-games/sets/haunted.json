@@ -1,0 +1,46 @@
+{
+  "id": "haunted",
+  "name": "HAUNTED",
+  "order": 12,
+  "rarity": "mythic",
+  "limited": true,
+  "season": "halloween",
+  "items": [
+    {
+      "id": "haunted-board",
+      "slot": "board",
+      "name": "Haunted Board",
+      "rarity": "mythic",
+      "a": "#3B2A52",
+      "b": "#1B1426",
+      "blurb": "Midnight squares for chess and checkers."
+    },
+    {
+      "id": "haunted-pieces",
+      "slot": "pieces",
+      "name": "Haunted Pieces",
+      "rarity": "mythic",
+      "a": "#C8F7C5",
+      "b": "#7A3FB0",
+      "blurb": "Ghostly green against witch purple."
+    },
+    {
+      "id": "haunted-cardback",
+      "slot": "cardback",
+      "name": "Haunted Back",
+      "rarity": "mythic",
+      "a": "#2A1E3D",
+      "b": "#9CFF8A",
+      "blurb": "A ghost on every card."
+    },
+    {
+      "id": "haunted-table",
+      "slot": "table",
+      "name": "Haunted Table",
+      "rarity": "mythic",
+      "a": "#2B2433",
+      "b": "#5E3A87",
+      "blurb": "Old wood and purple fog."
+    }
+  ]
+}

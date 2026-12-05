@@ -13,6 +13,8 @@ mythic) and #RRGGBB colors. Then the game's own rules:
   nato-squad   category plane (model drawn from the set's "models": shapes {op, c, ...} in 0..1, gun pattern,
                stats) or addon (slot + kind,
                stats and/or weapon)
+  og-games     one item per slot (board, pieces, cardback, table) with colors a and b; a seasonal set has
+               "season" summer / halloween / christmas (sold only on the LIMITED TIME card in its season)
 
   python3 tools/check_sets.py
 """
@@ -58,6 +60,9 @@ NATO_GUNS = {"spread", "stream", "forwardAndDown"}
 NATO_PLANE_STATS = {"damage", "fireInterval", "hull", "speed", "regen"}
 NATO_KINDS = {"firepower": "gun", "bombs": "payload", "missiles": "payload", "drone": "support", "warthog": "support"}
 NATO_ADDON_STATS = {"damage", "fireRate", "crit"}
+
+OGG_SLOTS = {"board", "pieces", "cardback", "table"}
+OGG_SEASONS = {"summer", "halloween", "christmas"}
 
 
 def check_clash(it, err):
@@ -200,6 +205,16 @@ def main():
                         e(f"rarity must be one of {sorted(RARITIES)}")
                     check_card(c, e, ids)
                 continue
+            if game == "og-games":
+                if "season" in s and s["season"] not in OGG_SEASONS:
+                    err(f"season must be one of {sorted(OGG_SEASONS)}")
+                slots = sorted(it.get("slot", "?") for it in s.get("items", []))
+                if slots != sorted(OGG_SLOTS):
+                    err(f"needs exactly one item per slot {sorted(OGG_SLOTS)} (has {slots})")
+                for it in s.get("items", []):
+                    for c in ("a", "b"):
+                        if not HEX.match(str(it.get(c, ""))):
+                            err(f"color {c} must be #RRGGBB (uppercase)", it.get("id", "?"))
             for it in s.get("items", []):
                 iid = it.get("id", "?")
                 e = lambda msg, iid=iid: err(msg, iid)
