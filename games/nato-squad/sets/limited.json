@@ -5,7 +5,7 @@
   "order": 2,
   "minMission": 0,
   "limited": true,
-  "description": "Super-rare Mythic items, sold only in the store's LIMITED TIME slot: the B-21 Raider, the Nuclear Bomb, then each season's own set (June: summer, October: Halloween, December: Christmas): two jets and four add-ons. Flying a seasonal jet with three add-ons from its set gives a set bonus.",
+  "description": "Super-rare Mythic items, sold only in the store's LIMITED TIME slot: the B-21 Raider and its Raider set (a gun, a payload and a support of its own), the Nuclear Bomb, then each season's own set (June: Sunburst, October: Haunted, December: Yuletide): two jets and two add-ons for each slot. A set's jet wearing three add-ons from its own set gets the set bonus.",
   "models": [
     {
       "id": "b21",
@@ -555,7 +555,8 @@
         "body": "#4A5058",
         "accent": "#C8D2DC"
       },
-      "desc": "The newest stealth bomber: a flying wing almost no radar can see. Only sold for a limited time."
+      "desc": "The newest stealth bomber: a flying wing almost no radar can see. Only sold for a limited time.",
+      "season": "raider"
     },
     {
       "id": "mod-santa-express",
@@ -718,17 +719,85 @@
       "ammo": 1
     },
     {
+      "category": "addon",
+      "rarity": "mythic",
+      "id": "raider-cannon",
+      "name": "Raider Rotary Cannon",
+      "slot": "gun",
+      "kind": "firepower",
+      "desc": "The B-21's own gun: much harder hits, faster fire and more crits. Part of the Raider set.",
+      "color": "#4A5058",
+      "stats": {
+        "damage": 18,
+        "fireRate": 6,
+        "crit": 6
+      },
+      "season": "raider"
+    },
+    {
+      "category": "addon",
+      "rarity": "mythic",
+      "id": "raider-glide-bombs",
+      "name": "Raider Glide Bombs",
+      "slot": "payload",
+      "kind": "bombs",
+      "desc": "Three heavy stealth glide bombs a stick. Part of the Raider set.",
+      "color": "#3A4048",
+      "weapon": {
+        "damage": 150,
+        "count": 3,
+        "interval": 3.2
+      },
+      "ammo": 10,
+      "season": "raider"
+    },
+    {
+      "category": "addon",
+      "rarity": "mythic",
+      "id": "raider-wingman",
+      "name": "Raider Loyal Wingman",
+      "slot": "support",
+      "kind": "escort",
+      "desc": "A small B-21 that flies beside you, shoots and draws fire off you. Part of the Raider set.",
+      "color": "#4A5058",
+      "stats": {
+        "armor": 8
+      },
+      "weapon": {
+        "damage": 16,
+        "interval": 0.24
+      },
+      "escort": "mod-b21-raider",
+      "season": "raider"
+    },
+    {
       "id": "xmas-candy-cannons",
       "name": "Yuletide Candy Cannons",
       "category": "addon",
       "slot": "gun",
       "kind": "firepower",
       "rarity": "mythic",
-      "desc": "Festive guns: harder hits and faster fire. Part of the Christmas set.",
+      "desc": "Festive guns: harder hits and faster fire. Part of the Yuletide set.",
       "color": "#E04050",
       "stats": {
         "damage": 16,
         "fireRate": 6
+      },
+      "season": "christmas"
+    },
+    {
+      "category": "addon",
+      "rarity": "mythic",
+      "id": "xmas-snowball-cannons",
+      "name": "Yuletide Snowball Cannons",
+      "slot": "gun",
+      "kind": "firepower",
+      "desc": "Frosty guns: faster fire and more crits. Part of the Yuletide set.",
+      "color": "#E8F2FA",
+      "stats": {
+        "damage": 12,
+        "fireRate": 8,
+        "crit": 4
       },
       "season": "christmas"
     },
@@ -739,7 +808,7 @@
       "slot": "payload",
       "kind": "bombs",
       "rarity": "mythic",
-      "desc": "Three Christmas trees a stick. Part of the Christmas set.",
+      "desc": "Three Christmas trees a stick. Part of the Yuletide set.",
       "color": "#2E9A48",
       "weapon": {
         "damage": 70,
@@ -757,7 +826,7 @@
       "slot": "payload",
       "kind": "bombs",
       "rarity": "mythic",
-      "desc": "Four lumps of glowing coal a stick: the naughty list strikes. Part of the Christmas set.",
+      "desc": "Four lumps of glowing coal a stick: the naughty list strikes. Part of the Yuletide set.",
       "color": "#3A3A40",
       "weapon": {
         "damage": 60,
@@ -775,7 +844,7 @@
       "slot": "support",
       "kind": "escort",
       "rarity": "mythic",
-      "desc": "A little sleigh plane that flies beside you, shoots and draws fire off you. Part of the Christmas set.",
+      "desc": "A little sleigh plane that flies beside you, shoots and draws fire off you. Part of the Yuletide set.",
       "color": "#C8202A",
       "stats": {
         "armor": 5
@@ -788,17 +857,52 @@
       "season": "christmas"
     },
     {
+      "category": "addon",
+      "rarity": "mythic",
+      "id": "xmas-humbug-escort",
+      "name": "Yuletide Humbug Escort",
+      "slot": "support",
+      "kind": "escort",
+      "desc": "A little Humbug that flies beside you, shoots and draws fire off you. Part of the Yuletide set.",
+      "color": "#4E8A2E",
+      "stats": {
+        "armor": 5
+      },
+      "weapon": {
+        "damage": 14,
+        "interval": 0.25
+      },
+      "escort": "mod-humbug",
+      "season": "christmas"
+    },
+    {
       "id": "hw-spectral-cannons",
       "name": "Haunted Cannons",
       "category": "addon",
       "slot": "gun",
       "kind": "firepower",
       "rarity": "mythic",
-      "desc": "Haunted guns: harder hits and more crits. Part of the Halloween set.",
+      "desc": "Haunted guns: harder hits and more crits. Part of the Haunted set.",
       "color": "#6AE08A",
       "stats": {
         "damage": 16,
         "crit": 6
+      },
+      "season": "halloween"
+    },
+    {
+      "category": "addon",
+      "rarity": "mythic",
+      "id": "hw-ghost-guns",
+      "name": "Haunted Ghost Guns",
+      "slot": "gun",
+      "kind": "firepower",
+      "desc": "Spooky guns: faster fire and more crits. Part of the Haunted set.",
+      "color": "#B8F0FF",
+      "stats": {
+        "damage": 14,
+        "fireRate": 6,
+        "crit": 4
       },
       "season": "halloween"
     },
@@ -809,7 +913,7 @@
       "slot": "payload",
       "kind": "bombs",
       "rarity": "mythic",
-      "desc": "Three glowing jack-o'-lanterns a stick. Part of the Halloween set.",
+      "desc": "Three glowing jack-o'-lanterns a stick. Part of the Haunted set.",
       "color": "#E07A1A",
       "weapon": {
         "damage": 70,
@@ -827,7 +931,7 @@
       "slot": "payload",
       "kind": "bombs",
       "rarity": "mythic",
-      "desc": "Two heavy golden sarcophagi a stick. Part of the Halloween set.",
+      "desc": "Two heavy golden sarcophagi a stick. Part of the Haunted set.",
       "color": "#D8A830",
       "weapon": {
         "damage": 85,
@@ -845,12 +949,31 @@
       "slot": "support",
       "kind": "bats",
       "rarity": "mythic",
-      "desc": "A cloud of bats that nibbles every enemy near your jet. Part of the Halloween set.",
+      "desc": "A cloud of bats that nibbles every enemy near your jet. Part of the Haunted set.",
       "color": "#5A3A7A",
       "weapon": {
         "damage": 10,
         "interval": 0.5
       },
+      "season": "halloween"
+    },
+    {
+      "category": "addon",
+      "rarity": "mythic",
+      "id": "hw-phantom-escort",
+      "name": "Haunted Phantom Escort",
+      "slot": "support",
+      "kind": "escort",
+      "desc": "A little Phantom that flies beside you, shoots and draws fire off you. Part of the Haunted set.",
+      "color": "#DDE6F0",
+      "stats": {
+        "armor": 5
+      },
+      "weapon": {
+        "damage": 13,
+        "interval": 0.24
+      },
+      "escort": "mod-phantom",
       "season": "halloween"
     },
     {
@@ -860,11 +983,26 @@
       "slot": "gun",
       "kind": "firepower",
       "rarity": "mythic",
-      "desc": "Summer guns: harder hits and much faster fire. Part of the summer set.",
+      "desc": "Summer guns: harder hits and much faster fire. Part of the Sunburst set.",
       "color": "#3AB0E0",
       "stats": {
         "damage": 12,
         "fireRate": 10
+      },
+      "season": "summer"
+    },
+    {
+      "category": "addon",
+      "rarity": "mythic",
+      "id": "sum-sun-cannons",
+      "name": "Sunburst Sun Cannons",
+      "slot": "gun",
+      "kind": "firepower",
+      "desc": "Blazing guns: harder hits and more crits. Part of the Sunburst set.",
+      "color": "#F2C14E",
+      "stats": {
+        "damage": 16,
+        "crit": 6
       },
       "season": "summer"
     },
@@ -875,7 +1013,7 @@
       "slot": "payload",
       "kind": "bombs",
       "rarity": "mythic",
-      "desc": "Three striped beach balls a stick. Part of the summer set.",
+      "desc": "Three striped beach balls a stick. Part of the Sunburst set.",
       "color": "#F4D04A",
       "weapon": {
         "damage": 60,
@@ -893,7 +1031,7 @@
       "slot": "payload",
       "kind": "bombs",
       "rarity": "mythic",
-      "desc": "Three blazing fireballs a stick. Part of the summer set.",
+      "desc": "Three blazing fireballs a stick. Part of the Sunburst set.",
       "color": "#F28A1A",
       "weapon": {
         "damage": 70,
@@ -911,12 +1049,31 @@
       "slot": "support",
       "kind": "torpedo",
       "rarity": "mythic",
-      "desc": "A squawking seagull that dive-bombs a target every few seconds. Part of the summer set.",
+      "desc": "A squawking seagull that dive-bombs a target every few seconds. Part of the Sunburst set.",
       "color": "#E8EEF2",
       "weapon": {
         "damage": 80,
         "interval": 4.5
       },
+      "season": "summer"
+    },
+    {
+      "category": "addon",
+      "rarity": "mythic",
+      "id": "sum-surf-escort",
+      "name": "Sunburst Surf Escort",
+      "slot": "support",
+      "kind": "escort",
+      "desc": "A little Surfer that flies beside you, shoots and draws fire off you. Part of the Sunburst set.",
+      "color": "#1FA6B8",
+      "stats": {
+        "armor": 5
+      },
+      "weapon": {
+        "damage": 13,
+        "interval": 0.25
+      },
+      "escort": "mod-surf-rider",
       "season": "summer"
     }
   ]
