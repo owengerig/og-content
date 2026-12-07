@@ -1,0 +1,923 @@
+{
+  "id": "limited",
+  "name": "Limited Time",
+  "era": "modern",
+  "order": 2,
+  "minMission": 0,
+  "limited": true,
+  "description": "Super-rare Mythic items, sold only in the store's LIMITED TIME slot: the B-21 Raider, the Nuclear Bomb, then each season's own set (June: summer, October: Halloween, December: Christmas): two jets and four add-ons. Flying a seasonal jet with three add-ons from its set gives a set bonus.",
+  "models": [
+    {
+      "id": "b21",
+      "w": 160,
+      "h": 40,
+      "ops": [
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.000,0.440 0.230,0.400 0.150,0.240 0.030,0.300"
+        },
+        {
+          "op": "poly",
+          "c": "hi",
+          "pts": "0.000,0.450 0.120,0.490 0.300,0.540 0.480,0.600 0.620,0.680 0.720,0.730 0.800,0.730 0.880,0.660 0.950,0.560 1.000,0.470 0.960,0.420 0.840,0.380 0.600,0.355 0.320,0.360 0.120,0.390 0.000,0.420"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.100,0.395 0.400,0.360 0.700,0.365 0.900,0.400 0.960,0.425 0.700,0.395 0.400,0.395 0.150,0.415"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.420,0.585 0.560,0.640 0.575,0.680 0.440,0.620"
+        },
+        {
+          "op": "rect",
+          "c": "dark",
+          "x0": 0.0,
+          "y0": 0.425,
+          "x1": 0.035,
+          "y1": 0.455
+        },
+        {
+          "op": "poly",
+          "c": "glass",
+          "pts": "0.800,0.700 0.870,0.650 0.890,0.610 0.830,0.640"
+        },
+        {
+          "op": "rect",
+          "c": "accent",
+          "x0": 0.28,
+          "y0": 0.47,
+          "x1": 0.46,
+          "y1": 0.5
+        }
+      ],
+      "anchors": {
+        "nose": {
+          "x0": 0.62,
+          "y0": 0.36,
+          "x1": 1.0,
+          "y1": 0.73
+        },
+        "tail": {
+          "x0": 0.0,
+          "y0": 0.24,
+          "x1": 0.23,
+          "y1": 0.5
+        },
+        "body": {
+          "x0": 0.25,
+          "y0": 0.37,
+          "x1": 0.62,
+          "y1": 0.62
+        },
+        "all": {
+          "x0": 0,
+          "y0": 0,
+          "x1": 1,
+          "y1": 1
+        }
+      }
+    },
+    {
+      "id": "santa",
+      "w": 128,
+      "h": 48,
+      "anchors": {
+        "nose": {
+          "x0": 0.7,
+          "y0": 0.34,
+          "x1": 1.0,
+          "y1": 0.62
+        },
+        "tail": {
+          "x0": 0.03,
+          "y0": 0.55,
+          "x1": 0.22,
+          "y1": 0.93
+        },
+        "body": {
+          "x0": 0.25,
+          "y0": 0.33,
+          "x1": 0.65,
+          "y1": 0.58
+        },
+        "all": {
+          "x0": 0,
+          "y0": 0,
+          "x1": 1,
+          "y1": 1
+        }
+      },
+      "ops": [
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.360,0.480 0.580,0.500 0.500,0.630 0.440,0.640"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.020,0.420 0.170,0.430 0.100,0.290 0.040,0.290"
+        },
+        {
+          "op": "poly",
+          "c": "hi",
+          "pts": "0.030,0.500 0.095,0.529 0.159,0.552 0.224,0.563 0.289,0.568 0.353,0.572 0.418,0.577 0.483,0.586 0.547,0.607 0.612,0.620 0.677,0.620 0.741,0.620 0.806,0.616 0.871,0.580 0.935,0.533 1.000,0.470 1.000,0.470 0.935,0.421 0.871,0.385 0.806,0.356 0.741,0.338 0.677,0.327 0.612,0.317 0.547,0.311 0.483,0.310 0.418,0.312 0.353,0.316 0.289,0.321 0.224,0.328 0.159,0.335 0.095,0.346 0.030,0.360"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.300,0.400 0.620,0.420 0.500,0.150 0.440,0.140 0.380,0.260"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.040,0.550 0.220,0.560 0.150,0.930 0.080,0.930"
+        },
+        {
+          "op": "poly",
+          "c": "accent",
+          "pts": "0.300,0.440 0.700,0.460 0.700,0.500 0.300,0.480"
+        },
+        {
+          "op": "poly",
+          "c": "glass",
+          "pts": "0.700,0.620 0.760,0.710 0.860,0.670 0.900,0.580 0.780,0.610"
+        },
+        {
+          "op": "rect",
+          "c": "dark",
+          "x0": 0.0,
+          "y0": 0.37,
+          "x1": 0.045,
+          "y1": 0.49
+        }
+      ]
+    },
+    {
+      "id": "humbug",
+      "w": 128,
+      "h": 48,
+      "anchors": {
+        "nose": {
+          "x0": 0.7,
+          "y0": 0.34,
+          "x1": 1.0,
+          "y1": 0.62
+        },
+        "tail": {
+          "x0": 0.03,
+          "y0": 0.55,
+          "x1": 0.22,
+          "y1": 0.93
+        },
+        "body": {
+          "x0": 0.25,
+          "y0": 0.33,
+          "x1": 0.65,
+          "y1": 0.58
+        },
+        "all": {
+          "x0": 0,
+          "y0": 0,
+          "x1": 1,
+          "y1": 1
+        }
+      },
+      "ops": [
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.360,0.480 0.580,0.500 0.500,0.630 0.440,0.640"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.020,0.420 0.170,0.430 0.100,0.290 0.040,0.290"
+        },
+        {
+          "op": "poly",
+          "c": "hi",
+          "pts": "0.030,0.500 0.095,0.529 0.159,0.552 0.224,0.563 0.289,0.568 0.353,0.572 0.418,0.577 0.483,0.586 0.547,0.607 0.612,0.620 0.677,0.620 0.741,0.620 0.806,0.616 0.871,0.580 0.935,0.533 1.000,0.470 1.000,0.470 0.935,0.421 0.871,0.385 0.806,0.356 0.741,0.338 0.677,0.327 0.612,0.317 0.547,0.311 0.483,0.310 0.418,0.312 0.353,0.316 0.289,0.321 0.224,0.328 0.159,0.335 0.095,0.346 0.030,0.360"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.300,0.400 0.620,0.420 0.500,0.150 0.440,0.140 0.380,0.260"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.040,0.550 0.220,0.560 0.150,0.930 0.080,0.930"
+        },
+        {
+          "op": "poly",
+          "c": "accent",
+          "pts": "0.300,0.440 0.700,0.460 0.700,0.500 0.300,0.480"
+        },
+        {
+          "op": "poly",
+          "c": "glass",
+          "pts": "0.700,0.620 0.760,0.710 0.860,0.670 0.900,0.580 0.780,0.610"
+        },
+        {
+          "op": "rect",
+          "c": "dark",
+          "x0": 0.0,
+          "y0": 0.37,
+          "x1": 0.045,
+          "y1": 0.49
+        }
+      ]
+    },
+    {
+      "id": "mummy",
+      "w": 128,
+      "h": 48,
+      "anchors": {
+        "nose": {
+          "x0": 0.7,
+          "y0": 0.34,
+          "x1": 1.0,
+          "y1": 0.62
+        },
+        "tail": {
+          "x0": 0.03,
+          "y0": 0.55,
+          "x1": 0.22,
+          "y1": 0.93
+        },
+        "body": {
+          "x0": 0.25,
+          "y0": 0.33,
+          "x1": 0.65,
+          "y1": 0.58
+        },
+        "all": {
+          "x0": 0,
+          "y0": 0,
+          "x1": 1,
+          "y1": 1
+        }
+      },
+      "ops": [
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.360,0.480 0.580,0.500 0.500,0.630 0.440,0.640"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.020,0.420 0.170,0.430 0.100,0.290 0.040,0.290"
+        },
+        {
+          "op": "poly",
+          "c": "hi",
+          "pts": "0.030,0.500 0.095,0.529 0.159,0.552 0.224,0.563 0.289,0.568 0.353,0.572 0.418,0.577 0.483,0.586 0.547,0.607 0.612,0.620 0.677,0.620 0.741,0.620 0.806,0.616 0.871,0.580 0.935,0.533 1.000,0.470 1.000,0.470 0.935,0.421 0.871,0.385 0.806,0.356 0.741,0.338 0.677,0.327 0.612,0.317 0.547,0.311 0.483,0.310 0.418,0.312 0.353,0.316 0.289,0.321 0.224,0.328 0.159,0.335 0.095,0.346 0.030,0.360"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.300,0.400 0.620,0.420 0.500,0.150 0.440,0.140 0.380,0.260"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.040,0.550 0.220,0.560 0.150,0.930 0.080,0.930"
+        },
+        {
+          "op": "poly",
+          "c": "accent",
+          "pts": "0.300,0.440 0.700,0.460 0.700,0.500 0.300,0.480"
+        },
+        {
+          "op": "poly",
+          "c": "glass",
+          "pts": "0.700,0.620 0.760,0.710 0.860,0.670 0.900,0.580 0.780,0.610"
+        },
+        {
+          "op": "rect",
+          "c": "dark",
+          "x0": 0.0,
+          "y0": 0.37,
+          "x1": 0.045,
+          "y1": 0.49
+        }
+      ]
+    },
+    {
+      "id": "ghost",
+      "w": 128,
+      "h": 48,
+      "anchors": {
+        "nose": {
+          "x0": 0.7,
+          "y0": 0.34,
+          "x1": 1.0,
+          "y1": 0.62
+        },
+        "tail": {
+          "x0": 0.03,
+          "y0": 0.55,
+          "x1": 0.22,
+          "y1": 0.93
+        },
+        "body": {
+          "x0": 0.25,
+          "y0": 0.33,
+          "x1": 0.65,
+          "y1": 0.58
+        },
+        "all": {
+          "x0": 0,
+          "y0": 0,
+          "x1": 1,
+          "y1": 1
+        }
+      },
+      "ops": [
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.360,0.480 0.580,0.500 0.500,0.630 0.440,0.640"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.020,0.420 0.170,0.430 0.100,0.290 0.040,0.290"
+        },
+        {
+          "op": "poly",
+          "c": "hi",
+          "pts": "0.030,0.500 0.095,0.529 0.159,0.552 0.224,0.563 0.289,0.568 0.353,0.572 0.418,0.577 0.483,0.586 0.547,0.607 0.612,0.620 0.677,0.620 0.741,0.620 0.806,0.616 0.871,0.580 0.935,0.533 1.000,0.470 1.000,0.470 0.935,0.421 0.871,0.385 0.806,0.356 0.741,0.338 0.677,0.327 0.612,0.317 0.547,0.311 0.483,0.310 0.418,0.312 0.353,0.316 0.289,0.321 0.224,0.328 0.159,0.335 0.095,0.346 0.030,0.360"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.300,0.400 0.620,0.420 0.500,0.150 0.440,0.140 0.380,0.260"
+        },
+        {
+          "op": "poly",
+          "c": "accent",
+          "pts": "0.300,0.440 0.700,0.460 0.700,0.500 0.300,0.480"
+        },
+        {
+          "op": "poly",
+          "c": "glass",
+          "pts": "0.700,0.620 0.760,0.710 0.860,0.670 0.900,0.580 0.780,0.610"
+        },
+        {
+          "op": "rect",
+          "c": "dark",
+          "x0": 0.0,
+          "y0": 0.37,
+          "x1": 0.045,
+          "y1": 0.49
+        }
+      ]
+    },
+    {
+      "id": "surf",
+      "w": 128,
+      "h": 48,
+      "anchors": {
+        "nose": {
+          "x0": 0.7,
+          "y0": 0.34,
+          "x1": 1.0,
+          "y1": 0.62
+        },
+        "tail": {
+          "x0": 0.03,
+          "y0": 0.55,
+          "x1": 0.22,
+          "y1": 0.93
+        },
+        "body": {
+          "x0": 0.25,
+          "y0": 0.33,
+          "x1": 0.65,
+          "y1": 0.58
+        },
+        "all": {
+          "x0": 0,
+          "y0": 0,
+          "x1": 1,
+          "y1": 1
+        }
+      },
+      "ops": [
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.360,0.480 0.580,0.500 0.500,0.630 0.440,0.640"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.020,0.420 0.170,0.430 0.100,0.290 0.040,0.290"
+        },
+        {
+          "op": "poly",
+          "c": "hi",
+          "pts": "0.030,0.500 0.095,0.529 0.159,0.552 0.224,0.563 0.289,0.568 0.353,0.572 0.418,0.577 0.483,0.586 0.547,0.607 0.612,0.620 0.677,0.620 0.741,0.620 0.806,0.616 0.871,0.580 0.935,0.533 1.000,0.470 1.000,0.470 0.935,0.421 0.871,0.385 0.806,0.356 0.741,0.338 0.677,0.327 0.612,0.317 0.547,0.311 0.483,0.310 0.418,0.312 0.353,0.316 0.289,0.321 0.224,0.328 0.159,0.335 0.095,0.346 0.030,0.360"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.300,0.400 0.620,0.420 0.500,0.150 0.440,0.140 0.380,0.260"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.040,0.550 0.220,0.560 0.150,0.930 0.080,0.930"
+        },
+        {
+          "op": "poly",
+          "c": "accent",
+          "pts": "0.300,0.440 0.700,0.460 0.700,0.500 0.300,0.480"
+        },
+        {
+          "op": "poly",
+          "c": "glass",
+          "pts": "0.700,0.620 0.760,0.710 0.860,0.670 0.900,0.580 0.780,0.610"
+        },
+        {
+          "op": "rect",
+          "c": "dark",
+          "x0": 0.0,
+          "y0": 0.37,
+          "x1": 0.045,
+          "y1": 0.49
+        }
+      ]
+    },
+    {
+      "id": "heatwave",
+      "w": 128,
+      "h": 48,
+      "anchors": {
+        "nose": {
+          "x0": 0.7,
+          "y0": 0.34,
+          "x1": 1.0,
+          "y1": 0.62
+        },
+        "tail": {
+          "x0": 0.03,
+          "y0": 0.55,
+          "x1": 0.22,
+          "y1": 0.93
+        },
+        "body": {
+          "x0": 0.25,
+          "y0": 0.33,
+          "x1": 0.65,
+          "y1": 0.58
+        },
+        "all": {
+          "x0": 0,
+          "y0": 0,
+          "x1": 1,
+          "y1": 1
+        }
+      },
+      "ops": [
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.360,0.480 0.580,0.500 0.500,0.630 0.440,0.640"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.020,0.420 0.170,0.430 0.100,0.290 0.040,0.290"
+        },
+        {
+          "op": "poly",
+          "c": "hi",
+          "pts": "0.030,0.500 0.095,0.529 0.159,0.552 0.224,0.563 0.289,0.568 0.353,0.572 0.418,0.577 0.483,0.586 0.547,0.607 0.612,0.620 0.677,0.620 0.741,0.620 0.806,0.616 0.871,0.580 0.935,0.533 1.000,0.470 1.000,0.470 0.935,0.421 0.871,0.385 0.806,0.356 0.741,0.338 0.677,0.327 0.612,0.317 0.547,0.311 0.483,0.310 0.418,0.312 0.353,0.316 0.289,0.321 0.224,0.328 0.159,0.335 0.095,0.346 0.030,0.360"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.300,0.400 0.620,0.420 0.500,0.150 0.440,0.140 0.380,0.260"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.040,0.550 0.220,0.560 0.150,0.930 0.080,0.930"
+        },
+        {
+          "op": "poly",
+          "c": "accent",
+          "pts": "0.300,0.440 0.700,0.460 0.700,0.500 0.300,0.480"
+        },
+        {
+          "op": "poly",
+          "c": "glass",
+          "pts": "0.700,0.620 0.760,0.710 0.860,0.670 0.900,0.580 0.780,0.610"
+        },
+        {
+          "op": "rect",
+          "c": "dark",
+          "x0": 0.0,
+          "y0": 0.37,
+          "x1": 0.045,
+          "y1": 0.49
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "mod-b21-raider",
+      "name": "B-21 Raider",
+      "category": "plane",
+      "model": "b21",
+      "rarity": "mythic",
+      "limited": true,
+      "role": "Stealth Bomber",
+      "gun": "forwardAndDown",
+      "stats": {
+        "damage": 42.0,
+        "fireInterval": 0.079,
+        "hull": 480,
+        "speed": 10.0,
+        "regen": 17.2,
+        "stealth": 35
+      },
+      "colors": {
+        "body": "#4A5058",
+        "accent": "#C8D2DC"
+      },
+      "desc": "The newest stealth bomber: a flying wing almost no radar can see. Only sold for a limited time."
+    },
+    {
+      "id": "mod-santa-express",
+      "name": "Yuletide Express",
+      "category": "plane",
+      "model": "santa",
+      "rarity": "mythic",
+      "limited": true,
+      "season": "christmas",
+      "role": "Holiday Express",
+      "gun": "spread",
+      "stats": {
+        "damage": 41.3,
+        "fireInterval": 0.079,
+        "hull": 512,
+        "speed": 10.2,
+        "regen": 18.0,
+        "stealth": 15
+      },
+      "colors": {
+        "body": "#C8202A",
+        "accent": "#D8A830"
+      },
+      "desc": "Candy-red with white fur trim, golden sleigh runners and a sack of presents behind the cockpit. Its red nose lights the way. Christmas only."
+    },
+    {
+      "id": "mod-humbug",
+      "name": "Yuletide Humbug",
+      "category": "plane",
+      "model": "humbug",
+      "rarity": "mythic",
+      "limited": true,
+      "season": "christmas",
+      "role": "Christmas Thief",
+      "gun": "stream",
+      "stats": {
+        "damage": 43.5,
+        "fireInterval": 0.073,
+        "hull": 464,
+        "speed": 10.4,
+        "regen": 16.5,
+        "stealth": 20
+      },
+      "colors": {
+        "body": "#4E8A2E",
+        "accent": "#B02828"
+      },
+      "desc": "A scruffy green grump that steals Christmas: ragged fur, a droopy red hat and a sack of stolen presents. Christmas only."
+    },
+    {
+      "id": "mod-mummy",
+      "name": "Haunted Mummy",
+      "category": "plane",
+      "model": "mummy",
+      "rarity": "mythic",
+      "limited": true,
+      "season": "halloween",
+      "role": "Cursed Raider",
+      "gun": "forwardAndDown",
+      "stats": {
+        "damage": 42.8,
+        "fireInterval": 0.079,
+        "hull": 528,
+        "speed": 9.9,
+        "regen": 18.8,
+        "stealth": 20
+      },
+      "colors": {
+        "body": "#CDBB92",
+        "accent": "#1E4C9A"
+      },
+      "desc": "Wrapped head to tail in ancient bandages, with a lapis-and-gold fin and an eerie green glow in the cockpit. Halloween only."
+    },
+    {
+      "id": "mod-phantom",
+      "name": "Haunted Phantom",
+      "category": "plane",
+      "model": "ghost",
+      "rarity": "mythic",
+      "limited": true,
+      "season": "halloween",
+      "role": "Ghost Stealth Fighter",
+      "gun": "stream",
+      "stats": {
+        "damage": 39.9,
+        "fireInterval": 0.075,
+        "hull": 432,
+        "speed": 10.9,
+        "regen": 16.5,
+        "stealth": 40
+      },
+      "colors": {
+        "body": "#DDE8F2",
+        "accent": "#8FD0FF"
+      },
+      "desc": "A see-through ghost of a jet with a sheet-like tail and a spooky face. Maximum stealth: enemy shots pass right through it. Halloween only."
+    },
+    {
+      "id": "mod-surf-rider",
+      "name": "Sunburst Surfer",
+      "category": "plane",
+      "model": "surf",
+      "rarity": "mythic",
+      "limited": true,
+      "season": "summer",
+      "role": "Beach Patrol",
+      "gun": "spread",
+      "stats": {
+        "damage": 40.6,
+        "fireInterval": 0.077,
+        "hull": 480,
+        "speed": 10.7,
+        "regen": 18.0,
+        "stealth": 10
+      },
+      "colors": {
+        "body": "#1FA6B8",
+        "accent": "#F4D04A"
+      },
+      "desc": "A turquoise jet riding a surfboard float, a white wave along its side and a hibiscus on the fin. Summer only."
+    },
+    {
+      "id": "mod-heatwave",
+      "name": "Sunburst Heatwave",
+      "category": "plane",
+      "model": "heatwave",
+      "rarity": "mythic",
+      "limited": true,
+      "season": "summer",
+      "role": "Blazing Striker",
+      "gun": "forwardAndDown",
+      "stats": {
+        "damage": 44.9,
+        "fireInterval": 0.079,
+        "hull": 464,
+        "speed": 10.4,
+        "regen": 16.5,
+        "stealth": 10
+      },
+      "colors": {
+        "body": "#F28A1A",
+        "accent": "#E8401A"
+      },
+      "desc": "Blazing orange-gold with flames licking back from the nose, a sun on the fin and mirrored-sunglasses glass. Summer only."
+    },
+    {
+      "id": "lim-nuke",
+      "name": "Nuclear Bomb",
+      "category": "addon",
+      "slot": "payload",
+      "kind": "nuke",
+      "rarity": "mythic",
+      "desc": "The BOMB button clears every enemy on the screen (bosses take a huge hit), then a glow lingers for 10 seconds that slowly wears down anything that flies in. One per sortie; a very long reload.",
+      "color": "#E0C030",
+      "weapon": {
+        "damage": 0,
+        "count": 1,
+        "interval": 75
+      },
+      "ammo": 1
+    },
+    {
+      "id": "xmas-candy-cannons",
+      "name": "Yuletide Candy Cannons",
+      "category": "addon",
+      "slot": "gun",
+      "kind": "firepower",
+      "rarity": "mythic",
+      "desc": "Festive guns: harder hits and faster fire. Part of the Christmas set.",
+      "color": "#E04050",
+      "stats": {
+        "damage": 16,
+        "fireRate": 6
+      },
+      "season": "christmas"
+    },
+    {
+      "id": "xmas-tree-bombs",
+      "name": "Yuletide Tree Bombs",
+      "category": "addon",
+      "slot": "payload",
+      "kind": "bombs",
+      "rarity": "mythic",
+      "desc": "Three Christmas trees a stick. Part of the Christmas set.",
+      "color": "#2E9A48",
+      "weapon": {
+        "damage": 70,
+        "count": 3,
+        "interval": 3.5
+      },
+      "ammo": 10,
+      "look": "santa",
+      "season": "christmas"
+    },
+    {
+      "id": "xmas-coal-bombs",
+      "name": "Yuletide Coal Bombs",
+      "category": "addon",
+      "slot": "payload",
+      "kind": "bombs",
+      "rarity": "mythic",
+      "desc": "Four lumps of glowing coal a stick: the naughty list strikes. Part of the Christmas set.",
+      "color": "#3A3A40",
+      "weapon": {
+        "damage": 60,
+        "count": 4,
+        "interval": 3.5
+      },
+      "ammo": 10,
+      "look": "humbug",
+      "season": "christmas"
+    },
+    {
+      "id": "xmas-sleigh-escort",
+      "name": "Yuletide Sleigh Escort",
+      "category": "addon",
+      "slot": "support",
+      "kind": "escort",
+      "rarity": "mythic",
+      "desc": "A little sleigh plane that flies beside you, shoots and draws fire off you. Part of the Christmas set.",
+      "color": "#C8202A",
+      "stats": {
+        "armor": 5
+      },
+      "weapon": {
+        "damage": 14,
+        "interval": 0.25
+      },
+      "escort": "mod-santa-express",
+      "season": "christmas"
+    },
+    {
+      "id": "hw-spectral-cannons",
+      "name": "Haunted Cannons",
+      "category": "addon",
+      "slot": "gun",
+      "kind": "firepower",
+      "rarity": "mythic",
+      "desc": "Haunted guns: harder hits and more crits. Part of the Halloween set.",
+      "color": "#6AE08A",
+      "stats": {
+        "damage": 16,
+        "crit": 6
+      },
+      "season": "halloween"
+    },
+    {
+      "id": "hw-pumpkin-bombs",
+      "name": "Haunted Pumpkin Bombs",
+      "category": "addon",
+      "slot": "payload",
+      "kind": "bombs",
+      "rarity": "mythic",
+      "desc": "Three glowing jack-o'-lanterns a stick. Part of the Halloween set.",
+      "color": "#E07A1A",
+      "weapon": {
+        "damage": 70,
+        "count": 3,
+        "interval": 3.5
+      },
+      "ammo": 10,
+      "look": "ghost",
+      "season": "halloween"
+    },
+    {
+      "id": "hw-sarcophagus-bombs",
+      "name": "Haunted Sarcophagi",
+      "category": "addon",
+      "slot": "payload",
+      "kind": "bombs",
+      "rarity": "mythic",
+      "desc": "Two heavy golden sarcophagi a stick. Part of the Halloween set.",
+      "color": "#D8A830",
+      "weapon": {
+        "damage": 85,
+        "count": 2,
+        "interval": 3.5
+      },
+      "ammo": 10,
+      "look": "mummy",
+      "season": "halloween"
+    },
+    {
+      "id": "hw-bat-swarm",
+      "name": "Haunted Bat Swarm",
+      "category": "addon",
+      "slot": "support",
+      "kind": "bats",
+      "rarity": "mythic",
+      "desc": "A cloud of bats that nibbles every enemy near your jet. Part of the Halloween set.",
+      "color": "#5A3A7A",
+      "weapon": {
+        "damage": 10,
+        "interval": 0.5
+      },
+      "season": "halloween"
+    },
+    {
+      "id": "sum-squirt-cannons",
+      "name": "Sunburst Squirt Cannons",
+      "category": "addon",
+      "slot": "gun",
+      "kind": "firepower",
+      "rarity": "mythic",
+      "desc": "Summer guns: harder hits and much faster fire. Part of the summer set.",
+      "color": "#3AB0E0",
+      "stats": {
+        "damage": 12,
+        "fireRate": 10
+      },
+      "season": "summer"
+    },
+    {
+      "id": "sum-beach-ball-bombs",
+      "name": "Sunburst Beach Balls",
+      "category": "addon",
+      "slot": "payload",
+      "kind": "bombs",
+      "rarity": "mythic",
+      "desc": "Three striped beach balls a stick. Part of the summer set.",
+      "color": "#F4D04A",
+      "weapon": {
+        "damage": 60,
+        "count": 3,
+        "interval": 3.5
+      },
+      "ammo": 10,
+      "look": "surf",
+      "season": "summer"
+    },
+    {
+      "id": "sum-fireball-bombs",
+      "name": "Sunburst Fireballs",
+      "category": "addon",
+      "slot": "payload",
+      "kind": "bombs",
+      "rarity": "mythic",
+      "desc": "Three blazing fireballs a stick. Part of the summer set.",
+      "color": "#F28A1A",
+      "weapon": {
+        "damage": 70,
+        "count": 3,
+        "interval": 3.5
+      },
+      "ammo": 10,
+      "look": "heatwave",
+      "season": "summer"
+    },
+    {
+      "id": "sum-seagull-escort",
+      "name": "Sunburst Seagull",
+      "category": "addon",
+      "slot": "support",
+      "kind": "torpedo",
+      "rarity": "mythic",
+      "desc": "A squawking seagull that dive-bombs a target every few seconds. Part of the summer set.",
+      "color": "#E8EEF2",
+      "weapon": {
+        "damage": 80,
+        "interval": 4.5
+      },
+      "season": "summer"
+    }
+  ]
+}

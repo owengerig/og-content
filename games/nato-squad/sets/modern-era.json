@@ -1,866 +1,1026 @@
 {
- "id": "modern-era",
- "name": "Modern Era",
- "era": "modern",
- "order": 2,
- "minMission": 10,
- "description": "Today's fighters (F-35, F-22, F-15EX, F/A-18E/F, F-16V) with firepower upgrades, drone wingmen and the Warthog gun.",
- "models": [
-  {
-   "id": "f16v",
-   "w": 128,
-   "h": 48,
-   "ops": [
+  "id": "modern-era",
+  "name": "Modern Era",
+  "era": "modern",
+  "order": 2,
+  "minMission": 10,
+  "description": "Today's fighters (F-35, F-22, F-15EX, F/A-18E/F, F-16V) with firepower upgrades, drone wingmen and the Warthog gun.",
+  "models": [
     {
-     "op": "poly",
-     "c": "hi",
-     "pts": "0.000,0.492 0.050,0.436 0.400,0.408 0.720,0.436 0.880,0.478 1.000,0.534 0.880,0.590 0.740,0.660 0.560,0.660 0.300,0.618 0.060,0.590 0.000,0.562"
+      "id": "f16v",
+      "w": 128,
+      "h": 48,
+      "ops": [
+        {
+          "op": "poly",
+          "c": "hi",
+          "pts": "0.000,0.492 0.050,0.436 0.400,0.408 0.720,0.436 0.880,0.478 1.000,0.534 0.880,0.590 0.740,0.660 0.560,0.660 0.300,0.618 0.060,0.590 0.000,0.562"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.460,0.422 0.700,0.436 0.700,0.324 0.500,0.310"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.660,0.429 0.715,0.429 0.715,0.310 0.670,0.324"
+        },
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.240,0.450 0.520,0.464 0.360,0.254 0.290,0.254"
+        },
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.000,0.520 0.150,0.534 0.050,0.394"
+        },
+        {
+          "op": "poly",
+          "c": "body",
+          "pts": "0.030,0.576 0.200,0.618 0.140,0.950 0.080,0.950"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.100,0.450 0.170,0.450 0.140,0.310"
+        },
+        {
+          "op": "rect",
+          "c": "dark",
+          "x0": 0.0,
+          "y0": 0.45,
+          "x1": 0.04,
+          "y1": 0.562
+        },
+        {
+          "op": "ellipse",
+          "c": "glass",
+          "x": 0.76,
+          "y": 0.674,
+          "rx": 0.1,
+          "ry": 0.112
+        },
+        {
+          "op": "rect",
+          "c": "accent",
+          "x0": 0.3,
+          "y0": 0.52,
+          "x1": 0.46,
+          "y1": 0.562
+        }
+      ],
+      "anchors": {
+        "nose": {
+          "x0": 0.6,
+          "y0": 0.408,
+          "x1": 1.0,
+          "y1": 0.66
+        },
+        "tail": {
+          "x0": 0.03,
+          "y0": 0.576,
+          "x1": 0.2,
+          "y1": 0.95
+        },
+        "body": {
+          "x0": 0.24,
+          "y0": 0.408,
+          "x1": 0.62,
+          "y1": 0.66
+        },
+        "all": {
+          "x0": 0,
+          "y0": 0,
+          "x1": 1,
+          "y1": 1
+        }
+      }
     },
     {
-     "op": "poly",
-     "c": "mid",
-     "pts": "0.460,0.422 0.700,0.436 0.700,0.324 0.500,0.310"
+      "id": "fa18e",
+      "w": 132,
+      "h": 48,
+      "ops": [
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.140,0.576 0.280,0.604 0.220,0.900 0.160,0.900"
+        },
+        {
+          "op": "poly",
+          "c": "hi",
+          "pts": "0.000,0.450 0.050,0.394 0.400,0.366 0.700,0.394 0.860,0.450 1.000,0.506 0.860,0.562 0.700,0.632 0.500,0.632 0.300,0.604 0.060,0.576 0.000,0.534"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.480,0.562 0.820,0.541 0.600,0.492"
+        },
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.260,0.436 0.520,0.450 0.380,0.240 0.310,0.240"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.460,0.380 0.560,0.380 0.550,0.478 0.460,0.478"
+        },
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.000,0.492 0.160,0.506 0.050,0.380"
+        },
+        {
+          "op": "poly",
+          "c": "body",
+          "pts": "0.180,0.576 0.320,0.604 0.260,0.940 0.200,0.940"
+        },
+        {
+          "op": "rect",
+          "c": "dark",
+          "x0": 0.0,
+          "y0": 0.408,
+          "x1": 0.04,
+          "y1": 0.534
+        },
+        {
+          "op": "ellipse",
+          "c": "glass",
+          "x": 0.74,
+          "y": 0.618,
+          "rx": 0.09,
+          "ry": 0.098
+        },
+        {
+          "op": "rect",
+          "c": "accent",
+          "x0": 0.36,
+          "y0": 0.492,
+          "x1": 0.48,
+          "y1": 0.534
+        }
+      ],
+      "anchors": {
+        "nose": {
+          "x0": 0.6,
+          "y0": 0.366,
+          "x1": 1.0,
+          "y1": 0.632
+        },
+        "tail": {
+          "x0": 0.18,
+          "y0": 0.576,
+          "x1": 0.32,
+          "y1": 0.94
+        },
+        "body": {
+          "x0": 0.24,
+          "y0": 0.366,
+          "x1": 0.62,
+          "y1": 0.632
+        },
+        "all": {
+          "x0": 0,
+          "y0": 0,
+          "x1": 1,
+          "y1": 1
+        }
+      }
     },
     {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.660,0.429 0.715,0.429 0.715,0.310 0.670,0.324"
+      "id": "fa18f",
+      "w": 132,
+      "h": 48,
+      "ops": [
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.140,0.576 0.280,0.604 0.220,0.900 0.160,0.900"
+        },
+        {
+          "op": "poly",
+          "c": "hi",
+          "pts": "0.000,0.450 0.050,0.394 0.400,0.366 0.700,0.394 0.860,0.450 1.000,0.506 0.860,0.562 0.700,0.632 0.500,0.632 0.300,0.604 0.060,0.576 0.000,0.534"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.480,0.562 0.820,0.541 0.600,0.492"
+        },
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.260,0.436 0.520,0.450 0.380,0.240 0.310,0.240"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.460,0.380 0.560,0.380 0.550,0.478 0.460,0.478"
+        },
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.000,0.492 0.160,0.506 0.050,0.380"
+        },
+        {
+          "op": "poly",
+          "c": "body",
+          "pts": "0.180,0.576 0.320,0.604 0.260,0.940 0.200,0.940"
+        },
+        {
+          "op": "rect",
+          "c": "dark",
+          "x0": 0.0,
+          "y0": 0.408,
+          "x1": 0.04,
+          "y1": 0.534
+        },
+        {
+          "op": "ellipse",
+          "c": "glass",
+          "x": 0.69,
+          "y": 0.618,
+          "rx": 0.14,
+          "ry": 0.098
+        },
+        {
+          "op": "rect",
+          "c": "accent",
+          "x0": 0.36,
+          "y0": 0.492,
+          "x1": 0.48,
+          "y1": 0.534
+        }
+      ],
+      "anchors": {
+        "nose": {
+          "x0": 0.6,
+          "y0": 0.366,
+          "x1": 1.0,
+          "y1": 0.632
+        },
+        "tail": {
+          "x0": 0.18,
+          "y0": 0.576,
+          "x1": 0.32,
+          "y1": 0.94
+        },
+        "body": {
+          "x0": 0.24,
+          "y0": 0.366,
+          "x1": 0.62,
+          "y1": 0.632
+        },
+        "all": {
+          "x0": 0,
+          "y0": 0,
+          "x1": 1,
+          "y1": 1
+        }
+      }
     },
     {
-     "op": "poly",
-     "c": "lo",
-     "pts": "0.240,0.450 0.520,0.464 0.360,0.254 0.290,0.254"
+      "id": "f35",
+      "w": 128,
+      "h": 48,
+      "ops": [
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.02,0.40 0.20,0.42 0.24,0.36 0.06,0.30"
+        },
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.34,0.42 0.62,0.44 0.44,0.26 0.32,0.26"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.10,0.58 0.26,0.60 0.22,0.93 0.14,0.93"
+        },
+        {
+          "op": "poly",
+          "c": "hi",
+          "pts": "0.0,0.40 0.04,0.34 0.30,0.32 0.62,0.34 0.84,0.40 1.0,0.48 0.86,0.54 0.70,0.60 0.52,0.62 0.30,0.60 0.08,0.58 0.0,0.54"
+        },
+        {
+          "op": "poly",
+          "c": "body",
+          "pts": "0.04,0.58 0.20,0.60 0.12,0.97 0.05,0.97"
+        },
+        {
+          "op": "rect",
+          "c": "dark",
+          "x0": 0.0,
+          "y0": 0.38,
+          "x1": 0.05,
+          "y1": 0.55
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.54,0.40 0.66,0.40 0.62,0.50 0.52,0.50"
+        },
+        {
+          "op": "poly",
+          "c": "hi",
+          "pts": "0.36,0.38 0.62,0.40 0.48,0.14 0.38,0.14"
+        },
+        {
+          "op": "rect",
+          "c": "accent",
+          "x0": 0.28,
+          "y0": 0.47,
+          "x1": 0.46,
+          "y1": 0.5
+        },
+        {
+          "op": "ellipse",
+          "c": "glass",
+          "x": 0.71,
+          "y": 0.6,
+          "rx": 0.11,
+          "ry": 0.1
+        }
+      ],
+      "anchors": {
+        "nose": {
+          "x0": 0.6,
+          "y0": 0.32,
+          "x1": 1.0,
+          "y1": 0.62
+        },
+        "tail": {
+          "x0": 0.04,
+          "y0": 0.58,
+          "x1": 0.2,
+          "y1": 0.97
+        },
+        "body": {
+          "x0": 0.24,
+          "y0": 0.32,
+          "x1": 0.62,
+          "y1": 0.62
+        },
+        "all": {
+          "x0": 0,
+          "y0": 0,
+          "x1": 1,
+          "y1": 1
+        }
+      }
     },
     {
-     "op": "poly",
-     "c": "lo",
-     "pts": "0.000,0.520 0.150,0.534 0.050,0.394"
+      "id": "f15ex",
+      "w": 132,
+      "h": 50,
+      "ops": [
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.060,0.598 0.200,0.624 0.160,0.920 0.100,0.920"
+        },
+        {
+          "op": "poly",
+          "c": "hi",
+          "pts": "0.000,0.455 0.040,0.390 0.400,0.364 0.700,0.390 0.880,0.455 1.000,0.520 0.880,0.572 0.720,0.650 0.580,0.702 0.460,0.650 0.100,0.598 0.000,0.559"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.440,0.364 0.640,0.377 0.660,0.546 0.460,0.559"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.620,0.377 0.665,0.390 0.675,0.533 0.640,0.540"
+        },
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.220,0.429 0.500,0.442 0.340,0.234 0.270,0.234"
+        },
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.000,0.468 0.140,0.494 0.040,0.364"
+        },
+        {
+          "op": "poly",
+          "c": "body",
+          "pts": "0.020,0.598 0.170,0.624 0.130,0.970 0.070,0.970"
+        },
+        {
+          "op": "rect",
+          "c": "dark",
+          "x0": 0.0,
+          "y0": 0.416,
+          "x1": 0.03,
+          "y1": 0.546
+        },
+        {
+          "op": "ellipse",
+          "c": "glass",
+          "x": 0.7,
+          "y": 0.702,
+          "rx": 0.09,
+          "ry": 0.117
+        },
+        {
+          "op": "rect",
+          "c": "accent",
+          "x0": 0.24,
+          "y0": 0.546,
+          "x1": 0.42,
+          "y1": 0.585
+        }
+      ],
+      "anchors": {
+        "nose": {
+          "x0": 0.6,
+          "y0": 0.364,
+          "x1": 1.0,
+          "y1": 0.702
+        },
+        "tail": {
+          "x0": 0.02,
+          "y0": 0.598,
+          "x1": 0.17,
+          "y1": 0.97
+        },
+        "body": {
+          "x0": 0.24,
+          "y0": 0.364,
+          "x1": 0.62,
+          "y1": 0.702
+        },
+        "all": {
+          "x0": 0,
+          "y0": 0,
+          "x1": 1,
+          "y1": 1
+        }
+      }
     },
     {
-     "op": "poly",
-     "c": "body",
-     "pts": "0.030,0.576 0.200,0.618 0.140,0.950 0.080,0.950"
-    },
-    {
-     "op": "poly",
-     "c": "mid",
-     "pts": "0.100,0.450 0.170,0.450 0.140,0.310"
-    },
-    {
-     "op": "rect",
-     "c": "dark",
-     "x0": 0.0,
-     "y0": 0.45,
-     "x1": 0.04,
-     "y1": 0.562
-    },
-    {
-     "op": "ellipse",
-     "c": "glass",
-     "x": 0.76,
-     "y": 0.674,
-     "rx": 0.1,
-     "ry": 0.112
-    },
-    {
-     "op": "rect",
-     "c": "accent",
-     "x0": 0.3,
-     "y0": 0.52,
-     "x1": 0.46,
-     "y1": 0.562
+      "id": "f22",
+      "w": 136,
+      "h": 46,
+      "ops": [
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.040,0.574 0.180,0.601 0.130,0.900 0.070,0.900"
+        },
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.000,0.493 0.160,0.520 0.060,0.385"
+        },
+        {
+          "op": "poly",
+          "c": "hi",
+          "pts": "0.000,0.439 0.050,0.385 0.300,0.358 0.620,0.371 0.820,0.425 1.000,0.493 0.840,0.547 0.680,0.601 0.480,0.628 0.260,0.601 0.060,0.574 0.000,0.520"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.240,0.439 0.560,0.452 0.360,0.196 0.280,0.196"
+        },
+        {
+          "op": "poly",
+          "c": "body",
+          "pts": "0.080,0.574 0.240,0.601 0.180,0.960 0.110,0.960"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.520,0.425 0.640,0.439 0.620,0.534 0.500,0.520"
+        },
+        {
+          "op": "rect",
+          "c": "dark",
+          "x0": 0.0,
+          "y0": 0.412,
+          "x1": 0.04,
+          "y1": 0.534
+        },
+        {
+          "op": "ellipse",
+          "c": "glass",
+          "x": 0.73,
+          "y": 0.601,
+          "rx": 0.12,
+          "ry": 0.095
+        },
+        {
+          "op": "rect",
+          "c": "accent",
+          "x0": 0.28,
+          "y0": 0.452,
+          "x1": 0.44,
+          "y1": 0.486
+        }
+      ],
+      "anchors": {
+        "nose": {
+          "x0": 0.6,
+          "y0": 0.358,
+          "x1": 1.0,
+          "y1": 0.628
+        },
+        "tail": {
+          "x0": 0.08,
+          "y0": 0.574,
+          "x1": 0.24,
+          "y1": 0.96
+        },
+        "body": {
+          "x0": 0.24,
+          "y0": 0.358,
+          "x1": 0.62,
+          "y1": 0.628
+        },
+        "all": {
+          "x0": 0,
+          "y0": 0,
+          "x1": 1,
+          "y1": 1
+        }
+      }
     }
-   ],
-   "anchors": {
-    "nose": {
-     "x0": 0.6,
-     "y0": 0.408,
-     "x1": 1.0,
-     "y1": 0.66
+  ],
+  "items": [
+    {
+      "id": "mod-f16v",
+      "name": "F-16V Viper",
+      "category": "plane",
+      "model": "f16v",
+      "rarity": "common",
+      "role": "Multirole Fighter",
+      "gun": "stream",
+      "stats": {
+        "damage": 22.6,
+        "fireInterval": 0.1,
+        "hull": 230,
+        "speed": 9.7,
+        "regen": 9.0,
+        "stealth": 5
+      },
+      "colors": {
+        "body": "#8F9AA6",
+        "accent": "#E85A2A"
+      },
+      "desc": "Light and agile, with a fast 20 mm stream."
     },
-    "tail": {
-     "x0": 0.03,
-     "y0": 0.576,
-     "x1": 0.2,
-     "y1": 0.95
+    {
+      "id": "mod-f16-b70",
+      "name": "F-16 Block 70 Viper",
+      "category": "plane",
+      "model": "f16v",
+      "rarity": "rare",
+      "role": "Multirole Fighter",
+      "gun": "stream",
+      "stats": {
+        "damage": 26.1,
+        "fireInterval": 0.095,
+        "hull": 264,
+        "speed": 10.0,
+        "regen": 10.4,
+        "stealth": 7
+      },
+      "colors": {
+        "body": "#7E8A96",
+        "accent": "#E85A2A"
+      },
+      "desc": "New-build Viper with AESA radar and conformal fuel tanks."
     },
-    "body": {
-     "x0": 0.24,
-     "y0": 0.408,
-     "x1": 0.62,
-     "y1": 0.66
+    {
+      "id": "mod-fa18e",
+      "name": "F/A-18E Super Hornet",
+      "category": "plane",
+      "model": "fa18e",
+      "rarity": "common",
+      "role": "Strike Fighter",
+      "gun": "forwardAndDown",
+      "stats": {
+        "damage": 24.5,
+        "fireInterval": 0.125,
+        "hull": 270,
+        "speed": 8.8,
+        "regen": 10.5,
+        "stealth": 6
+      },
+      "colors": {
+        "body": "#8C96A0",
+        "accent": "#E0B030"
+      },
+      "desc": "Carrier strike fighter: fires forward and down at ground targets."
     },
-    "all": {
-     "x0": 0,
-     "y0": 0,
-     "x1": 1,
-     "y1": 1
+    {
+      "id": "mod-fa18f",
+      "name": "F/A-18F Super Hornet",
+      "category": "plane",
+      "model": "fa18f",
+      "rarity": "rare",
+      "role": "Strike Fighter",
+      "gun": "forwardAndDown",
+      "stats": {
+        "damage": 28.1,
+        "fireInterval": 0.118,
+        "hull": 310,
+        "speed": 9.0,
+        "regen": 12.0,
+        "stealth": 8
+      },
+      "colors": {
+        "body": "#7C8792",
+        "accent": "#E0B030"
+      },
+      "desc": "The two-seat Super Hornet: a weapons officer spots more targets."
+    },
+    {
+      "id": "mod-f35a",
+      "name": "F-35A Lightning II",
+      "category": "plane",
+      "model": "f35",
+      "rarity": "rare",
+      "role": "Stealth Multirole",
+      "gun": "spread",
+      "stats": {
+        "damage": 27.1,
+        "fireInterval": 0.103,
+        "hull": 288,
+        "speed": 9.7,
+        "regen": 12.0,
+        "stealth": 20
+      },
+      "colors": {
+        "body": "#5F666E",
+        "accent": "#F0C040"
+      },
+      "desc": "Stealth fighter whose cannon fans out as gun power rises."
+    },
+    {
+      "id": "mod-f35b",
+      "name": "F-35B Lightning II",
+      "category": "plane",
+      "model": "f35",
+      "rarity": "epic",
+      "role": "Stealth STOVL",
+      "gun": "spread",
+      "stats": {
+        "damage": 31.2,
+        "fireInterval": 0.098,
+        "hull": 330,
+        "speed": 10.0,
+        "regen": 13.8,
+        "stealth": 25
+      },
+      "colors": {
+        "body": "#4F565E",
+        "accent": "#F0C040"
+      },
+      "desc": "Short take-off and vertical landing, stealthy and tough."
+    },
+    {
+      "id": "mod-f15ex",
+      "name": "F-15EX Eagle II",
+      "category": "plane",
+      "model": "f15ex",
+      "rarity": "epic",
+      "role": "Heavy Air Superiority",
+      "gun": "spread",
+      "stats": {
+        "damage": 36.0,
+        "fireInterval": 0.105,
+        "hull": 370,
+        "speed": 9.7,
+        "regen": 11.9,
+        "stealth": 10
+      },
+      "colors": {
+        "body": "#7A8C9A",
+        "accent": "#3AA0E0"
+      },
+      "desc": "Big, fast and heavily armed: the newest Eagle."
+    },
+    {
+      "id": "mod-f22",
+      "name": "F-22 Raptor",
+      "category": "plane",
+      "model": "f22",
+      "rarity": "mythic",
+      "role": "Stealth Air Dominance",
+      "gun": "stream",
+      "stats": {
+        "damage": 39.3,
+        "fireInterval": 0.071,
+        "hull": 403,
+        "speed": 11.1,
+        "regen": 16.2,
+        "stealth": 30
+      },
+      "colors": {
+        "body": "#6A737C",
+        "accent": "#E0E8F0"
+      },
+      "desc": "The fastest, deadliest fighter in the squad."
+    },
+    {
+      "id": "mod-feed",
+      "name": "Improved Feed System",
+      "category": "addon",
+      "slot": "gun",
+      "kind": "firepower",
+      "rarity": "common",
+      "stats": {
+        "fireRate": 6.0
+      },
+      "color": "#8F9AA6",
+      "desc": "Faster linkless ammunition feed."
+    },
+    {
+      "id": "mod-ap-rounds",
+      "name": "Armor-Piercing Rounds",
+      "category": "addon",
+      "slot": "gun",
+      "kind": "firepower",
+      "rarity": "rare",
+      "stats": {
+        "damage": 14.4,
+        "fireRate": 4.8
+      },
+      "color": "#5E6670",
+      "desc": "Tungsten-core rounds hit harder."
+    },
+    {
+      "id": "mod-hms",
+      "name": "Helmet-Mounted Sight",
+      "category": "addon",
+      "slot": "gun",
+      "kind": "firepower",
+      "rarity": "epic",
+      "stats": {
+        "damage": 15.0,
+        "crit": 7.5
+      },
+      "color": "#3AA0E0",
+      "desc": "Look at a target to lock it: more critical hits."
+    },
+    {
+      "id": "mod-scout-drone",
+      "name": "Scout Drone",
+      "category": "addon",
+      "slot": "support",
+      "kind": "drone",
+      "rarity": "common",
+      "weapon": {
+        "damage": 4.5,
+        "interval": 0.33
+      },
+      "color": "#9AA6B2",
+      "desc": "A small drone that flies beside you and fires at the nearest enemy."
+    },
+    {
+      "id": "mod-reaper",
+      "name": "MQ-9 Reaper",
+      "category": "addon",
+      "slot": "support",
+      "kind": "drone",
+      "rarity": "rare",
+      "weapon": {
+        "damage": 7.2,
+        "interval": 0.3
+      },
+      "color": "#8A8F96",
+      "desc": "A hunter-killer drone with a heavier gun."
+    },
+    {
+      "id": "mod-valkyrie",
+      "name": "XQ-58 Valkyrie",
+      "category": "addon",
+      "slot": "support",
+      "kind": "drone",
+      "rarity": "epic",
+      "weapon": {
+        "damage": 11.2,
+        "interval": 0.28
+      },
+      "color": "#5F666E",
+      "desc": "A stealthy loyal wingman."
+    },
+    {
+      "id": "mod-ghost-bat",
+      "name": "MQ-28 Ghost Bat",
+      "category": "addon",
+      "slot": "support",
+      "kind": "drone",
+      "rarity": "mythic",
+      "weapon": {
+        "damage": 18.0,
+        "interval": 0.25
+      },
+      "color": "#3A3F46",
+      "desc": "An AI wingman that fights like a pilot."
+    },
+    {
+      "id": "mod-gau12",
+      "name": "GAU-12 Gun Pod",
+      "category": "addon",
+      "slot": "support",
+      "kind": "warthog",
+      "rarity": "rare",
+      "weapon": {
+        "damage": 7.2,
+        "interval": 0.14
+      },
+      "color": "#7A7F70",
+      "desc": "A 25 mm gun pod that fires down at ground targets at an angle."
+    },
+    {
+      "id": "mod-gau8",
+      "name": "Warthog Gun (GAU-8 Avenger)",
+      "category": "addon",
+      "slot": "support",
+      "kind": "warthog",
+      "rarity": "epic",
+      "weapon": {
+        "damage": 11.2,
+        "interval": 0.1
+      },
+      "color": "#6B705C",
+      "desc": "The A-10's 30 mm rotary cannon, firing down at an angle into ground targets."
+    },
+    {
+      "id": "mod-twin-gau8",
+      "name": "Twin Warthog Guns",
+      "category": "addon",
+      "slot": "support",
+      "kind": "warthog",
+      "rarity": "mythic",
+      "weapon": {
+        "damage": 18.0,
+        "interval": 0.07
+      },
+      "color": "#4F5444",
+      "desc": "Two GAU-8 Avengers. Nothing on the ground survives."
+    },
+    {
+      "id": "mod-rail-lance",
+      "name": "Rail Lance",
+      "category": "addon",
+      "slot": "gun",
+      "kind": "raillance",
+      "rarity": "mythic",
+      "desc": "A rail gun under the nose: +10% gun damage, and the SPECIAL button fires a piercing beam through everything ahead.",
+      "color": "#5FB0E0",
+      "stats": {
+        "damage": 10
+      },
+      "weapon": {
+        "damage": 22,
+        "interval": 2.0
+      },
+      "power": "raillance",
+      "ammo": 12
+    },
+    {
+      "id": "mod-mk82",
+      "name": "Mk 82 Bomb Rack",
+      "category": "addon",
+      "slot": "payload",
+      "kind": "bombs",
+      "rarity": "common",
+      "desc": "Two 500 lb bombs a stick.",
+      "color": "#6E7266",
+      "weapon": {
+        "damage": 40,
+        "count": 2,
+        "interval": 3.5
+      },
+      "ammo": 16
+    },
+    {
+      "id": "mod-hellfire",
+      "name": "AGM-114 Hellfire",
+      "category": "addon",
+      "slot": "payload",
+      "kind": "missiles",
+      "rarity": "rare",
+      "desc": "Two missiles that lock onto ground targets.",
+      "color": "#7A7F70",
+      "weapon": {
+        "damage": 45,
+        "count": 2,
+        "interval": 3.6
+      },
+      "ammo": 14,
+      "target": "ground"
+    },
+    {
+      "id": "mod-seeker-missiles",
+      "name": "Seeker Missiles",
+      "category": "addon",
+      "slot": "payload",
+      "kind": "missiles",
+      "rarity": "rare",
+      "desc": "Four missiles that lock onto the nearest enemies, air or ground.",
+      "color": "#8F9AA6",
+      "weapon": {
+        "damage": 55,
+        "count": 4,
+        "interval": 4.0
+      },
+      "ammo": 14
+    },
+    {
+      "id": "mod-jdam",
+      "name": "GBU-31 JDAM",
+      "category": "addon",
+      "slot": "payload",
+      "kind": "bombs",
+      "rarity": "epic",
+      "desc": "Two guided heavy bombs a stick.",
+      "color": "#5E6670",
+      "weapon": {
+        "damage": 110,
+        "count": 2,
+        "interval": 3.8
+      },
+      "ammo": 12
+    },
+    {
+      "id": "mod-amraam",
+      "name": "AIM-120 AMRAAM",
+      "category": "addon",
+      "slot": "payload",
+      "kind": "missiles",
+      "rarity": "epic",
+      "desc": "Two missiles that lock onto air targets.",
+      "color": "#C8C8C0",
+      "weapon": {
+        "damage": 90,
+        "count": 2,
+        "interval": 3.8
+      },
+      "ammo": 12,
+      "target": "air"
+    },
+    {
+      "id": "mod-jassm",
+      "name": "AGM-158 JASSM",
+      "category": "addon",
+      "slot": "payload",
+      "kind": "missiles",
+      "rarity": "mythic",
+      "desc": "Two long-range stealth strike missiles that hit like bombs.",
+      "color": "#3A3F46",
+      "weapon": {
+        "damage": 200,
+        "count": 2,
+        "interval": 4.2
+      },
+      "ammo": 10
+    },
+    {
+      "id": "mod-swarm-drones",
+      "name": "Swarm Drones",
+      "category": "addon",
+      "slot": "support",
+      "kind": "swarm",
+      "rarity": "epic",
+      "desc": "The SPECIAL button launches three kamikaze drones that hunt targets.",
+      "color": "#5F666E",
+      "weapon": {
+        "damage": 70,
+        "interval": 3.0
+      },
+      "power": "swarm",
+      "ammo": 12
+    },
+    {
+      "id": "mod-aegis",
+      "name": "Aegis Shield",
+      "category": "addon",
+      "slot": "support",
+      "kind": "shield",
+      "rarity": "mythic",
+      "desc": "Takes 8% less damage, and the SPECIAL button gives five seconds of invulnerability that rams enemies.",
+      "color": "#4FC6FF",
+      "stats": {
+        "armor": 8
+      },
+      "weapon": {
+        "damage": 0,
+        "interval": 6.0
+      },
+      "power": "shield",
+      "ammo": 10
     }
-   }
-  },
-  {
-   "id": "fa18e",
-   "w": 132,
-   "h": 48,
-   "ops": [
-    {
-     "op": "poly",
-     "c": "lo",
-     "pts": "0.140,0.576 0.280,0.604 0.220,0.900 0.160,0.900"
-    },
-    {
-     "op": "poly",
-     "c": "hi",
-     "pts": "0.000,0.450 0.050,0.394 0.400,0.366 0.700,0.394 0.860,0.450 1.000,0.506 0.860,0.562 0.700,0.632 0.500,0.632 0.300,0.604 0.060,0.576 0.000,0.534"
-    },
-    {
-     "op": "poly",
-     "c": "mid",
-     "pts": "0.480,0.562 0.820,0.541 0.600,0.492"
-    },
-    {
-     "op": "poly",
-     "c": "lo",
-     "pts": "0.260,0.436 0.520,0.450 0.380,0.240 0.310,0.240"
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.460,0.380 0.560,0.380 0.550,0.478 0.460,0.478"
-    },
-    {
-     "op": "poly",
-     "c": "lo",
-     "pts": "0.000,0.492 0.160,0.506 0.050,0.380"
-    },
-    {
-     "op": "poly",
-     "c": "body",
-     "pts": "0.180,0.576 0.320,0.604 0.260,0.940 0.200,0.940"
-    },
-    {
-     "op": "rect",
-     "c": "dark",
-     "x0": 0.0,
-     "y0": 0.408,
-     "x1": 0.04,
-     "y1": 0.534
-    },
-    {
-     "op": "ellipse",
-     "c": "glass",
-     "x": 0.74,
-     "y": 0.618,
-     "rx": 0.09,
-     "ry": 0.098
-    },
-    {
-     "op": "rect",
-     "c": "accent",
-     "x0": 0.36,
-     "y0": 0.492,
-     "x1": 0.48,
-     "y1": 0.534
-    }
-   ],
-   "anchors": {
-    "nose": {
-     "x0": 0.6,
-     "y0": 0.366,
-     "x1": 1.0,
-     "y1": 0.632
-    },
-    "tail": {
-     "x0": 0.18,
-     "y0": 0.576,
-     "x1": 0.32,
-     "y1": 0.94
-    },
-    "body": {
-     "x0": 0.24,
-     "y0": 0.366,
-     "x1": 0.62,
-     "y1": 0.632
-    },
-    "all": {
-     "x0": 0,
-     "y0": 0,
-     "x1": 1,
-     "y1": 1
-    }
-   }
-  },
-  {
-   "id": "fa18f",
-   "w": 132,
-   "h": 48,
-   "ops": [
-    {
-     "op": "poly",
-     "c": "lo",
-     "pts": "0.140,0.576 0.280,0.604 0.220,0.900 0.160,0.900"
-    },
-    {
-     "op": "poly",
-     "c": "hi",
-     "pts": "0.000,0.450 0.050,0.394 0.400,0.366 0.700,0.394 0.860,0.450 1.000,0.506 0.860,0.562 0.700,0.632 0.500,0.632 0.300,0.604 0.060,0.576 0.000,0.534"
-    },
-    {
-     "op": "poly",
-     "c": "mid",
-     "pts": "0.480,0.562 0.820,0.541 0.600,0.492"
-    },
-    {
-     "op": "poly",
-     "c": "lo",
-     "pts": "0.260,0.436 0.520,0.450 0.380,0.240 0.310,0.240"
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.460,0.380 0.560,0.380 0.550,0.478 0.460,0.478"
-    },
-    {
-     "op": "poly",
-     "c": "lo",
-     "pts": "0.000,0.492 0.160,0.506 0.050,0.380"
-    },
-    {
-     "op": "poly",
-     "c": "body",
-     "pts": "0.180,0.576 0.320,0.604 0.260,0.940 0.200,0.940"
-    },
-    {
-     "op": "rect",
-     "c": "dark",
-     "x0": 0.0,
-     "y0": 0.408,
-     "x1": 0.04,
-     "y1": 0.534
-    },
-    {
-     "op": "ellipse",
-     "c": "glass",
-     "x": 0.69,
-     "y": 0.618,
-     "rx": 0.14,
-     "ry": 0.098
-    },
-    {
-     "op": "rect",
-     "c": "accent",
-     "x0": 0.36,
-     "y0": 0.492,
-     "x1": 0.48,
-     "y1": 0.534
-    }
-   ],
-   "anchors": {
-    "nose": {
-     "x0": 0.6,
-     "y0": 0.366,
-     "x1": 1.0,
-     "y1": 0.632
-    },
-    "tail": {
-     "x0": 0.18,
-     "y0": 0.576,
-     "x1": 0.32,
-     "y1": 0.94
-    },
-    "body": {
-     "x0": 0.24,
-     "y0": 0.366,
-     "x1": 0.62,
-     "y1": 0.632
-    },
-    "all": {
-     "x0": 0,
-     "y0": 0,
-     "x1": 1,
-     "y1": 1
-    }
-   }
-  },
-  {
-   "id": "f35",
-   "w": 128,
-   "h": 48,
-   "ops": [
-    {
-     "op": "poly",
-     "c": "lo",
-     "pts": "0.02,0.40 0.20,0.42 0.24,0.36 0.06,0.30"
-    },
-    {
-     "op": "poly",
-     "c": "lo",
-     "pts": "0.34,0.42 0.62,0.44 0.44,0.26 0.32,0.26"
-    },
-    {
-     "op": "poly",
-     "c": "mid",
-     "pts": "0.10,0.58 0.26,0.60 0.22,0.93 0.14,0.93"
-    },
-    {
-     "op": "poly",
-     "c": "hi",
-     "pts": "0.0,0.40 0.04,0.34 0.30,0.32 0.62,0.34 0.84,0.40 1.0,0.48 0.86,0.54 0.70,0.60 0.52,0.62 0.30,0.60 0.08,0.58 0.0,0.54"
-    },
-    {
-     "op": "poly",
-     "c": "body",
-     "pts": "0.04,0.58 0.20,0.60 0.12,0.97 0.05,0.97"
-    },
-    {
-     "op": "rect",
-     "c": "dark",
-     "x0": 0.0,
-     "y0": 0.38,
-     "x1": 0.05,
-     "y1": 0.55
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.54,0.40 0.66,0.40 0.62,0.50 0.52,0.50"
-    },
-    {
-     "op": "poly",
-     "c": "hi",
-     "pts": "0.36,0.38 0.62,0.40 0.48,0.14 0.38,0.14"
-    },
-    {
-     "op": "rect",
-     "c": "accent",
-     "x0": 0.28,
-     "y0": 0.47,
-     "x1": 0.46,
-     "y1": 0.5
-    },
-    {
-     "op": "ellipse",
-     "c": "glass",
-     "x": 0.71,
-     "y": 0.6,
-     "rx": 0.11,
-     "ry": 0.1
-    }
-   ],
-   "anchors": {
-    "nose": {
-     "x0": 0.6,
-     "y0": 0.32,
-     "x1": 1.0,
-     "y1": 0.62
-    },
-    "tail": {
-     "x0": 0.04,
-     "y0": 0.58,
-     "x1": 0.2,
-     "y1": 0.97
-    },
-    "body": {
-     "x0": 0.24,
-     "y0": 0.32,
-     "x1": 0.62,
-     "y1": 0.62
-    },
-    "all": {
-     "x0": 0,
-     "y0": 0,
-     "x1": 1,
-     "y1": 1
-    }
-   }
-  },
-  {
-   "id": "f15ex",
-   "w": 132,
-   "h": 50,
-   "ops": [
-    {
-     "op": "poly",
-     "c": "lo",
-     "pts": "0.060,0.598 0.200,0.624 0.160,0.920 0.100,0.920"
-    },
-    {
-     "op": "poly",
-     "c": "hi",
-     "pts": "0.000,0.455 0.040,0.390 0.400,0.364 0.700,0.390 0.880,0.455 1.000,0.520 0.880,0.572 0.720,0.650 0.580,0.702 0.460,0.650 0.100,0.598 0.000,0.559"
-    },
-    {
-     "op": "poly",
-     "c": "mid",
-     "pts": "0.440,0.364 0.640,0.377 0.660,0.546 0.460,0.559"
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.620,0.377 0.665,0.390 0.675,0.533 0.640,0.540"
-    },
-    {
-     "op": "poly",
-     "c": "lo",
-     "pts": "0.220,0.429 0.500,0.442 0.340,0.234 0.270,0.234"
-    },
-    {
-     "op": "poly",
-     "c": "lo",
-     "pts": "0.000,0.468 0.140,0.494 0.040,0.364"
-    },
-    {
-     "op": "poly",
-     "c": "body",
-     "pts": "0.020,0.598 0.170,0.624 0.130,0.970 0.070,0.970"
-    },
-    {
-     "op": "rect",
-     "c": "dark",
-     "x0": 0.0,
-     "y0": 0.416,
-     "x1": 0.03,
-     "y1": 0.546
-    },
-    {
-     "op": "ellipse",
-     "c": "glass",
-     "x": 0.7,
-     "y": 0.702,
-     "rx": 0.09,
-     "ry": 0.117
-    },
-    {
-     "op": "rect",
-     "c": "accent",
-     "x0": 0.24,
-     "y0": 0.546,
-     "x1": 0.42,
-     "y1": 0.585
-    }
-   ],
-   "anchors": {
-    "nose": {
-     "x0": 0.6,
-     "y0": 0.364,
-     "x1": 1.0,
-     "y1": 0.702
-    },
-    "tail": {
-     "x0": 0.02,
-     "y0": 0.598,
-     "x1": 0.17,
-     "y1": 0.97
-    },
-    "body": {
-     "x0": 0.24,
-     "y0": 0.364,
-     "x1": 0.62,
-     "y1": 0.702
-    },
-    "all": {
-     "x0": 0,
-     "y0": 0,
-     "x1": 1,
-     "y1": 1
-    }
-   }
-  },
-  {
-   "id": "f22",
-   "w": 136,
-   "h": 46,
-   "ops": [
-    {
-     "op": "poly",
-     "c": "lo",
-     "pts": "0.040,0.574 0.180,0.601 0.130,0.900 0.070,0.900"
-    },
-    {
-     "op": "poly",
-     "c": "lo",
-     "pts": "0.000,0.493 0.160,0.520 0.060,0.385"
-    },
-    {
-     "op": "poly",
-     "c": "hi",
-     "pts": "0.000,0.439 0.050,0.385 0.300,0.358 0.620,0.371 0.820,0.425 1.000,0.493 0.840,0.547 0.680,0.601 0.480,0.628 0.260,0.601 0.060,0.574 0.000,0.520"
-    },
-    {
-     "op": "poly",
-     "c": "mid",
-     "pts": "0.240,0.439 0.560,0.452 0.360,0.196 0.280,0.196"
-    },
-    {
-     "op": "poly",
-     "c": "body",
-     "pts": "0.080,0.574 0.240,0.601 0.180,0.960 0.110,0.960"
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.520,0.425 0.640,0.439 0.620,0.534 0.500,0.520"
-    },
-    {
-     "op": "rect",
-     "c": "dark",
-     "x0": 0.0,
-     "y0": 0.412,
-     "x1": 0.04,
-     "y1": 0.534
-    },
-    {
-     "op": "ellipse",
-     "c": "glass",
-     "x": 0.73,
-     "y": 0.601,
-     "rx": 0.12,
-     "ry": 0.095
-    },
-    {
-     "op": "rect",
-     "c": "accent",
-     "x0": 0.28,
-     "y0": 0.452,
-     "x1": 0.44,
-     "y1": 0.486
-    }
-   ],
-   "anchors": {
-    "nose": {
-     "x0": 0.6,
-     "y0": 0.358,
-     "x1": 1.0,
-     "y1": 0.628
-    },
-    "tail": {
-     "x0": 0.08,
-     "y0": 0.574,
-     "x1": 0.24,
-     "y1": 0.96
-    },
-    "body": {
-     "x0": 0.24,
-     "y0": 0.358,
-     "x1": 0.62,
-     "y1": 0.628
-    },
-    "all": {
-     "x0": 0,
-     "y0": 0,
-     "x1": 1,
-     "y1": 1
-    }
-   }
-  }
- ],
- "items": [
-  {
-   "id": "mod-f16v",
-   "name": "F-16V Viper",
-   "category": "plane",
-   "model": "f16v",
-   "rarity": "common",
-   "role": "Multirole Fighter",
-   "gun": "stream",
-   "stats": {
-    "damage": 15.6,
-    "fireInterval": 0.12,
-    "hull": 144,
-    "speed": 8.4,
-    "regen": 6.0, "stealth": 5
-   },
-   "colors": {
-    "body": "#8F9AA6",
-    "accent": "#E85A2A"
-   },
-   "desc": "Light and agile, with a fast 20 mm stream."
-  },
-  {
-   "id": "mod-f16-b70",
-   "name": "F-16 Block 70 Viper",
-   "category": "plane",
-   "model": "f16v",
-   "rarity": "rare",
-   "role": "Multirole Fighter",
-   "gun": "stream",
-   "stats": {
-    "damage": 18.0,
-    "fireInterval": 0.114,
-    "hull": 165,
-    "speed": 8.6,
-    "regen": 6.9, "stealth": 7
-   },
-   "colors": {
-    "body": "#7E8A96",
-    "accent": "#E85A2A"
-   },
-   "desc": "New-build Viper with AESA radar and conformal fuel tanks."
-  },
-  {
-   "id": "mod-fa18e",
-   "name": "F/A-18E Super Hornet",
-   "category": "plane",
-   "model": "fa18e",
-   "rarity": "common",
-   "role": "Strike Fighter",
-   "gun": "forwardAndDown",
-   "stats": {
-    "damage": 16.9,
-    "fireInterval": 0.15,
-    "hull": 169,
-    "speed": 7.6,
-    "regen": 7.0, "stealth": 6
-   },
-   "colors": {
-    "body": "#8C96A0",
-    "accent": "#E0B030"
-   },
-   "desc": "Carrier strike fighter: fires forward and down at ground targets."
-  },
-  {
-   "id": "mod-fa18f",
-   "name": "F/A-18F Super Hornet",
-   "category": "plane",
-   "model": "fa18f",
-   "rarity": "rare",
-   "role": "Strike Fighter",
-   "gun": "forwardAndDown",
-   "stats": {
-    "damage": 19.4,
-    "fireInterval": 0.142,
-    "hull": 194,
-    "speed": 7.8,
-    "regen": 8.0, "stealth": 8
-   },
-   "colors": {
-    "body": "#7C8792",
-    "accent": "#E0B030"
-   },
-   "desc": "The two-seat Super Hornet: a weapons officer spots more targets."
-  },
-  {
-   "id": "mod-f35a",
-   "name": "F-35A Lightning II",
-   "category": "plane",
-   "model": "f35",
-   "rarity": "rare",
-   "role": "Stealth Multirole",
-   "gun": "spread",
-   "stats": {
-    "damage": 18.7,
-    "fireInterval": 0.123,
-    "hull": 180,
-    "speed": 8.4,
-    "regen": 8.0, "stealth": 20
-   },
-   "colors": {
-    "body": "#5F666E",
-    "accent": "#F0C040"
-   },
-   "desc": "Stealth fighter whose cannon fans out as gun power rises."
-  },
-  {
-   "id": "mod-f35b",
-   "name": "F-35B Lightning II",
-   "category": "plane",
-   "model": "f35",
-   "rarity": "epic",
-   "role": "Stealth STOVL",
-   "gun": "spread",
-   "stats": {
-    "damage": 21.5,
-    "fireInterval": 0.117,
-    "hull": 206,
-    "speed": 8.6,
-    "regen": 9.2, "stealth": 25
-   },
-   "colors": {
-    "body": "#4F565E",
-    "accent": "#F0C040"
-   },
-   "desc": "Short take-off and vertical landing, stealthy and tough."
-  },
-  {
-   "id": "mod-f15ex",
-   "name": "F-15EX Eagle II",
-   "category": "plane",
-   "model": "f15ex",
-   "rarity": "epic",
-   "role": "Heavy Air Superiority",
-   "gun": "spread",
-   "stats": {
-    "damage": 24.8,
-    "fireInterval": 0.126,
-    "hull": 231,
-    "speed": 8.4,
-    "regen": 7.9, "stealth": 10
-   },
-   "colors": {
-    "body": "#7A8C9A",
-    "accent": "#3AA0E0"
-   },
-   "desc": "Big, fast and heavily armed: the newest Eagle."
-  },
-  {
-   "id": "mod-f22",
-   "name": "F-22 Raptor",
-   "category": "plane",
-   "model": "f22",
-   "rarity": "mythic",
-   "role": "Stealth Air Dominance",
-   "gun": "stream",
-   "stats": {
-    "damage": 27.1,
-    "fireInterval": 0.085,
-    "hull": 252,
-    "speed": 9.6,
-    "regen": 10.8, "stealth": 30
-   },
-   "colors": {
-    "body": "#6A737C",
-    "accent": "#E0E8F0"
-   },
-   "desc": "The fastest, deadliest fighter in the squad."
-  },
-  {
-   "id": "mod-feed",
-   "name": "Improved Feed System",
-   "category": "addon",
-   "slot": "gun",
-   "kind": "firepower",
-   "rarity": "common",
-   "stats": {
-    "fireRate": 6.0
-   },
-   "color": "#8F9AA6",
-   "desc": "Faster linkless ammunition feed."
-  },
-  {
-   "id": "mod-ap-rounds",
-   "name": "Armor-Piercing Rounds",
-   "category": "addon",
-   "slot": "gun",
-   "kind": "firepower",
-   "rarity": "rare",
-   "stats": {
-    "damage": 14.4,
-    "fireRate": 4.8
-   },
-   "color": "#5E6670",
-   "desc": "Tungsten-core rounds hit harder."
-  },
-  {
-   "id": "mod-hms",
-   "name": "Helmet-Mounted Sight",
-   "category": "addon",
-   "slot": "gun",
-   "kind": "firepower",
-   "rarity": "epic",
-   "stats": {
-    "damage": 15.0,
-    "crit": 7.5
-   },
-   "color": "#3AA0E0",
-   "desc": "Look at a target to lock it: more critical hits."
-  },
-  {
-   "id": "mod-scout-drone",
-   "name": "Scout Drone",
-   "category": "addon",
-   "slot": "support",
-   "kind": "drone",
-   "rarity": "common",
-   "weapon": {
-    "damage": 4.5,
-    "interval": 0.33
-   },
-   "color": "#9AA6B2",
-   "desc": "A small drone that flies beside you and fires at the nearest enemy."
-  },
-  {
-   "id": "mod-reaper",
-   "name": "MQ-9 Reaper",
-   "category": "addon",
-   "slot": "support",
-   "kind": "drone",
-   "rarity": "rare",
-   "weapon": {
-    "damage": 7.2,
-    "interval": 0.3
-   },
-   "color": "#8A8F96",
-   "desc": "A hunter-killer drone with a heavier gun."
-  },
-  {
-   "id": "mod-valkyrie",
-   "name": "XQ-58 Valkyrie",
-   "category": "addon",
-   "slot": "support",
-   "kind": "drone",
-   "rarity": "epic",
-   "weapon": {
-    "damage": 11.2,
-    "interval": 0.28
-   },
-   "color": "#5F666E",
-   "desc": "A stealthy loyal wingman."
-  },
-  {
-   "id": "mod-ghost-bat",
-   "name": "MQ-28 Ghost Bat",
-   "category": "addon",
-   "slot": "support",
-   "kind": "drone",
-   "rarity": "mythic",
-   "weapon": {
-    "damage": 18.0,
-    "interval": 0.25
-   },
-   "color": "#3A3F46",
-   "desc": "An AI wingman that fights like a pilot."
-  },
-  {
-   "id": "mod-gau12",
-   "name": "GAU-12 Gun Pod",
-   "category": "addon",
-   "slot": "support",
-   "kind": "warthog",
-   "rarity": "rare",
-   "weapon": {
-    "damage": 7.2,
-    "interval": 0.14
-   },
-   "color": "#7A7F70",
-   "desc": "A 25 mm gun pod that fires down at ground targets at an angle."
-  },
-  {
-   "id": "mod-gau8",
-   "name": "Warthog Gun (GAU-8 Avenger)",
-   "category": "addon",
-   "slot": "support",
-   "kind": "warthog",
-   "rarity": "epic",
-   "weapon": {
-    "damage": 11.2,
-    "interval": 0.1
-   },
-   "color": "#6B705C",
-   "desc": "The A-10's 30 mm rotary cannon, firing down at an angle into ground targets."
-  },
-  {
-   "id": "mod-twin-gau8",
-   "name": "Twin Warthog Guns",
-   "category": "addon",
-   "slot": "support",
-   "kind": "warthog",
-   "rarity": "mythic",
-   "weapon": {
-    "damage": 18.0,
-    "interval": 0.07
-   },
-   "color": "#4F5444",
-   "desc": "Two GAU-8 Avengers. Nothing on the ground survives."
-  }
- ]
+  ]
 }

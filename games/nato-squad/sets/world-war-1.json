@@ -1,748 +1,845 @@
 {
- "id": "world-war-1",
- "name": "World War I",
- "era": "ww1",
- "order": 0,
- "minMission": 0,
- "description": "The Great War's fighters (SPAD, Sopwith Camel, Fokker Dr.I) with extra guns, sights, small bombs and Le Prieur rockets.",
- "models": [
-  {
-   "id": "spad",
-   "w": 112,
-   "h": 56,
-   "ops": [
+  "id": "world-war-1",
+  "name": "World War I",
+  "era": "ww1",
+  "order": 0,
+  "minMission": 0,
+  "description": "The Great War's fighters (SPAD, Sopwith Camel, Fokker Dr.I) with extra guns, sights, small bombs and Le Prieur rockets.",
+  "models": [
     {
-     "op": "poly",
-     "c": "lo",
-     "pts": "0.470,0.362 0.525,0.378 0.581,0.390 0.636,0.396 0.692,0.400 0.740,0.380 0.685,0.359 0.629,0.358 0.574,0.357 0.518,0.356"
+      "id": "spad",
+      "w": 112,
+      "h": 56,
+      "ops": [
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.470,0.362 0.525,0.378 0.581,0.390 0.636,0.396 0.692,0.400 0.740,0.380 0.685,0.359 0.629,0.358 0.574,0.357 0.518,0.356"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.654,0.430 0.666,0.430 0.706,0.400 0.694,0.400"
+        },
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.000,0.555 0.170,0.555 0.180,0.590 0.020,0.600"
+        },
+        {
+          "op": "poly",
+          "c": "body",
+          "pts": "0.000,0.570 0.110,0.600 0.100,0.800 0.060,0.840 0.010,0.820 0.000,0.740"
+        },
+        {
+          "op": "poly",
+          "c": "hi",
+          "pts": "0.000,0.600 0.122,0.617 0.244,0.635 0.366,0.654 0.489,0.673 0.611,0.696 0.733,0.705 0.855,0.705 0.965,0.640 0.843,0.430 0.721,0.430 0.599,0.441 0.476,0.464 0.354,0.489 0.232,0.515 0.110,0.537"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.820,0.432 0.955,0.452 0.968,0.560 0.955,0.690 0.820,0.705"
+        },
+        {
+          "op": "ellipse",
+          "c": "dark",
+          "x": 0.957,
+          "y": 0.565,
+          "rx": 0.016,
+          "ry": 0.115
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.680,0.705 0.930,0.705 0.930,0.745 0.680,0.745"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.654,0.430 0.666,0.430 0.706,0.400 0.694,0.400"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.654,0.705 0.666,0.705 0.646,0.905 0.634,0.905"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.724,0.705 0.736,0.705 0.716,0.905 0.704,0.905"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.499,0.395 0.511,0.395 0.506,0.880 0.494,0.880"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.709,0.395 0.721,0.395 0.711,0.885 0.699,0.885"
+        },
+        {
+          "op": "poly",
+          "c": "body",
+          "pts": "0.450,0.882 0.514,0.901 0.577,0.914 0.641,0.921 0.704,0.925 0.760,0.902 0.696,0.879 0.633,0.878 0.569,0.877 0.506,0.876"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.634,0.430 0.646,0.430 0.686,0.160 0.674,0.160"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.754,0.430 0.766,0.430 0.696,0.160 0.684,0.160"
+        },
+        {
+          "op": "ellipse",
+          "c": "dark",
+          "x": 0.685,
+          "y": 0.14,
+          "rx": 0.045,
+          "ry": 0.125
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.024,0.545 0.036,0.545 0.056,0.470 0.044,0.470"
+        },
+        {
+          "op": "ellipse",
+          "c": "dark",
+          "x": 0.56,
+          "y": 0.74,
+          "rx": 0.025,
+          "ry": 0.06
+        },
+        {
+          "op": "ellipse",
+          "c": "accent",
+          "x": 0.34,
+          "y": 0.585,
+          "rx": 0.04,
+          "ry": 0.1
+        },
+        {
+          "op": "rect",
+          "c": "dark",
+          "x0": 0.969,
+          "y0": 0.2,
+          "x1": 0.981,
+          "y1": 0.92
+        }
+      ],
+      "anchors": {
+        "nose": {
+          "x0": 0.7,
+          "y0": 0.43,
+          "x1": 0.97,
+          "y1": 0.72
+        },
+        "tail": {
+          "x0": 0.0,
+          "y0": 0.56,
+          "x1": 0.12,
+          "y1": 0.84
+        },
+        "body": {
+          "x0": 0.18,
+          "y0": 0.46,
+          "x1": 0.62,
+          "y1": 0.68
+        },
+        "all": {
+          "x0": 0,
+          "y0": 0,
+          "x1": 1,
+          "y1": 1
+        }
+      }
     },
     {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.654,0.430 0.666,0.430 0.706,0.400 0.694,0.400"
+      "id": "camel",
+      "w": 104,
+      "h": 56,
+      "ops": [
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.500,0.377 0.553,0.393 0.607,0.405 0.660,0.411 0.713,0.415 0.760,0.395 0.707,0.374 0.653,0.373 0.600,0.372 0.547,0.371"
+        },
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.000,0.560 0.180,0.560 0.190,0.595 0.020,0.600"
+        },
+        {
+          "op": "poly",
+          "c": "body",
+          "pts": "0.000,0.580 0.090,0.600 0.090,0.760 0.050,0.800 0.010,0.780 0.000,0.700"
+        },
+        {
+          "op": "poly",
+          "c": "hi",
+          "pts": "0.000,0.600 0.123,0.615 0.247,0.631 0.370,0.649 0.494,0.672 0.617,0.707 0.741,0.745 0.864,0.713 0.975,0.450 0.852,0.430 0.728,0.430 0.605,0.434 0.481,0.447 0.358,0.473 0.234,0.511 0.111,0.539"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.840,0.430 0.930,0.425 0.975,0.470 0.985,0.570 0.975,0.670 0.930,0.715 0.840,0.720"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.620,0.745 0.880,0.745 0.880,0.770 0.620,0.770"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.654,0.730 0.666,0.730 0.626,0.905 0.614,0.905"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.734,0.740 0.746,0.740 0.706,0.905 0.694,0.905"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.529,0.410 0.541,0.410 0.496,0.885 0.484,0.885"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.729,0.410 0.741,0.410 0.696,0.885 0.684,0.885"
+        },
+        {
+          "op": "poly",
+          "c": "body",
+          "pts": "0.440,0.892 0.502,0.911 0.563,0.924 0.625,0.931 0.686,0.935 0.740,0.912 0.678,0.889 0.617,0.888 0.555,0.887 0.494,0.886"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.654,0.430 0.666,0.430 0.706,0.160 0.694,0.160"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.774,0.430 0.786,0.430 0.716,0.160 0.704,0.160"
+        },
+        {
+          "op": "ellipse",
+          "c": "dark",
+          "x": 0.705,
+          "y": 0.14,
+          "rx": 0.045,
+          "ry": 0.125
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.024,0.550 0.036,0.550 0.056,0.480 0.044,0.480"
+        },
+        {
+          "op": "ellipse",
+          "c": "dark",
+          "x": 0.54,
+          "y": 0.73,
+          "rx": 0.025,
+          "ry": 0.06
+        },
+        {
+          "op": "ellipse",
+          "c": "accent",
+          "x": 0.3,
+          "y": 0.585,
+          "rx": 0.043,
+          "ry": 0.1
+        },
+        {
+          "op": "rect",
+          "c": "dark",
+          "x0": 0.969,
+          "y0": 0.21,
+          "x1": 0.981,
+          "y1": 0.93
+        }
+      ],
+      "anchors": {
+        "nose": {
+          "x0": 0.7,
+          "y0": 0.43,
+          "x1": 0.97,
+          "y1": 0.72
+        },
+        "tail": {
+          "x0": 0.0,
+          "y0": 0.56,
+          "x1": 0.12,
+          "y1": 0.84
+        },
+        "body": {
+          "x0": 0.18,
+          "y0": 0.46,
+          "x1": 0.62,
+          "y1": 0.68
+        },
+        "all": {
+          "x0": 0,
+          "y0": 0,
+          "x1": 1,
+          "y1": 1
+        }
+      }
     },
     {
-     "op": "poly",
-     "c": "lo",
-     "pts": "0.000,0.555 0.170,0.555 0.180,0.590 0.020,0.600"
-    },
-    {
-     "op": "poly",
-     "c": "body",
-     "pts": "0.000,0.570 0.110,0.600 0.100,0.800 0.060,0.840 0.010,0.820 0.000,0.740"
-    },
-    {
-     "op": "poly",
-     "c": "hi",
-     "pts": "0.000,0.600 0.122,0.617 0.244,0.635 0.366,0.654 0.489,0.673 0.611,0.696 0.733,0.705 0.855,0.705 0.965,0.640 0.843,0.430 0.721,0.430 0.599,0.441 0.476,0.464 0.354,0.489 0.232,0.515 0.110,0.537"
-    },
-    {
-     "op": "poly",
-     "c": "mid",
-     "pts": "0.820,0.432 0.955,0.452 0.968,0.560 0.955,0.690 0.820,0.705"
-    },
-    {
-     "op": "ellipse",
-     "c": "dark",
-     "x": 0.957,
-     "y": 0.565,
-     "rx": 0.016,
-     "ry": 0.115
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.680,0.705 0.930,0.705 0.930,0.745 0.680,0.745"
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.654,0.430 0.666,0.430 0.706,0.400 0.694,0.400"
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.654,0.705 0.666,0.705 0.646,0.905 0.634,0.905"
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.724,0.705 0.736,0.705 0.716,0.905 0.704,0.905"
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.499,0.395 0.511,0.395 0.506,0.880 0.494,0.880"
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.709,0.395 0.721,0.395 0.711,0.885 0.699,0.885"
-    },
-    {
-     "op": "poly",
-     "c": "body",
-     "pts": "0.450,0.882 0.514,0.901 0.577,0.914 0.641,0.921 0.704,0.925 0.760,0.902 0.696,0.879 0.633,0.878 0.569,0.877 0.506,0.876"
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.634,0.430 0.646,0.430 0.686,0.160 0.674,0.160"
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.754,0.430 0.766,0.430 0.696,0.160 0.684,0.160"
-    },
-    {
-     "op": "ellipse",
-     "c": "dark",
-     "x": 0.685,
-     "y": 0.14,
-     "rx": 0.045,
-     "ry": 0.125
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.024,0.545 0.036,0.545 0.056,0.470 0.044,0.470"
-    },
-    {
-     "op": "ellipse",
-     "c": "dark",
-     "x": 0.56,
-     "y": 0.74,
-     "rx": 0.025,
-     "ry": 0.06
-    },
-    {
-     "op": "ellipse",
-     "c": "accent",
-     "x": 0.34,
-     "y": 0.585,
-     "rx": 0.04,
-     "ry": 0.1
-    },
-    {
-     "op": "rect",
-     "c": "dark",
-     "x0": 0.969,
-     "y0": 0.2,
-     "x1": 0.981,
-     "y1": 0.92
+      "id": "dr1",
+      "w": 100,
+      "h": 56,
+      "ops": [
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.520,0.342 0.565,0.358 0.610,0.370 0.655,0.376 0.701,0.380 0.740,0.360 0.695,0.339 0.650,0.338 0.605,0.337 0.559,0.336"
+        },
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.000,0.560 0.170,0.560 0.180,0.595 0.020,0.605"
+        },
+        {
+          "op": "ellipse",
+          "c": "body",
+          "x": 0.06,
+          "y": 0.7,
+          "rx": 0.06,
+          "ry": 0.15
+        },
+        {
+          "op": "poly",
+          "c": "hi",
+          "pts": "0.000,0.600 0.123,0.619 0.247,0.637 0.370,0.655 0.494,0.674 0.617,0.700 0.741,0.710 0.864,0.708 0.975,0.450 0.852,0.420 0.728,0.420 0.605,0.430 0.481,0.454 0.358,0.482 0.234,0.512 0.111,0.538"
+        },
+        {
+          "op": "poly",
+          "c": "mid",
+          "pts": "0.830,0.420 0.930,0.415 0.975,0.460 0.985,0.560 0.975,0.665 0.930,0.710 0.830,0.715"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.640,0.710 0.860,0.710 0.860,0.735 0.640,0.735"
+        },
+        {
+          "op": "poly",
+          "c": "hi",
+          "pts": "0.500,0.582 0.547,0.601 0.594,0.614 0.642,0.621 0.689,0.625 0.730,0.602 0.683,0.579 0.636,0.578 0.588,0.577 0.541,0.576"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.654,0.710 0.666,0.710 0.636,0.880 0.624,0.880"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.734,0.710 0.746,0.710 0.716,0.880 0.704,0.880"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.594,0.380 0.606,0.380 0.586,0.865 0.574,0.865"
+        },
+        {
+          "op": "poly",
+          "c": "body",
+          "pts": "0.480,0.872 0.535,0.891 0.591,0.904 0.646,0.911 0.702,0.915 0.750,0.892 0.695,0.869 0.639,0.868 0.584,0.867 0.528,0.866"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.654,0.420 0.666,0.420 0.696,0.170 0.684,0.170"
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.774,0.420 0.786,0.420 0.706,0.170 0.694,0.170"
+        },
+        {
+          "op": "poly",
+          "c": "lo",
+          "pts": "0.620,0.150 0.653,0.163 0.686,0.172 0.718,0.177 0.751,0.180 0.780,0.164 0.747,0.148 0.714,0.147 0.682,0.146 0.649,0.146"
+        },
+        {
+          "op": "ellipse",
+          "c": "dark",
+          "x": 0.7,
+          "y": 0.13,
+          "rx": 0.045,
+          "ry": 0.12
+        },
+        {
+          "op": "poly",
+          "c": "dark",
+          "pts": "0.024,0.550 0.036,0.550 0.056,0.480 0.044,0.480"
+        },
+        {
+          "op": "ellipse",
+          "c": "dark",
+          "x": 0.52,
+          "y": 0.74,
+          "rx": 0.025,
+          "ry": 0.06
+        },
+        {
+          "op": "ellipse",
+          "c": "accent",
+          "x": 0.24,
+          "y": 0.59,
+          "rx": 0.038,
+          "ry": 0.085
+        },
+        {
+          "op": "rect",
+          "c": "dark",
+          "x0": 0.969,
+          "y0": 0.18,
+          "x1": 0.981,
+          "y1": 0.94
+        }
+      ],
+      "anchors": {
+        "nose": {
+          "x0": 0.7,
+          "y0": 0.43,
+          "x1": 0.97,
+          "y1": 0.72
+        },
+        "tail": {
+          "x0": 0.0,
+          "y0": 0.56,
+          "x1": 0.12,
+          "y1": 0.84
+        },
+        "body": {
+          "x0": 0.18,
+          "y0": 0.46,
+          "x1": 0.62,
+          "y1": 0.68
+        },
+        "all": {
+          "x0": 0,
+          "y0": 0,
+          "x1": 1,
+          "y1": 1
+        }
+      }
     }
-   ],
-   "anchors": {
-    "nose": {
-     "x0": 0.7,
-     "y0": 0.43,
-     "x1": 0.97,
-     "y1": 0.72
+  ],
+  "items": [
+    {
+      "id": "ww1-spad-s7",
+      "name": "SPAD S.VII",
+      "category": "plane",
+      "model": "spad",
+      "rarity": "common",
+      "role": "Scout",
+      "gun": "spread",
+      "stats": {
+        "damage": 11.6,
+        "fireInterval": 0.167,
+        "hull": 102,
+        "speed": 7.7,
+        "regen": 5.7
+      },
+      "colors": {
+        "body": "#B7A77A",
+        "accent": "#C0282A"
+      },
+      "desc": "A sturdy, fast single-seater. Its Vickers gun fans its shots out as gun power rises."
     },
-    "tail": {
-     "x0": 0.0,
-     "y0": 0.56,
-     "x1": 0.12,
-     "y1": 0.84
+    {
+      "id": "ww1-spad-s13",
+      "name": "SPAD S.XIII",
+      "category": "plane",
+      "model": "spad",
+      "rarity": "rare",
+      "role": "Scout",
+      "gun": "spread",
+      "stats": {
+        "damage": 13.6,
+        "fireInterval": 0.158,
+        "hull": 118,
+        "speed": 8.0,
+        "regen": 6.6
+      },
+      "colors": {
+        "body": "#9E9468",
+        "accent": "#1F3A78"
+      },
+      "desc": "The bigger-engined SPAD with twin Vickers guns: faster, tougher and harder-hitting."
     },
-    "body": {
-     "x0": 0.18,
-     "y0": 0.46,
-     "x1": 0.62,
-     "y1": 0.68
+    {
+      "id": "ww1-spad-s13-escadrille",
+      "name": "SPAD S.XIII Escadrille",
+      "category": "plane",
+      "model": "spad",
+      "rarity": "epic",
+      "role": "Ace Scout",
+      "gun": "forwardAndDown",
+      "stats": {
+        "damage": 15.4,
+        "fireInterval": 0.152,
+        "hull": 134,
+        "speed": 8.2,
+        "regen": 7.5
+      },
+      "colors": {
+        "body": "#C9B98A",
+        "accent": "#D8A22A"
+      },
+      "desc": "An ace squadron's SPAD, tuned up and repainted, strafing below as it fires ahead."
     },
-    "all": {
-     "x0": 0,
-     "y0": 0,
-     "x1": 1,
-     "y1": 1
+    {
+      "id": "ww1-camel-f1",
+      "name": "Sopwith Camel F.1",
+      "category": "plane",
+      "model": "camel",
+      "rarity": "common",
+      "role": "Fighter",
+      "gun": "stream",
+      "stats": {
+        "damage": 9.0,
+        "fireInterval": 0.1,
+        "hull": 99,
+        "speed": 8.1,
+        "regen": 6.0
+      },
+      "colors": {
+        "body": "#6E6440",
+        "accent": "#C0282A"
+      },
+      "desc": "Twitchy and deadly: twin Vickers under the hump pour out a steady stream."
+    },
+    {
+      "id": "ww1-camel-2f1",
+      "name": "Sopwith 2F.1 Ship's Camel",
+      "category": "plane",
+      "model": "camel",
+      "rarity": "rare",
+      "role": "Naval Fighter",
+      "gun": "stream",
+      "stats": {
+        "damage": 10.2,
+        "fireInterval": 0.096,
+        "hull": 112,
+        "speed": 8.4,
+        "regen": 6.9
+      },
+      "colors": {
+        "body": "#5E6A54",
+        "accent": "#EDEBE2"
+      },
+      "desc": "The navy's Camel, built to fly off ships, with a little more armour and punch."
+    },
+    {
+      "id": "ww1-camel-comic",
+      "name": "Sopwith Camel Night Fighter",
+      "category": "plane",
+      "model": "camel",
+      "rarity": "epic",
+      "role": "Night Fighter",
+      "gun": "forwardAndDown",
+      "stats": {
+        "damage": 11.3,
+        "fireInterval": 0.092,
+        "hull": 128,
+        "speed": 8.6,
+        "regen": 7.8
+      },
+      "colors": {
+        "body": "#2E3136",
+        "accent": "#D8A22A"
+      },
+      "desc": "Painted black to hunt Zeppelins by night, its guns raking the ground too."
+    },
+    {
+      "id": "ww1-dr1",
+      "name": "Fokker Dr.I",
+      "category": "plane",
+      "model": "dr1",
+      "rarity": "rare",
+      "role": "Triplane",
+      "gun": "spread",
+      "stats": {
+        "damage": 13.0,
+        "fireInterval": 0.142,
+        "hull": 115,
+        "speed": 8.6,
+        "regen": 6.9
+      },
+      "colors": {
+        "body": "#6E7A4A",
+        "accent": "#EDEBE2"
+      },
+      "desc": "Three short wings make it the nimblest plane in the sky."
+    },
+    {
+      "id": "ww1-dr1-jasta",
+      "name": "Fokker Dr.I Jagdstaffel",
+      "category": "plane",
+      "model": "dr1",
+      "rarity": "epic",
+      "role": "Ace Triplane",
+      "gun": "forwardAndDown",
+      "stats": {
+        "damage": 15.1,
+        "fireInterval": 0.133,
+        "hull": 131,
+        "speed": 8.8,
+        "regen": 7.8
+      },
+      "colors": {
+        "body": "#7B6A3E",
+        "accent": "#D8A22A"
+      },
+      "desc": "A fighter squadron's triplane in streaked paint, firing ahead and down."
+    },
+    {
+      "id": "ww1-dr1-circus",
+      "name": "Fokker Dr.I Flying Circus",
+      "category": "plane",
+      "model": "dr1",
+      "rarity": "mythic",
+      "role": "Ace of Aces",
+      "gun": "stream",
+      "stats": {
+        "damage": 40.6,
+        "fireInterval": 0.267,
+        "hull": 154,
+        "speed": 9.0,
+        "regen": 9.3
+      },
+      "colors": {
+        "body": "#B02A22",
+        "accent": "#EDEBE2"
+      },
+      "desc": "The scarlet triplane of the most feared flying circus. Slow, crushing bursts."
+    },
+    {
+      "id": "ww1-lewis-drums",
+      "name": "Lewis Gun Drum Magazines",
+      "category": "addon",
+      "slot": "gun",
+      "kind": "firepower",
+      "rarity": "common",
+      "stats": {
+        "fireRate": 3.0
+      },
+      "color": "#6E6A5A",
+      "desc": "Bigger drums, fewer reloads: a faster rate of fire."
+    },
+    {
+      "id": "ww1-twin-vickers",
+      "name": "Twin Vickers Guns",
+      "category": "addon",
+      "slot": "gun",
+      "kind": "firepower",
+      "rarity": "rare",
+      "stats": {
+        "damage": 7.2,
+        "fireRate": 2.4
+      },
+      "color": "#7A7F86",
+      "desc": "A second synchronised Vickers firing through the propeller."
+    },
+    {
+      "id": "ww1-aldis-sight",
+      "name": "Aldis Reflector Sight",
+      "category": "addon",
+      "slot": "gun",
+      "kind": "firepower",
+      "rarity": "epic",
+      "stats": {
+        "damage": 7.5,
+        "crit": 4.0
+      },
+      "color": "#5F8FB0",
+      "desc": "An optical sight: harder hits and more critical shots."
+    },
+    {
+      "id": "ww1-cooper-bombs",
+      "name": "Cooper Bomb Rack",
+      "category": "addon",
+      "slot": "payload",
+      "kind": "bombs",
+      "rarity": "common",
+      "weapon": {
+        "damage": 22.0,
+        "count": 2,
+        "interval": 3.8
+      },
+      "color": "#6A6450",
+      "desc": "Drops two small bombs on ground targets every few seconds.",
+      "ammo": 16
+    },
+    {
+      "id": "ww1-hales-bombs",
+      "name": "Hales Bombs",
+      "category": "addon",
+      "slot": "payload",
+      "kind": "bombs",
+      "rarity": "rare",
+      "weapon": {
+        "damage": 40.0,
+        "count": 2,
+        "interval": 3.6
+      },
+      "color": "#5A5848",
+      "desc": "Heavier bombs with stabilising fins, for tanks and gun pits.",
+      "ammo": 14
+    },
+    {
+      "id": "ww1-ranken-darts",
+      "name": "Ranken Darts",
+      "category": "addon",
+      "slot": "payload",
+      "kind": "bombs",
+      "rarity": "mythic",
+      "weapon": {
+        "damage": 120.0,
+        "count": 3,
+        "interval": 3.2
+      },
+      "color": "#9A8F7A",
+      "desc": "Explosive anti-airship darts, dropped in clusters that punch through anything.",
+      "ammo": 10
+    },
+    {
+      "id": "ww1-le-prieur",
+      "name": "Le Prieur Rockets",
+      "category": "addon",
+      "slot": "payload",
+      "kind": "missiles",
+      "rarity": "rare",
+      "weapon": {
+        "damage": 28.0,
+        "count": 3,
+        "interval": 4.2
+      },
+      "color": "#8A5A3A",
+      "desc": "Strut-mounted rockets made for bursting balloons. They fly fast but unguided.",
+      "ammo": 14
+    },
+    {
+      "id": "ww1-le-prieur-incendiary",
+      "name": "Le Prieur Incendiary Rockets",
+      "category": "addon",
+      "slot": "payload",
+      "kind": "missiles",
+      "rarity": "epic",
+      "weapon": {
+        "damage": 56.0,
+        "count": 2,
+        "interval": 4.0
+      },
+      "color": "#A33A2A",
+      "desc": "Bigger rockets with incendiary heads, for airships and bombers.",
+      "ammo": 12
+    },
+    {
+      "id": "ww1-spandaus",
+      "name": "Ace's Twin Spandaus",
+      "category": "addon",
+      "slot": "gun",
+      "kind": "firepower",
+      "rarity": "mythic",
+      "desc": "Twin synchronised machine guns tuned by an ace: harder hits, faster fire and more crits.",
+      "color": "#5A5F66",
+      "stats": {
+        "damage": 14,
+        "fireRate": 5,
+        "crit": 6
+      }
+    },
+    {
+      "id": "ww1-incendiary-bombs",
+      "name": "Incendiary Bomb Cluster",
+      "category": "addon",
+      "slot": "payload",
+      "kind": "bombs",
+      "rarity": "epic",
+      "desc": "Three small fire bombs for every stick, for trenches and gun pits.",
+      "color": "#8A4A2A",
+      "weapon": {
+        "damage": 30,
+        "count": 3,
+        "interval": 3.6
+      },
+      "ammo": 12
+    },
+    {
+      "id": "ww1-observer",
+      "name": "Observer's Lewis Gun",
+      "category": "addon",
+      "slot": "support",
+      "kind": "gunner",
+      "rarity": "common",
+      "desc": "An observer in the back seat swings a Lewis gun at the nearest enemy, front or back.",
+      "color": "#6E6A5A",
+      "weapon": {
+        "damage": 3.5,
+        "interval": 0.4
+      }
+    },
+    {
+      "id": "ww1-escort-pup",
+      "name": "Escort Wingman",
+      "category": "addon",
+      "slot": "support",
+      "kind": "escort",
+      "rarity": "rare",
+      "desc": "A Sopwith wingman that flies beside you and shoots at the nearest enemy.",
+      "color": "#7A6A4A",
+      "weapon": {
+        "damage": 5.5,
+        "interval": 0.32
+      },
+      "escort": "ww1-camel-f1"
+    },
+    {
+      "id": "ww1-kettering-bug",
+      "name": "Kettering Bug",
+      "category": "addon",
+      "slot": "support",
+      "kind": "torpedo",
+      "rarity": "epic",
+      "desc": "An early pilotless aerial torpedo: one launches at a target every few seconds.",
+      "color": "#8A7A5A",
+      "weapon": {
+        "damage": 60,
+        "interval": 6.0
+      }
+    },
+    {
+      "id": "ww1-ace-escort",
+      "name": "Ace Escort",
+      "category": "addon",
+      "slot": "support",
+      "kind": "escort",
+      "rarity": "mythic",
+      "desc": "An ace wingman who fights like a pilot and draws fire off you.",
+      "color": "#B0302A",
+      "stats": {
+        "armor": 5
+      },
+      "weapon": {
+        "damage": 12,
+        "interval": 0.26
+      },
+      "escort": "ww1-spad-s13-escadrille"
     }
-   }
-  },
-  {
-   "id": "camel",
-   "w": 104,
-   "h": 56,
-   "ops": [
-    {
-     "op": "poly",
-     "c": "lo",
-     "pts": "0.500,0.377 0.553,0.393 0.607,0.405 0.660,0.411 0.713,0.415 0.760,0.395 0.707,0.374 0.653,0.373 0.600,0.372 0.547,0.371"
-    },
-    {
-     "op": "poly",
-     "c": "lo",
-     "pts": "0.000,0.560 0.180,0.560 0.190,0.595 0.020,0.600"
-    },
-    {
-     "op": "poly",
-     "c": "body",
-     "pts": "0.000,0.580 0.090,0.600 0.090,0.760 0.050,0.800 0.010,0.780 0.000,0.700"
-    },
-    {
-     "op": "poly",
-     "c": "hi",
-     "pts": "0.000,0.600 0.123,0.615 0.247,0.631 0.370,0.649 0.494,0.672 0.617,0.707 0.741,0.745 0.864,0.713 0.975,0.450 0.852,0.430 0.728,0.430 0.605,0.434 0.481,0.447 0.358,0.473 0.234,0.511 0.111,0.539"
-    },
-    {
-     "op": "poly",
-     "c": "mid",
-     "pts": "0.840,0.430 0.930,0.425 0.975,0.470 0.985,0.570 0.975,0.670 0.930,0.715 0.840,0.720"
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.620,0.745 0.880,0.745 0.880,0.770 0.620,0.770"
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.654,0.730 0.666,0.730 0.626,0.905 0.614,0.905"
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.734,0.740 0.746,0.740 0.706,0.905 0.694,0.905"
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.529,0.410 0.541,0.410 0.496,0.885 0.484,0.885"
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.729,0.410 0.741,0.410 0.696,0.885 0.684,0.885"
-    },
-    {
-     "op": "poly",
-     "c": "body",
-     "pts": "0.440,0.892 0.502,0.911 0.563,0.924 0.625,0.931 0.686,0.935 0.740,0.912 0.678,0.889 0.617,0.888 0.555,0.887 0.494,0.886"
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.654,0.430 0.666,0.430 0.706,0.160 0.694,0.160"
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.774,0.430 0.786,0.430 0.716,0.160 0.704,0.160"
-    },
-    {
-     "op": "ellipse",
-     "c": "dark",
-     "x": 0.705,
-     "y": 0.14,
-     "rx": 0.045,
-     "ry": 0.125
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.024,0.550 0.036,0.550 0.056,0.480 0.044,0.480"
-    },
-    {
-     "op": "ellipse",
-     "c": "dark",
-     "x": 0.54,
-     "y": 0.73,
-     "rx": 0.025,
-     "ry": 0.06
-    },
-    {
-     "op": "ellipse",
-     "c": "accent",
-     "x": 0.3,
-     "y": 0.585,
-     "rx": 0.043,
-     "ry": 0.1
-    },
-    {
-     "op": "rect",
-     "c": "dark",
-     "x0": 0.969,
-     "y0": 0.21,
-     "x1": 0.981,
-     "y1": 0.93
-    }
-   ],
-   "anchors": {
-    "nose": {
-     "x0": 0.7,
-     "y0": 0.43,
-     "x1": 0.97,
-     "y1": 0.72
-    },
-    "tail": {
-     "x0": 0.0,
-     "y0": 0.56,
-     "x1": 0.12,
-     "y1": 0.84
-    },
-    "body": {
-     "x0": 0.18,
-     "y0": 0.46,
-     "x1": 0.62,
-     "y1": 0.68
-    },
-    "all": {
-     "x0": 0,
-     "y0": 0,
-     "x1": 1,
-     "y1": 1
-    }
-   }
-  },
-  {
-   "id": "dr1",
-   "w": 100,
-   "h": 56,
-   "ops": [
-    {
-     "op": "poly",
-     "c": "lo",
-     "pts": "0.520,0.342 0.565,0.358 0.610,0.370 0.655,0.376 0.701,0.380 0.740,0.360 0.695,0.339 0.650,0.338 0.605,0.337 0.559,0.336"
-    },
-    {
-     "op": "poly",
-     "c": "lo",
-     "pts": "0.000,0.560 0.170,0.560 0.180,0.595 0.020,0.605"
-    },
-    {
-     "op": "ellipse",
-     "c": "body",
-     "x": 0.06,
-     "y": 0.7,
-     "rx": 0.06,
-     "ry": 0.15
-    },
-    {
-     "op": "poly",
-     "c": "hi",
-     "pts": "0.000,0.600 0.123,0.619 0.247,0.637 0.370,0.655 0.494,0.674 0.617,0.700 0.741,0.710 0.864,0.708 0.975,0.450 0.852,0.420 0.728,0.420 0.605,0.430 0.481,0.454 0.358,0.482 0.234,0.512 0.111,0.538"
-    },
-    {
-     "op": "poly",
-     "c": "mid",
-     "pts": "0.830,0.420 0.930,0.415 0.975,0.460 0.985,0.560 0.975,0.665 0.930,0.710 0.830,0.715"
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.640,0.710 0.860,0.710 0.860,0.735 0.640,0.735"
-    },
-    {
-     "op": "poly",
-     "c": "hi",
-     "pts": "0.500,0.582 0.547,0.601 0.594,0.614 0.642,0.621 0.689,0.625 0.730,0.602 0.683,0.579 0.636,0.578 0.588,0.577 0.541,0.576"
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.654,0.710 0.666,0.710 0.636,0.880 0.624,0.880"
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.734,0.710 0.746,0.710 0.716,0.880 0.704,0.880"
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.594,0.380 0.606,0.380 0.586,0.865 0.574,0.865"
-    },
-    {
-     "op": "poly",
-     "c": "body",
-     "pts": "0.480,0.872 0.535,0.891 0.591,0.904 0.646,0.911 0.702,0.915 0.750,0.892 0.695,0.869 0.639,0.868 0.584,0.867 0.528,0.866"
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.654,0.420 0.666,0.420 0.696,0.170 0.684,0.170"
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.774,0.420 0.786,0.420 0.706,0.170 0.694,0.170"
-    },
-    {
-     "op": "poly",
-     "c": "lo",
-     "pts": "0.620,0.150 0.653,0.163 0.686,0.172 0.718,0.177 0.751,0.180 0.780,0.164 0.747,0.148 0.714,0.147 0.682,0.146 0.649,0.146"
-    },
-    {
-     "op": "ellipse",
-     "c": "dark",
-     "x": 0.7,
-     "y": 0.13,
-     "rx": 0.045,
-     "ry": 0.12
-    },
-    {
-     "op": "poly",
-     "c": "dark",
-     "pts": "0.024,0.550 0.036,0.550 0.056,0.480 0.044,0.480"
-    },
-    {
-     "op": "ellipse",
-     "c": "dark",
-     "x": 0.52,
-     "y": 0.74,
-     "rx": 0.025,
-     "ry": 0.06
-    },
-    {
-     "op": "ellipse",
-     "c": "accent",
-     "x": 0.24,
-     "y": 0.59,
-     "rx": 0.038,
-     "ry": 0.085
-    },
-    {
-     "op": "rect",
-     "c": "dark",
-     "x0": 0.969,
-     "y0": 0.18,
-     "x1": 0.981,
-     "y1": 0.94
-    }
-   ],
-   "anchors": {
-    "nose": {
-     "x0": 0.7,
-     "y0": 0.43,
-     "x1": 0.97,
-     "y1": 0.72
-    },
-    "tail": {
-     "x0": 0.0,
-     "y0": 0.56,
-     "x1": 0.12,
-     "y1": 0.84
-    },
-    "body": {
-     "x0": 0.18,
-     "y0": 0.46,
-     "x1": 0.62,
-     "y1": 0.68
-    },
-    "all": {
-     "x0": 0,
-     "y0": 0,
-     "x1": 1,
-     "y1": 1
-    }
-   }
-  }
- ],
- "items": [
-  {
-   "id": "ww1-spad-s7",
-   "name": "SPAD S.VII",
-   "category": "plane",
-   "model": "spad",
-   "rarity": "common",
-   "role": "Scout",
-   "gun": "spread",
-   "stats": {
-    "damage": 8.0,
-    "fireInterval": 0.2,
-    "hull": 64,
-    "speed": 6.6,
-    "regen": 3.8
-   },
-   "colors": {
-    "body": "#B7A77A",
-    "accent": "#C0282A"
-   },
-   "desc": "A sturdy, fast single-seater. Its Vickers gun fans its shots out as gun power rises."
-  },
-  {
-   "id": "ww1-spad-s13",
-   "name": "SPAD S.XIII",
-   "category": "plane",
-   "model": "spad",
-   "rarity": "rare",
-   "role": "Scout",
-   "gun": "spread",
-   "stats": {
-    "damage": 9.4,
-    "fireInterval": 0.19,
-    "hull": 74,
-    "speed": 6.9,
-    "regen": 4.4
-   },
-   "colors": {
-    "body": "#9E9468",
-    "accent": "#1F3A78"
-   },
-   "desc": "The bigger-engined SPAD with twin Vickers guns: faster, tougher and harder-hitting."
-  },
-  {
-   "id": "ww1-spad-s13-escadrille",
-   "name": "SPAD S.XIII Escadrille",
-   "category": "plane",
-   "model": "spad",
-   "rarity": "epic",
-   "role": "Ace Scout",
-   "gun": "forwardAndDown",
-   "stats": {
-    "damage": 10.6,
-    "fireInterval": 0.182,
-    "hull": 84,
-    "speed": 7.1,
-    "regen": 5.0
-   },
-   "colors": {
-    "body": "#C9B98A",
-    "accent": "#D8A22A"
-   },
-   "desc": "An ace squadron's SPAD, tuned up and repainted, strafing below as it fires ahead."
-  },
-  {
-   "id": "ww1-camel-f1",
-   "name": "Sopwith Camel F.1",
-   "category": "plane",
-   "model": "camel",
-   "rarity": "common",
-   "role": "Fighter",
-   "gun": "stream",
-   "stats": {
-    "damage": 6.2,
-    "fireInterval": 0.12,
-    "hull": 62,
-    "speed": 7.0,
-    "regen": 4.0
-   },
-   "colors": {
-    "body": "#6E6440",
-    "accent": "#C0282A"
-   },
-   "desc": "Twitchy and deadly: twin Vickers under the hump pour out a steady stream."
-  },
-  {
-   "id": "ww1-camel-2f1",
-   "name": "Sopwith 2F.1 Ship's Camel",
-   "category": "plane",
-   "model": "camel",
-   "rarity": "rare",
-   "role": "Naval Fighter",
-   "gun": "stream",
-   "stats": {
-    "damage": 7.0,
-    "fireInterval": 0.115,
-    "hull": 70,
-    "speed": 7.2,
-    "regen": 4.6
-   },
-   "colors": {
-    "body": "#5E6A54",
-    "accent": "#EDEBE2"
-   },
-   "desc": "The navy's Camel, built to fly off ships, with a little more armour and punch."
-  },
-  {
-   "id": "ww1-camel-comic",
-   "name": "Sopwith Camel Night Fighter",
-   "category": "plane",
-   "model": "camel",
-   "rarity": "epic",
-   "role": "Night Fighter",
-   "gun": "forwardAndDown",
-   "stats": {
-    "damage": 7.8,
-    "fireInterval": 0.11,
-    "hull": 80,
-    "speed": 7.4,
-    "regen": 5.2
-   },
-   "colors": {
-    "body": "#2E3136",
-    "accent": "#D8A22A"
-   },
-   "desc": "Painted black to hunt Zeppelins by night, its guns raking the ground too."
-  },
-  {
-   "id": "ww1-dr1",
-   "name": "Fokker Dr.I",
-   "category": "plane",
-   "model": "dr1",
-   "rarity": "rare",
-   "role": "Triplane",
-   "gun": "spread",
-   "stats": {
-    "damage": 9.0,
-    "fireInterval": 0.17,
-    "hull": 72,
-    "speed": 7.4,
-    "regen": 4.6
-   },
-   "colors": {
-    "body": "#6E7A4A",
-    "accent": "#EDEBE2"
-   },
-   "desc": "Three short wings make it the nimblest plane in the sky."
-  },
-  {
-   "id": "ww1-dr1-jasta",
-   "name": "Fokker Dr.I Jagdstaffel",
-   "category": "plane",
-   "model": "dr1",
-   "rarity": "epic",
-   "role": "Ace Triplane",
-   "gun": "forwardAndDown",
-   "stats": {
-    "damage": 10.4,
-    "fireInterval": 0.16,
-    "hull": 82,
-    "speed": 7.6,
-    "regen": 5.2
-   },
-   "colors": {
-    "body": "#7B6A3E",
-    "accent": "#D8A22A"
-   },
-   "desc": "A fighter squadron's triplane in streaked paint, firing ahead and down."
-  },
-  {
-   "id": "ww1-dr1-circus",
-   "name": "Fokker Dr.I Flying Circus",
-   "category": "plane",
-   "model": "dr1",
-   "rarity": "mythic",
-   "role": "Ace of Aces",
-   "gun": "stream",
-   "stats": {
-    "damage": 28.0,
-    "fireInterval": 0.32,
-    "hull": 96,
-    "speed": 7.8,
-    "regen": 6.2
-   },
-   "colors": {
-    "body": "#B02A22",
-    "accent": "#EDEBE2"
-   },
-   "desc": "The scarlet triplane of the most feared flying circus. Slow, crushing bursts."
-  },
-  {
-   "id": "ww1-lewis-drums",
-   "name": "Lewis Gun Drum Magazines",
-   "category": "addon",
-   "slot": "gun",
-   "kind": "firepower",
-   "rarity": "common",
-   "stats": {
-    "fireRate": 3.0
-   },
-   "color": "#6E6A5A",
-   "desc": "Bigger drums, fewer reloads: a faster rate of fire."
-  },
-  {
-   "id": "ww1-twin-vickers",
-   "name": "Twin Vickers Guns",
-   "category": "addon",
-   "slot": "gun",
-   "kind": "firepower",
-   "rarity": "rare",
-   "stats": {
-    "damage": 7.2,
-    "fireRate": 2.4
-   },
-   "color": "#7A7F86",
-   "desc": "A second synchronised Vickers firing through the propeller."
-  },
-  {
-   "id": "ww1-aldis-sight",
-   "name": "Aldis Reflector Sight",
-   "category": "addon",
-   "slot": "gun",
-   "kind": "firepower",
-   "rarity": "epic",
-   "stats": {
-    "damage": 7.5,
-    "crit": 4.0
-   },
-   "color": "#5F8FB0",
-   "desc": "An optical sight: harder hits and more critical shots."
-  },
-  {
-   "id": "ww1-cooper-bombs",
-   "name": "Cooper Bomb Rack",
-   "category": "addon",
-   "slot": "payload",
-   "kind": "bombs",
-   "rarity": "common",
-   "weapon": {
-    "damage": 22.0,
-    "count": 2,
-    "interval": 3.8
-   },
-   "color": "#6A6450",
-   "desc": "Drops two small bombs on ground targets every few seconds."
-  },
-  {
-   "id": "ww1-hales-bombs",
-   "name": "Hales Bombs",
-   "category": "addon",
-   "slot": "payload",
-   "kind": "bombs",
-   "rarity": "rare",
-   "weapon": {
-    "damage": 40.0,
-    "count": 2,
-    "interval": 3.6
-   },
-   "color": "#5A5848",
-   "desc": "Heavier bombs with stabilising fins, for tanks and gun pits."
-  },
-  {
-   "id": "ww1-ranken-darts",
-   "name": "Ranken Darts",
-   "category": "addon",
-   "slot": "payload",
-   "kind": "bombs",
-   "rarity": "mythic",
-   "weapon": {
-    "damage": 120.0,
-    "count": 3,
-    "interval": 3.2
-   },
-   "color": "#9A8F7A",
-   "desc": "Explosive anti-airship darts, dropped in clusters that punch through anything."
-  },
-  {
-   "id": "ww1-le-prieur",
-   "name": "Le Prieur Rockets",
-   "category": "addon",
-   "slot": "payload",
-   "kind": "missiles",
-   "rarity": "rare",
-   "weapon": {
-    "damage": 28.0,
-    "count": 3,
-    "interval": 4.2
-   },
-   "color": "#8A5A3A",
-   "desc": "Strut-mounted rockets made for bursting balloons. They fly fast but unguided."
-  },
-  {
-   "id": "ww1-le-prieur-incendiary",
-   "name": "Le Prieur Incendiary Rockets",
-   "category": "addon",
-   "slot": "payload",
-   "kind": "missiles",
-   "rarity": "epic",
-   "weapon": {
-    "damage": 56.0,
-    "count": 2,
-    "interval": 4.0
-   },
-   "color": "#A33A2A",
-   "desc": "Bigger rockets with incendiary heads, for airships and bombers."
-  }
- ]
+  ]
 }
