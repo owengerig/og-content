@@ -1,9 +1,9 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "files": [
     {
       "path": "cosmetics.json",
-      "sha": "ce9e12df306c7f3dd9acdd9dd1afada6c59479fd"
+      "sha": "1ec480346fca172c759b21eac2a6fc82e24b640f"
     },
     {
       "path": "economy.json",
@@ -98,14 +98,6 @@
       "sha": "96f15001423fcaacd760da3b4331d3783432c890"
     },
     {
-      "path": "avatars/hog-ball-gown.png",
-      "sha": "2ee715dc945a126bdf5042a942dd47562b125971"
-    },
-    {
-      "path": "avatars/hog-banker.png",
-      "sha": "929cb17728213292d4c44bf1e65837f4c68a54d9"
-    },
-    {
       "path": "avatars/hog-bat-wings.png",
       "sha": "48409639caa05784785a770f21e2f8187b3632b5"
     },
@@ -114,20 +106,8 @@
       "sha": "89dc6f55a05fdc598210e75b9941bf9b556253e1"
     },
     {
-      "path": "avatars/hog-black-leather.png",
-      "sha": "9e6192384090a7482aaa718609209ad123fa22f6"
-    },
-    {
       "path": "avatars/hog-blossom.png",
       "sha": "1f98c20c6087868a11ec51115208f40fd3580ec2"
-    },
-    {
-      "path": "avatars/hog-blue-sweater.png",
-      "sha": "53e3c51fc6229d9df772a6176b9a4fff07327416"
-    },
-    {
-      "path": "avatars/hog-book-nap.png",
-      "sha": "108bba72c53e33d3538eb1f56c957345c710345a"
     },
     {
       "path": "avatars/hog-book-nook.png",
@@ -142,20 +122,8 @@
       "sha": "53fead14f86a0fcd28bae39a19fd3d097b98f3af"
     },
     {
-      "path": "avatars/hog-brown-suit.png",
-      "sha": "e9ecc67b856142dfd9fb30f7641e821c7281164e"
-    },
-    {
-      "path": "avatars/hog-business-ink.png",
-      "sha": "8bc3955be8eecfc31634b7f545bbc301f611b274"
-    },
-    {
       "path": "avatars/hog-classic.png",
       "sha": "eaf43830788497993095c9a7e3b94a4041a5015c"
-    },
-    {
-      "path": "avatars/hog-cool-sketch.png",
-      "sha": "dd99111c826a11cb76edd1c21621dcfc68cca9ff"
     },
     {
       "path": "avatars/hog-cosmic-rider.png",
@@ -166,52 +134,16 @@
       "sha": "9ee6f7bbf2fe83aeb5c3808883e41713f483c638"
     },
     {
-      "path": "avatars/hog-cupboard-reader.png",
-      "sha": "669dbd46885f31c2bf252bc510c01807f4fefb00"
-    },
-    {
-      "path": "avatars/hog-cyber-alley.png",
-      "sha": "ad12c11f1d1b4bb0289d97f7268dbf94e1c0bf94"
-    },
-    {
       "path": "avatars/hog-cyber-goggles.png",
       "sha": "6c99e31ea45fadb08950dcac9ba053a5beecb60f"
-    },
-    {
-      "path": "avatars/hog-dapper.png",
-      "sha": "bf4fdc73334b107fcef72d245cf1073af107b9c4"
-    },
-    {
-      "path": "avatars/hog-daydreamer.png",
-      "sha": "0979b213d65927e5c0df481ea5b84d71b0444893"
-    },
-    {
-      "path": "avatars/hog-doll-eyes.png",
-      "sha": "290d83a51b93b2d0defbdc60e55af1c87a2e75c1"
     },
     {
       "path": "avatars/hog-ember-eyes.png",
       "sha": "0b881bae42f7addb05a758aa6ef1198217b639ec"
     },
     {
-      "path": "avatars/hog-ember-spikes.png",
-      "sha": "b2603fcd7eda8bfe40f5508c1182430cb7686de1"
-    },
-    {
       "path": "avatars/hog-fiesta.png",
       "sha": "492ce784686d75253633d8e5c6d7cab7b70d96f0"
-    },
-    {
-      "path": "avatars/hog-filigree.png",
-      "sha": "cde63ffbaf56d53ec1df81d9e88e39daed500bcf"
-    },
-    {
-      "path": "avatars/hog-flat-cap.png",
-      "sha": "ac72c866ce5e4317fa769fe95faaeb829c1f3ed5"
-    },
-    {
-      "path": "avatars/hog-fluffball.png",
-      "sha": "045d1376f12057bafdddc7c8ccdba5177c3e5453"
     },
     {
       "path": "avatars/hog-forest-card.png",
@@ -222,28 +154,8 @@
       "sha": "c398944027c33ddeb724f02d069f62af0f560b96"
     },
     {
-      "path": "avatars/hog-frost-etching.png",
-      "sha": "b358eeab2d16e4323ad1ee978b259fbaee956b32"
-    },
-    {
-      "path": "avatars/hog-fur-collar.png",
-      "sha": "52437d7cd0ce372dcd293f9c3ac4bb55734a041b"
-    },
-    {
-      "path": "avatars/hog-fuzzy-coat.png",
-      "sha": "a7fd881015ad4ee764a4a5e12dca8b49d7f87f84"
-    },
-    {
       "path": "avatars/hog-gallery-portrait.png",
       "sha": "068b66ad842b2f2a636e8bb5f2d27a2e72dfd52e"
-    },
-    {
-      "path": "avatars/hog-gentleman.png",
-      "sha": "6da32dfe7473db044276f2f778000e397a99eee4"
-    },
-    {
-      "path": "avatars/hog-ghost-sketch.png",
-      "sha": "b89239cc4ff42a2508e809572ed5dc22e66518fe"
     },
     {
       "path": "avatars/hog-glow-keeper.png",
@@ -262,20 +174,8 @@
       "sha": "89b66641d68e7ced812eee276609f0432cb02fa7"
     },
     {
-      "path": "avatars/hog-golden-halo.png",
-      "sha": "145566ba71f77b430b96d7e13c41f95eb298a808"
-    },
-    {
-      "path": "avatars/hog-golden-mane.png",
-      "sha": "5f55a6eb0452be4c00e0c30dbccf7139737d18d8"
-    },
-    {
       "path": "avatars/hog-golden-queen.png",
       "sha": "5f16eac24650aaff10b173115bc522f92f519c20"
-    },
-    {
-      "path": "avatars/hog-green-jacket.png",
-      "sha": "258288ea74a1093b92dad88f3da90921ac743f18"
     },
     {
       "path": "avatars/hog-hedgehog-sage.png",
@@ -286,20 +186,8 @@
       "sha": "dce7b38490f78f6b6ebbda050e33093f429947d9"
     },
     {
-      "path": "avatars/hog-hoodie.png",
-      "sha": "50c524e262451eaf0be5f1f96e6f734ad98ab59a"
-    },
-    {
       "path": "avatars/hog-ink-portrait.png",
       "sha": "bf45d96dd20c8a60aaaf5bca8c99ab1d37173597"
-    },
-    {
-      "path": "avatars/hog-ink-spikes.png",
-      "sha": "d4016fc376986161ad18251d12d322fead95b41d"
-    },
-    {
-      "path": "avatars/hog-iron-snout.png",
-      "sha": "4a1d477e087d7531d84457b2b4874903fa5e8291"
     },
     {
       "path": "avatars/hog-jungle-brawler.png",
@@ -322,24 +210,8 @@
       "sha": "be2509c26a6dbc36b6a8db328348abc863145f45"
     },
     {
-      "path": "avatars/hog-leather-ranger.png",
-      "sha": "78d70a9de0e94d80c0ef2cf3a9558a463b95dd32"
-    },
-    {
       "path": "avatars/hog-leather-scout.png",
       "sha": "12188ac5def731ce6a3a70250d1675efd86e7a79"
-    },
-    {
-      "path": "avatars/hog-librarian.png",
-      "sha": "d47cf5520b8bd74c2962c700400dfd34fc71c3d9"
-    },
-    {
-      "path": "avatars/hog-lilac-gown.png",
-      "sha": "e2356f98448664256db67224377f622d9ba25019"
-    },
-    {
-      "path": "avatars/hog-little-sepia.png",
-      "sha": "71b27b60b6fe9a55213b5d687a12f2446ee040b3"
     },
     {
       "path": "avatars/hog-mandala.png",
@@ -350,16 +222,8 @@
       "sha": "53943e222894d21af075d80b21a5c238f4a6a8b6"
     },
     {
-      "path": "avatars/hog-midnight.png",
-      "sha": "74a324f66595f66088d64d043c5c0113c6b3b34b"
-    },
-    {
       "path": "avatars/hog-mushroom-glen.png",
       "sha": "0d9688c6e438a1132e1e0f825b66d0b3c7cca9d0"
-    },
-    {
-      "path": "avatars/hog-mushroom-hog.png",
-      "sha": "a52fb512ecb5cec1674f4d454e64a5d4c933a583"
     },
     {
       "path": "avatars/hog-mystic-mane.png",
@@ -378,84 +242,28 @@
       "sha": "98a051a98261b2dcd5d80d98dd4d1887e1881349"
     },
     {
-      "path": "avatars/hog-night-prowler.png",
-      "sha": "66bf4cff8f517594e395fa501948be8f621bf15f"
-    },
-    {
       "path": "avatars/hog-ninja-hog.png",
       "sha": "3914ba60665b1699190a54eb445e37845de9c1dc"
-    },
-    {
-      "path": "avatars/hog-office-hog.png",
-      "sha": "4076c42a7864e3d318cf16d402d437c60abe1f3f"
-    },
-    {
-      "path": "avatars/hog-old-master.png",
-      "sha": "7606817eec19ffc608460c272c112980e56445ba"
     },
     {
       "path": "avatars/hog-pencil-hog.png",
       "sha": "07415a343218b2ebf655e6ec92a4496cefa3346d"
     },
     {
-      "path": "avatars/hog-professor.png",
-      "sha": "93514ad58f143f9a4991370ec916e8cb6f332410"
-    },
-    {
       "path": "avatars/hog-psychedelic.png",
       "sha": "19acc5d1360655bb47e85e58d46e1c9951ebb785"
-    },
-    {
-      "path": "avatars/hog-rain-hat.png",
-      "sha": "7d7be347213c018d89d37d8f25755c8de161424b"
     },
     {
       "path": "avatars/hog-rainbow-meadow.png",
       "sha": "fe5a33e40f482c6215536811fb12c6dac7f8cdf2"
     },
     {
-      "path": "avatars/hog-ranger.png",
-      "sha": "6b9d789e757c8bb42afa0f244829b29619983669"
-    },
-    {
       "path": "avatars/hog-rebel.png",
       "sha": "afb9abdaae6164f6b2e1a89a574ba8aa1a0fe756"
     },
     {
-      "path": "avatars/hog-red-coat.png",
-      "sha": "09fc7031d630b802af9adbe140830f1964b37d2c"
-    },
-    {
-      "path": "avatars/hog-red-dress.png",
-      "sha": "3f26ee035243595d6290dc5cbb22a83a976dfc5e"
-    },
-    {
       "path": "avatars/hog-red-eye-visor.png",
       "sha": "2e00f7405db670a265a18fff95d2fb68678c1a47"
-    },
-    {
-      "path": "avatars/hog-red-kimono.png",
-      "sha": "29098b4212f1633972e7a7872833e060f12e4460"
-    },
-    {
-      "path": "avatars/hog-red-scarf.png",
-      "sha": "4e29ec7d197f353bc8cfd3d04bbd53ea60339c45"
-    },
-    {
-      "path": "avatars/hog-red-suit.png",
-      "sha": "9b20ef7876a4395c962c10585d5ae231d3c3fc0a"
-    },
-    {
-      "path": "avatars/hog-rocker.png",
-      "sha": "d12c114abbca1b40773ce5c3baa0853ee47d033e"
-    },
-    {
-      "path": "avatars/hog-royal-portrait.png",
-      "sha": "08b7906df8dbd3f16d38d9549530fc29ee27a4a2"
-    },
-    {
-      "path": "avatars/hog-shades.png",
-      "sha": "c95ca5f04198194a56a02e59d65a995528fb3b07"
     },
     {
       "path": "avatars/hog-shadow-glow.png",
@@ -470,28 +278,12 @@
       "sha": "a9ac0b88ed6250dff6d370563f2cc95d6d00c315"
     },
     {
-      "path": "avatars/hog-sitting-pretty.png",
-      "sha": "769afea2b1edbb033b4795059a4b375a145fe22f"
-    },
-    {
-      "path": "avatars/hog-skater.png",
-      "sha": "35611239063a33439b783cb2e0e1d2d3c37afc4c"
-    },
-    {
       "path": "avatars/hog-sorcerer.png",
       "sha": "582c3e29fcb5d224ff648c1e8844e99813382208"
     },
     {
       "path": "avatars/hog-space-mechanic.png",
       "sha": "85903621ac5aa492d4c02736d558b1a4dc06d470"
-    },
-    {
-      "path": "avatars/hog-spear-runner.png",
-      "sha": "48d76dff223f7da5a80d30958781d1bd848831b8"
-    },
-    {
-      "path": "avatars/hog-spike-burst.png",
-      "sha": "fd67a3cd676f90f3e65d4fd9d1861b82f3bdc906"
     },
     {
       "path": "avatars/hog-spike-tunnel.png",
@@ -502,10 +294,6 @@
       "sha": "697a323164476f0688e9315a77f543f921bbde39"
     },
     {
-      "path": "avatars/hog-spotlight.png",
-      "sha": "1a6ab307a7d5c1630d4563cfb93d4b2ad165284b"
-    },
-    {
       "path": "avatars/hog-stained-glass.png",
       "sha": "2a6f2cc317a181c163596b8aa63202ed6fe83461"
     },
@@ -514,28 +302,8 @@
       "sha": "fb45ce7330a991321256e7d6e0790eb542bfecc0"
     },
     {
-      "path": "avatars/hog-stone-mask.png",
-      "sha": "ee1c71058514186722c88c0034b0c7cd968e8064"
-    },
-    {
-      "path": "avatars/hog-street-style.png",
-      "sha": "47d470c3fe0eadfe3ad754952d6c9b65ad781d35"
-    },
-    {
-      "path": "avatars/hog-studded-jacket.png",
-      "sha": "31fc628108ba9235f8522448a2f96cf6d2280dd1"
-    },
-    {
-      "path": "avatars/hog-study-nook.png",
-      "sha": "694b20b2df8749f3379596f55a4fadb05e1b83ab"
-    },
-    {
       "path": "avatars/hog-sunburst.png",
       "sha": "3af25755fc63e01cbcba90092be7015dcc3d0f55"
-    },
-    {
-      "path": "avatars/hog-super-hog.png",
-      "sha": "6e47acc4ad3941f566f845041e46fdfb539fc204"
     },
     {
       "path": "avatars/hog-swordmaster.png",
@@ -554,14 +322,6 @@
       "sha": "85300d758383d15ff7d8a3fbfc567387a7dffca3"
     },
     {
-      "path": "avatars/hog-tinkerer.png",
-      "sha": "d33ce9fe86c055d722fc660d7e15e7dcc23c5794"
-    },
-    {
-      "path": "avatars/hog-top-hat.png",
-      "sha": "e992bd74b3f8ba74cd818f0849b908c907e2ba77"
-    },
-    {
       "path": "avatars/hog-toy-hog.png",
       "sha": "33dcef81dfcaa8c343906e2d59b34f8069af2513"
     },
@@ -574,24 +334,8 @@
       "sha": "c33a78bbacb09d64daa4e798cd19fd56a4ddf2ef"
     },
     {
-      "path": "avatars/hog-tweed-gent.png",
-      "sha": "73a16c24b6b999f1c4040e71d6995a011bcb3f1e"
-    },
-    {
       "path": "avatars/hog-ukiyo-e.png",
       "sha": "09333c5eaf6e36e6c2e563f9e837ba08d9573407"
-    },
-    {
-      "path": "avatars/hog-vintage-plate.png",
-      "sha": "5657f4eefcd732f6e79f7ffb20ecd65b0637f94b"
-    },
-    {
-      "path": "avatars/hog-waistcoat.png",
-      "sha": "db42df79008145127d82a3c9a67e41eb93874fed"
-    },
-    {
-      "path": "avatars/hog-wanderer.png",
-      "sha": "00eba0ea6aa575c9b85c99c55524f4ec27db8eb1"
     },
     {
       "path": "avatars/hog-watercolor.png",
@@ -606,16 +350,8 @@
       "sha": "007f43ddb397c48e1eb4921b00a207fa44f8f05b"
     },
     {
-      "path": "avatars/hog-wild-spikes.png",
-      "sha": "accf62a2efbbbcb20a80faee8906bff4383cf878"
-    },
-    {
       "path": "avatars/hog-woodland-path.png",
       "sha": "824a02887a45b8ce84cc10c5cdb27e2a30ad98ab"
-    },
-    {
-      "path": "avatars/hog-yellow-collar.png",
-      "sha": "766c673eda764ff83a64f93446161e09720151b8"
     },
     {
       "path": "avatars/inferno-sentinel.png",
