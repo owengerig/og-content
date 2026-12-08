@@ -763,9 +763,9 @@
       "weapon": {
         "damage": 170,
         "count": 2,
-        "interval": 4.2
+        "interval": 2.1
       },
-      "ammo": 10,
+      "ammo": 20,
       "look": "raider",
       "season": "raider"
     },
@@ -867,9 +867,9 @@
       "weapon": {
         "damage": 80,
         "count": 2,
-        "interval": 3.8
+        "interval": 1.9
       },
-      "ammo": 10,
+      "ammo": 20,
       "look": "candy",
       "season": "christmas"
     },
@@ -990,9 +990,9 @@
       "weapon": {
         "damage": 80,
         "count": 2,
-        "interval": 3.8
+        "interval": 1.9
       },
-      "ammo": 10,
+      "ammo": 20,
       "look": "skull",
       "season": "halloween"
     },
@@ -1108,9 +1108,9 @@
       "weapon": {
         "damage": 55,
         "count": 3,
-        "interval": 3.8
+        "interval": 1.9
       },
-      "ammo": 10,
+      "ammo": 20,
       "look": "firework",
       "season": "summer"
     },

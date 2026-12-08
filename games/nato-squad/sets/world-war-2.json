@@ -609,11 +609,11 @@
       "weapon": {
         "damage": 38.4,
         "count": 3,
-        "interval": 4.0
+        "interval": 2.0
       },
       "color": "#A35A3A",
       "desc": "Unguided rockets fired in a salvo at the nearest enemies.",
-      "ammo": 14
+      "ammo": 28
     },
     {
       "id": "ww2-x4",
@@ -625,11 +625,11 @@
       "weapon": {
         "damage": 75.0,
         "count": 2,
-        "interval": 4.0
+        "interval": 2.0
       },
       "color": "#C8C8C0",
       "desc": "An early wire-guided air-to-air missile.",
-      "ammo": 12,
+      "ammo": 24,
       "season": "secret-weapons"
     },
     {
