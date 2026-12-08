@@ -1,5 +1,5 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "files": [
     {
       "path": "games/nato-squad/emote-moods.json",
@@ -23,7 +23,7 @@
     },
     {
       "path": "games/nato-squad/sets/limited.json",
-      "sha": "1b0bf68412857177d131de5239ae5109a8950783"
+      "sha": "a45046a371d52730c4674bdbaba9adc439bbdd91"
     },
     {
       "path": "games/nato-squad/sets/modern-era.json",
