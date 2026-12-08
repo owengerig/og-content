@@ -119,6 +119,8 @@ Bought in a game's store, applied once to one plane or cube, then used up. A pla
 
 - `games/nato-squad/stickers.json`: one big decal per plane. `anchor` = nose, tail, body or all (each plane model in
   the sets defines where those are), `shapes` in the anchor box's 0..1 space, clipped to the plane's outline.
+- `games/nato-squad/enemy-stickers.json`: the enemy insignia, one per era (`era`: WorldWar1, WorldWar2, Modern),
+  worn by every enemy aircraft of that era and never sold to players. `shapes` in the decal's own 0..1 space (y up).
 - `games/2d-clash/tattoos.json`: drawn on the side of a cube's face. `shapes`: tri / circle / rect with centre,
   size, rotation and `ink` (black) or a color.
 
