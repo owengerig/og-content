@@ -1,9 +1,9 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "files": [
     {
       "path": "cosmetics.json",
-      "sha": "1ec480346fca172c759b21eac2a6fc82e24b640f"
+      "sha": "2276bc3fa1282557684a728f6f34c9e2d18d4ab5"
     },
     {
       "path": "economy.json",
@@ -432,6 +432,198 @@
     {
       "path": "avatars/violet.png",
       "sha": "551bb3ba6b579537fbead8d49501b3c2d839e2b6"
+    },
+    {
+      "path": "avatars/zed-armored.png",
+      "sha": "6780ed30dddec0bb2c6bacd097671d0e72f21dc9"
+    },
+    {
+      "path": "avatars/zed-artist.png",
+      "sha": "3246a0c1d4a2bdaf972f58b63faa60e681f817d1"
+    },
+    {
+      "path": "avatars/zed-biker.png",
+      "sha": "96b157230a8f5832d8e2e77287b9a66455937110"
+    },
+    {
+      "path": "avatars/zed-birthday-kid.png",
+      "sha": "8abea48952b86bbd936544c695dbefc5114b915b"
+    },
+    {
+      "path": "avatars/zed-bloated.png",
+      "sha": "c88e685c9246105ee226d5bbc2f26f99e39ae62b"
+    },
+    {
+      "path": "avatars/zed-bride.png",
+      "sha": "197cf87ca685b4730650faf8b86f4afba569d90c"
+    },
+    {
+      "path": "avatars/zed-brute.png",
+      "sha": "f7a6437b15ca23670ad4cd84a3319543299fd735"
+    },
+    {
+      "path": "avatars/zed-burning.png",
+      "sha": "97ee17af9082674887ce77db311cdb9b3ab220a8"
+    },
+    {
+      "path": "avatars/zed-businessman.png",
+      "sha": "149e2240ad99427668607bf7b07c4638cc728907"
+    },
+    {
+      "path": "avatars/zed-carnival.png",
+      "sha": "9d16e520178f5f2ddf60ac882c61deb3a5f0afd6"
+    },
+    {
+      "path": "avatars/zed-cheerleader-teen.png",
+      "sha": "747438add484d3c26ef08b5a2ca0b0346a0130e3"
+    },
+    {
+      "path": "avatars/zed-clown.png",
+      "sha": "a571844d1ecf61e336d881b1d4512ca900c733b6"
+    },
+    {
+      "path": "avatars/zed-construction.png",
+      "sha": "7966e9db5bea103ba02aa6d0c065802fdfa5a0b5"
+    },
+    {
+      "path": "avatars/zed-cowboy.png",
+      "sha": "2c8c9afcf886259d5e39bc5fb7d90969e7aa1ebf"
+    },
+    {
+      "path": "avatars/zed-drama-kid.png",
+      "sha": "22949bb0876f59616cb784ce7835654050d00fb5"
+    },
+    {
+      "path": "avatars/zed-elderly-man.png",
+      "sha": "00cc4bc2d3baeb13f1820e4b68c2b9316f53675e"
+    },
+    {
+      "path": "avatars/zed-emo-kid.png",
+      "sha": "5e2ada6fef365a87cbfef9b1336ffd347028715f"
+    },
+    {
+      "path": "avatars/zed-farmer.png",
+      "sha": "ac8dd8ee0a083f856814723077cc823cb7757752"
+    },
+    {
+      "path": "avatars/zed-feral.png",
+      "sha": "787208613ddb1d4de5bd5370bdcfee783610d46a"
+    },
+    {
+      "path": "avatars/zed-firefighter.png",
+      "sha": "5c347e84880dcf1e73d062f87bd5c73d0646d01d"
+    },
+    {
+      "path": "avatars/zed-frozen.png",
+      "sha": "a961678c94a2d1443047f6eca7ebfd8334f4ab05"
+    },
+    {
+      "path": "avatars/zed-gamer.png",
+      "sha": "1a0de1e39e2c6bffdc92881ab770c25c3ed93110"
+    },
+    {
+      "path": "avatars/zed-goth-teen.png",
+      "sha": "4178296080623fcf5bbd6b340dace23be09156e1"
+    },
+    {
+      "path": "avatars/zed-grandpa.png",
+      "sha": "c152d8657b700bec6b5e511c8744b65e34674f23"
+    },
+    {
+      "path": "avatars/zed-gym-bro.png",
+      "sha": "e2f8f112ea032d44516cd210af31d82422d8f20e"
+    },
+    {
+      "path": "avatars/zed-hipster.png",
+      "sha": "806607e4ffb7558c608ebc600e92f54997a99198"
+    },
+    {
+      "path": "avatars/zed-hive.png",
+      "sha": "a9fb05b483253de55a799ca3b3b9b60681801cf5"
+    },
+    {
+      "path": "avatars/zed-king.png",
+      "sha": "c6b7d4b06070437bbbcfa1c60646537535cc7477"
+    },
+    {
+      "path": "avatars/zed-librarian.png",
+      "sha": "b21c0ea688d6af439630eac07056d7d03bebe7f0"
+    },
+    {
+      "path": "avatars/zed-lifeguard.png",
+      "sha": "5b2c865a8365f0e0c97b4eeda10bc956625f419e"
+    },
+    {
+      "path": "avatars/zed-little-league.png",
+      "sha": "91043af257a6f195bcabcdf93c2b6fc7da4971ad"
+    },
+    {
+      "path": "avatars/zed-mailman.png",
+      "sha": "c8e9bdaeab8f6ef2afce5a7727697ad54d7b63ae"
+    },
+    {
+      "path": "avatars/zed-mascot.png",
+      "sha": "d8b9344ebdae5ec7cc2e258ecd4093b83b58a741"
+    },
+    {
+      "path": "avatars/zed-mechanic.png",
+      "sha": "2fdab722753c53bf42a911ec19a64b8c8db267ad"
+    },
+    {
+      "path": "avatars/zed-pilot.png",
+      "sha": "8eb94e204bd7754629966ecba450abb8a7a4e27d"
+    },
+    {
+      "path": "avatars/zed-police.png",
+      "sha": "df1e2b6778a1b6491972002d9eb2e3722bab60b2"
+    },
+    {
+      "path": "avatars/zed-prom-king.png",
+      "sha": "68a2adab6e0120a84eda1c241b6ace7a5513acb3"
+    },
+    {
+      "path": "avatars/zed-prom-queen.png",
+      "sha": "13e66ed87c9347273d45dac31c5e4635baba2155"
+    },
+    {
+      "path": "avatars/zed-radioactive.png",
+      "sha": "f80999bee0e79f7bf7cf9b9b91565451832d251a"
+    },
+    {
+      "path": "avatars/zed-rockstar.png",
+      "sha": "957a063675391d36fb3944d96f6063b61de4e072"
+    },
+    {
+      "path": "avatars/zed-scientist.png",
+      "sha": "55dc88a719d98fc29beab7bbd2265a11808cf3f6"
+    },
+    {
+      "path": "avatars/zed-security-guard.png",
+      "sha": "7413d75eb183217b1cb81d479eca40c903f3c65a"
+    },
+    {
+      "path": "avatars/zed-soccer-kid.png",
+      "sha": "51cc4772b3824db02e4f71bde356bdc40c218556"
+    },
+    {
+      "path": "avatars/zed-spitter.png",
+      "sha": "b66603f4ce4a764f5ccdcb30d7742917e0985ddc"
+    },
+    {
+      "path": "avatars/zed-trucker.png",
+      "sha": "8ab8cabd225991259e4685d1e1687c99eeb98f33"
+    },
+    {
+      "path": "avatars/zed-twins.png",
+      "sha": "b6af4f7af84d7e6e7f0353b9f621e024f714bfe8"
+    },
+    {
+      "path": "avatars/zed-waitress.png",
+      "sha": "ec5fcb8e7910caad6a5c805d9674f731eb34ba16"
+    },
+    {
+      "path": "avatars/zed-wendigo.png",
+      "sha": "58861b10caadf10fa3cdd56221a2fd8c9b017dab"
     },
     {
       "path": "emotes/aghast.png",
