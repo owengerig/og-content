@@ -175,3 +175,5 @@ December 2026; apps only check that the version changed, not that it went up).
 - Emotes starting `wf-` (dragons and monsters) are from **WYRMFALL – Dragon & Monster Emotes** by iris (Game
   Paradise), used under its licence: fine in our games; the images must not be resold or shared as an asset pack.
 - Avatars starting `hog-` (hedgehogs) are from the **avatares-erizo** pack, bought by OG Software for our games.
+- Avatars starting `zed-` (zombies) are 48 of the 100 in the **Zombie Mega-Pack** made with Mixels.ai (mixels.ai);
+  the pack's README says they're ready to use in game projects. Each is put on a round background for our avatar frame.
