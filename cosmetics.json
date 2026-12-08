@@ -103,6 +103,12 @@
    "file": "avatars/hog-tribal-hog.png"
   },
   {
+   "id": "zed-scientist",
+   "name": "Zombie Scientist",
+   "rarity": "rare",
+   "file": "avatars/zed-scientist.png"
+  },
+  {
    "id": "hog-neon-runner",
    "name": "Neon Runner",
    "rarity": "epic",
@@ -119,6 +125,18 @@
    "name": "Glow Keeper",
    "rarity": "epic",
    "file": "avatars/hog-glow-keeper.png"
+  },
+  {
+   "id": "zed-pilot",
+   "name": "Zombie Pilot",
+   "rarity": "rare",
+   "file": "avatars/zed-pilot.png"
+  },
+  {
+   "id": "zed-drama-kid",
+   "name": "Zombie Drama Kid",
+   "rarity": "rare",
+   "file": "avatars/zed-drama-kid.png"
   },
   {
    "id": "hog-swordmaster",
@@ -145,6 +163,18 @@
    "file": "avatars/jade.png"
   },
   {
+   "id": "zed-elderly-man",
+   "name": "Zombie Elderly Man",
+   "rarity": "common",
+   "file": "avatars/zed-elderly-man.png"
+  },
+  {
+   "id": "zed-cheerleader-teen",
+   "name": "Zombie Cheerleader Teen",
+   "rarity": "rare",
+   "file": "avatars/zed-cheerleader-teen.png"
+  },
+  {
    "id": "hog-leather-scout",
    "name": "Leather Scout",
    "rarity": "epic",
@@ -157,16 +187,40 @@
    "file": "avatars/hog-teacup.png"
   },
   {
+   "id": "zed-wendigo",
+   "name": "Zombie Wendigo",
+   "rarity": "mythic",
+   "file": "avatars/zed-wendigo.png"
+  },
+  {
    "id": "storm-viking",
    "name": "Storm Viking",
    "rarity": "epic",
    "file": "avatars/storm-viking.png"
   },
   {
+   "id": "zed-clown",
+   "name": "Zombie Clown",
+   "rarity": "epic",
+   "file": "avatars/zed-clown.png"
+  },
+  {
    "id": "hog-sunburst",
    "name": "Sunburst",
    "rarity": "rare",
    "file": "avatars/hog-sunburst.png"
+  },
+  {
+   "id": "zed-emo-kid",
+   "name": "Zombie Emo Kid",
+   "rarity": "rare",
+   "file": "avatars/zed-emo-kid.png"
+  },
+  {
+   "id": "zed-mascot",
+   "name": "Zombie Mascot",
+   "rarity": "epic",
+   "file": "avatars/zed-mascot.png"
   },
   {
    "id": "cool-cat",
@@ -205,6 +259,12 @@
    "file": "avatars/hog-goggle-pilot.png"
   },
   {
+   "id": "zed-prom-queen",
+   "name": "Zombie Prom Queen",
+   "rarity": "epic",
+   "file": "avatars/zed-prom-queen.png"
+  },
+  {
    "id": "viking",
    "name": "Viking",
    "rarity": "default",
@@ -229,16 +289,34 @@
    "file": "avatars/ace.png"
   },
   {
+   "id": "zed-security-guard",
+   "name": "Zombie Security Guard",
+   "rarity": "common",
+   "file": "avatars/zed-security-guard.png"
+  },
+  {
    "id": "hog-silver-classic",
    "name": "Silver Classic",
    "rarity": "rare",
    "file": "avatars/hog-silver-classic.png"
   },
   {
+   "id": "zed-spitter",
+   "name": "Zombie Spitter",
+   "rarity": "epic",
+   "file": "avatars/zed-spitter.png"
+  },
+  {
    "id": "phantom",
    "name": "Phantom",
    "rarity": "mythic",
    "file": "avatars/phantom.png"
+  },
+  {
+   "id": "zed-lifeguard",
+   "name": "Zombie Lifeguard",
+   "rarity": "common",
+   "file": "avatars/zed-lifeguard.png"
   },
   {
    "id": "hog-crowned-king",
@@ -251,6 +329,12 @@
    "name": "Space Mechanic",
    "rarity": "epic",
    "file": "avatars/hog-space-mechanic.png"
+  },
+  {
+   "id": "zed-businessman",
+   "name": "Zombie Businessman",
+   "rarity": "common",
+   "file": "avatars/zed-businessman.png"
   },
   {
    "id": "astro",
@@ -301,6 +385,18 @@
    "file": "avatars/hog-shadow-glow.png"
   },
   {
+   "id": "zed-armored",
+   "name": "Zombie Armored",
+   "rarity": "epic",
+   "file": "avatars/zed-armored.png"
+  },
+  {
+   "id": "zed-goth-teen",
+   "name": "Zombie Goth Teen",
+   "rarity": "epic",
+   "file": "avatars/zed-goth-teen.png"
+  },
+  {
    "id": "hog-woodland-path",
    "name": "Woodland Path",
    "rarity": "common",
@@ -317,6 +413,12 @@
    "name": "Bowler Hat",
    "rarity": "rare",
    "file": "avatars/hog-bowler-hat.png"
+  },
+  {
+   "id": "zed-firefighter",
+   "name": "Zombie Firefighter",
+   "rarity": "rare",
+   "file": "avatars/zed-firefighter.png"
   },
   {
    "id": "crimson",
@@ -343,16 +445,40 @@
    "file": "avatars/gold-shadow.png"
   },
   {
+   "id": "zed-construction",
+   "name": "Zombie Construction",
+   "rarity": "common",
+   "file": "avatars/zed-construction.png"
+  },
+  {
+   "id": "zed-waitress",
+   "name": "Zombie Waitress",
+   "rarity": "rare",
+   "file": "avatars/zed-waitress.png"
+  },
+  {
    "id": "hog-sorcerer",
    "name": "Sorcerer",
    "rarity": "mythic",
    "file": "avatars/hog-sorcerer.png"
   },
   {
+   "id": "zed-gym-bro",
+   "name": "Zombie Gym Bro",
+   "rarity": "rare",
+   "file": "avatars/zed-gym-bro.png"
+  },
+  {
    "id": "bear-pro",
    "name": "Bear Pro",
    "rarity": "default",
    "file": "avatars/bear-pro.png"
+  },
+  {
+   "id": "zed-gamer",
+   "name": "Zombie Gamer",
+   "rarity": "rare",
+   "file": "avatars/zed-gamer.png"
   },
   {
    "id": "hog-white-shades",
@@ -373,10 +499,22 @@
    "file": "avatars/hog-adventurer.png"
   },
   {
+   "id": "zed-king",
+   "name": "Zombie King",
+   "rarity": "mythic",
+   "file": "avatars/zed-king.png"
+  },
+  {
    "id": "skye",
    "name": "Skye",
    "rarity": "default",
    "file": "avatars/skye.png"
+  },
+  {
+   "id": "zed-little-league",
+   "name": "Zombie Little League",
+   "rarity": "common",
+   "file": "avatars/zed-little-league.png"
   },
   {
    "id": "royal-ace",
@@ -391,6 +529,18 @@
    "file": "avatars/hog-blossom.png"
   },
   {
+   "id": "zed-rockstar",
+   "name": "Zombie Rockstar",
+   "rarity": "epic",
+   "file": "avatars/zed-rockstar.png"
+  },
+  {
+   "id": "zed-feral",
+   "name": "Zombie Feral",
+   "rarity": "epic",
+   "file": "avatars/zed-feral.png"
+  },
+  {
    "id": "night-wolf",
    "name": "Night Wolf",
    "rarity": "default",
@@ -401,6 +551,12 @@
    "name": "Owl Wing",
    "rarity": "default",
    "file": "avatars/owl-wing.png"
+  },
+  {
+   "id": "zed-artist",
+   "name": "Zombie Artist",
+   "rarity": "rare",
+   "file": "avatars/zed-artist.png"
   },
   {
    "id": "hog-golden-queen",
@@ -427,6 +583,12 @@
    "file": "avatars/hog-hedgehog-sage.png"
   },
   {
+   "id": "zed-prom-king",
+   "name": "Zombie Prom King",
+   "rarity": "epic",
+   "file": "avatars/zed-prom-king.png"
+  },
+  {
    "id": "grizzly",
    "name": "Grizzly",
    "rarity": "rare",
@@ -437,6 +599,18 @@
    "name": "Book Nook",
    "rarity": "rare",
    "file": "avatars/hog-book-nook.png"
+  },
+  {
+   "id": "zed-farmer",
+   "name": "Zombie Farmer",
+   "rarity": "common",
+   "file": "avatars/zed-farmer.png"
+  },
+  {
+   "id": "zed-mailman",
+   "name": "Zombie Mailman",
+   "rarity": "common",
+   "file": "avatars/zed-mailman.png"
   },
   {
    "id": "hog-mystic-mane",
@@ -451,10 +625,40 @@
    "file": "avatars/violet.png"
   },
   {
+   "id": "zed-burning",
+   "name": "Zombie Burning",
+   "rarity": "mythic",
+   "file": "avatars/zed-burning.png"
+  },
+  {
+   "id": "zed-twins",
+   "name": "Zombie Twins",
+   "rarity": "rare",
+   "file": "avatars/zed-twins.png"
+  },
+  {
    "id": "hog-silk-robe",
    "name": "Silk Robe",
    "rarity": "rare",
    "file": "avatars/hog-silk-robe.png"
+  },
+  {
+   "id": "zed-hive",
+   "name": "Zombie Hive",
+   "rarity": "mythic",
+   "file": "avatars/zed-hive.png"
+  },
+  {
+   "id": "zed-librarian",
+   "name": "Zombie Librarian",
+   "rarity": "common",
+   "file": "avatars/zed-librarian.png"
+  },
+  {
+   "id": "zed-bride",
+   "name": "Zombie Bride",
+   "rarity": "epic",
+   "file": "avatars/zed-bride.png"
   },
   {
    "id": "hog-lava-walker",
@@ -463,10 +667,22 @@
    "file": "avatars/hog-lava-walker.png"
   },
   {
+   "id": "zed-biker",
+   "name": "Zombie Biker",
+   "rarity": "rare",
+   "file": "avatars/zed-biker.png"
+  },
+  {
    "id": "hog-fiesta",
    "name": "Fiesta",
    "rarity": "mythic",
    "file": "avatars/hog-fiesta.png"
+  },
+  {
+   "id": "zed-cowboy",
+   "name": "Zombie Cowboy",
+   "rarity": "rare",
+   "file": "avatars/zed-cowboy.png"
   },
   {
    "id": "sentinel",
@@ -481,6 +697,12 @@
    "file": "avatars/hog-watercolor.png"
   },
   {
+   "id": "zed-mechanic",
+   "name": "Zombie Mechanic",
+   "rarity": "common",
+   "file": "avatars/zed-mechanic.png"
+  },
+  {
    "id": "hog-gold-mech",
    "name": "Gold Mech",
    "rarity": "epic",
@@ -493,16 +715,40 @@
    "file": "avatars/groovy.png"
   },
   {
+   "id": "zed-trucker",
+   "name": "Zombie Trucker",
+   "rarity": "common",
+   "file": "avatars/zed-trucker.png"
+  },
+  {
    "id": "hog-red-eye-visor",
    "name": "Red Eye Visor",
    "rarity": "epic",
    "file": "avatars/hog-red-eye-visor.png"
   },
   {
+   "id": "zed-radioactive",
+   "name": "Zombie Radioactive",
+   "rarity": "mythic",
+   "file": "avatars/zed-radioactive.png"
+  },
+  {
+   "id": "zed-grandpa",
+   "name": "Zombie Grandpa",
+   "rarity": "common",
+   "file": "avatars/zed-grandpa.png"
+  },
+  {
    "id": "hog-cyber-goggles",
    "name": "Cyber Goggles",
    "rarity": "epic",
    "file": "avatars/hog-cyber-goggles.png"
+  },
+  {
+   "id": "zed-brute",
+   "name": "Zombie Brute",
+   "rarity": "epic",
+   "file": "avatars/zed-brute.png"
   },
   {
    "id": "cowgirl",
@@ -517,6 +763,18 @@
    "file": "avatars/hog-lavender-puff.png"
   },
   {
+   "id": "zed-police",
+   "name": "Zombie Police",
+   "rarity": "rare",
+   "file": "avatars/zed-police.png"
+  },
+  {
+   "id": "zed-bloated",
+   "name": "Zombie Bloated",
+   "rarity": "epic",
+   "file": "avatars/zed-bloated.png"
+  },
+  {
    "id": "hog-kimono",
    "name": "Kimono",
    "rarity": "rare",
@@ -527,6 +785,18 @@
    "name": "Cyber Cat",
    "rarity": "rare",
    "file": "avatars/cyber-cat.png"
+  },
+  {
+   "id": "zed-birthday-kid",
+   "name": "Zombie Birthday Kid",
+   "rarity": "common",
+   "file": "avatars/zed-birthday-kid.png"
+  },
+  {
+   "id": "zed-soccer-kid",
+   "name": "Zombie Soccer Kid",
+   "rarity": "common",
+   "file": "avatars/zed-soccer-kid.png"
   },
   {
    "id": "hog-mandala",
@@ -565,6 +835,12 @@
    "file": "avatars/reaper.png"
   },
   {
+   "id": "zed-hipster",
+   "name": "Zombie Hipster",
+   "rarity": "rare",
+   "file": "avatars/zed-hipster.png"
+  },
+  {
    "id": "hog-ukiyo-e",
    "name": "Ukiyo-e",
    "rarity": "common",
@@ -601,10 +877,22 @@
    "file": "avatars/hog-ember-eyes.png"
   },
   {
+   "id": "zed-carnival",
+   "name": "Zombie Carnival",
+   "rarity": "rare",
+   "file": "avatars/zed-carnival.png"
+  },
+  {
    "id": "static",
    "name": "Static",
    "rarity": "default",
    "file": "avatars/static.png"
+  },
+  {
+   "id": "zed-frozen",
+   "name": "Zombie Frozen",
+   "rarity": "mythic",
+   "file": "avatars/zed-frozen.png"
   },
   {
    "id": "hog-psychedelic",
