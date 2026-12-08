@@ -1,5 +1,5 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "files": [
     {
       "path": "games/og-games/poser-clues.json",
@@ -35,7 +35,7 @@
     },
     {
       "path": "games/og-games/sets/golden.json",
-      "sha": "bd1a8dd4b8c2af329d24ae41b90b01cba9591e15"
+      "sha": "aa67b93e5c000600ef69323be836ce233e665f0b"
     },
     {
       "path": "games/og-games/sets/haunted.json",
@@ -47,11 +47,11 @@
     },
     {
       "path": "games/og-games/sets/marble.json",
-      "sha": "3612945b40d9919ba0e755427287f1c6dd32b3c8"
+      "sha": "ccba241db1305c30f399a9aba48e3dfb863095bb"
     },
     {
       "path": "games/og-games/sets/neon.json",
-      "sha": "633356e4164150347fe961ed44b4cde13a621f88"
+      "sha": "77f0b9f0b5f1ee5f929a8803e9eaf6f50516f4dc"
     },
     {
       "path": "games/og-games/sets/ocean.json",
@@ -63,7 +63,7 @@
     },
     {
       "path": "games/og-games/sets/retro.json",
-      "sha": "2a0c85c47012852d6c4b563e263fdffe061dfa2f"
+      "sha": "bb22e92d0990fc11ed54cf42172c78e584dacecf"
     },
     {
       "path": "games/og-games/sets/royal.json",
