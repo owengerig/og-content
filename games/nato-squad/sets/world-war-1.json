@@ -667,7 +667,8 @@
         "crit": 4.0
       },
       "color": "#5F8FB0",
-      "desc": "An optical sight: harder hits and more critical shots."
+      "desc": "An optical sight: harder hits and more critical shots.",
+      "season": "balloon-buster"
     },
     {
       "id": "ww1-cooper-bombs",
@@ -747,7 +748,8 @@
       },
       "color": "#A33A2A",
       "desc": "Bigger rockets with incendiary heads, for airships and bombers.",
-      "ammo": 12
+      "ammo": 12,
+      "season": "balloon-buster"
     },
     {
       "id": "ww1-spandaus",
@@ -821,7 +823,8 @@
       "weapon": {
         "damage": 60,
         "interval": 6.0
-      }
+      },
+      "season": "balloon-buster"
     },
     {
       "id": "ww1-ace-escort",

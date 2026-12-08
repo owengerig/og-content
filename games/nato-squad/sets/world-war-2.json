@@ -548,7 +548,8 @@
         "crit": 5.0
       },
       "color": "#5F9FCF",
-      "desc": "A computing gunsight: more hits, more critical hits."
+      "desc": "A computing gunsight: more hits, more critical hits.",
+      "season": "secret-weapons"
     },
     {
       "id": "ww2-sc50",
@@ -628,7 +629,8 @@
       },
       "color": "#C8C8C0",
       "desc": "An early wire-guided air-to-air missile.",
-      "ammo": 12
+      "ammo": 12,
+      "season": "secret-weapons"
     },
     {
       "id": "ww2-mk214",
@@ -717,7 +719,8 @@
       "weapon": {
         "damage": 90,
         "interval": 6.0
-      }
+      },
+      "season": "secret-weapons"
     },
     {
       "id": "ww2-night-escort",
