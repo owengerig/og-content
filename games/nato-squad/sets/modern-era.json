@@ -770,7 +770,8 @@
         "crit": 7.5
       },
       "color": "#3AA0E0",
-      "desc": "Look at a target to lock it: more critical hits."
+      "desc": "Look at a target to lock it: more critical hits.",
+      "season": "air-dominance"
     },
     {
       "id": "mod-scout-drone",
@@ -812,7 +813,8 @@
         "interval": 0.28
       },
       "color": "#5F666E",
-      "desc": "A stealthy loyal wingman."
+      "desc": "A stealthy loyal wingman.",
+      "season": "air-dominance"
     },
     {
       "id": "mod-ghost-bat",
@@ -969,7 +971,8 @@
         "interval": 3.8
       },
       "ammo": 12,
-      "target": "air"
+      "target": "air",
+      "season": "air-dominance"
     },
     {
       "id": "mod-jassm",
