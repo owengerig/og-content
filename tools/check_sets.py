@@ -69,6 +69,7 @@ NATO_NO_SHOT_DAMAGE = {"nuke", "shield"}
 
 OGG_SLOTS = {"board", "pieces", "cardback", "table"}
 OGG_SEASONS = {"summer", "halloween", "christmas"}
+OGG_CHESS_MODELS = {"bauhaus", "deco", "egypt", "scifi"}   # og-games Resources/OGGames/ChessSets/<model>
 
 
 def check_clash(it, err):
@@ -221,6 +222,8 @@ def main():
                     for c in ("a", "b"):
                         if not HEX.match(str(it.get(c, ""))):
                             err(f"color {c} must be #RRGGBB (uppercase)", it.get("id", "?"))
+                    if "model" in it and (it.get("slot") != "pieces" or it["model"] not in OGG_CHESS_MODELS):
+                        err(f"model is only for pieces and must be one of {sorted(OGG_CHESS_MODELS)}", it.get("id", "?"))
             for it in s.get("items", []):
                 iid = it.get("id", "?")
                 e = lambda msg, iid=iid: err(msg, iid)

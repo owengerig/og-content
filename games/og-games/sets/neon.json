@@ -20,7 +20,8 @@
       "rarity": "rare",
       "a": "#FF4FD8",
       "b": "#39FF88",
-      "blurb": "Pieces for chess and checkers."
+      "blurb": "Sci-fi pieces: capsule shells on hex bases with a glowing line. For chess (checkers use the colours).",
+      "model": "scifi"
     },
     {
       "id": "neon-cardback",
