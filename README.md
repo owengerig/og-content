@@ -20,7 +20,7 @@ If a phone is offline, nothing breaks.
 | `cosmetics.json` | **Universal** cosmetics: every avatar and emote, its name, rarity and image. `rarity: "default"` = free for everyone; `common` / `rare` / `epic` / `mythic` = sold in every app's store. | all apps |
 | `avatars/*.png` | Avatar images, 256×256, round, transparent corners | all apps |
 | `emotes/*.png` | Emote images, 256×256, transparent | all apps |
-| `economy.json` | The gold formula and store prices (100 gold per active minute, 15-minute cap, loss 0.5×, online 2×, prices 2,000 / 4,000 / 8,000 / 16,000) | games |
+| `economy.json` | The gold formula, the challenge (difficulty, position, gear, retries: weights 7 / 5 / 5 / 5; enemy strength; offline gold 0.5× to 1.5×) and store prices (100 gold per active minute, 15-minute cap, loss 0.5×, online 2×; prices in game finishes: common 0.25, rare 0.5, epic 1, mythic 2, LIMITED TIME 10, or the flat 2,000 / 4,000 / 8,000 / 16,000 / 100,000 until a game sets `fullGameMinutes` in its store.json). OG-SPEC DIFF, GOLD, STORE-6. | games |
 | `themes.json` | **Monthly color themes**: four colors per month (`primary`, `secondary`, `frame`, `ambient`) plus a `default`. Every app picks the month from the device date. Preview: `docs/themes-preview.png` | all apps |
 | `headlines.json` | Random headlines on the victory screen (`wins`), defeat screen (`losses`) and credits screen (`credits`) | games |
 | `games/<game>/manifest.json` | That game's **own version** and a hash of each of its files | that game only |
