@@ -919,9 +919,9 @@
       "weapon": {
         "damage": 45,
         "count": 2,
-        "interval": 3.6
+        "interval": 1.8
       },
-      "ammo": 14,
+      "ammo": 28,
       "target": "ground"
     },
     {
@@ -936,9 +936,9 @@
       "weapon": {
         "damage": 55,
         "count": 4,
-        "interval": 4.0
+        "interval": 2.0
       },
-      "ammo": 14
+      "ammo": 28
     },
     {
       "id": "mod-jdam",
@@ -968,9 +968,9 @@
       "weapon": {
         "damage": 90,
         "count": 2,
-        "interval": 3.8
+        "interval": 1.9
       },
-      "ammo": 12,
+      "ammo": 24,
       "target": "air",
       "season": "air-dominance"
     },
@@ -986,9 +986,9 @@
       "weapon": {
         "damage": 200,
         "count": 2,
-        "interval": 4.2
+        "interval": 2.1
       },
-      "ammo": 10
+      "ammo": 20
     },
     {
       "id": "mod-swarm-drones",
