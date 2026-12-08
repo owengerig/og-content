@@ -754,6 +754,24 @@
     {
       "category": "addon",
       "rarity": "mythic",
+      "id": "raider-stealth-missiles",
+      "name": "Raider Stealth Missiles",
+      "slot": "payload",
+      "kind": "missiles",
+      "desc": "Two long-range stealth cruise missiles that find their own targets. Part of the Raider set.",
+      "color": "#24272C",
+      "weapon": {
+        "damage": 170,
+        "count": 2,
+        "interval": 4.2
+      },
+      "ammo": 10,
+      "look": "raider",
+      "season": "raider"
+    },
+    {
+      "category": "addon",
+      "rarity": "mythic",
       "id": "raider-wingman",
       "name": "Raider Loyal Wingman",
       "slot": "support",
@@ -835,6 +853,24 @@
       },
       "ammo": 10,
       "look": "humbug",
+      "season": "christmas"
+    },
+    {
+      "id": "xmas-candy-missiles",
+      "name": "Yuletide Candy Cane Missiles",
+      "category": "addon",
+      "slot": "payload",
+      "kind": "missiles",
+      "rarity": "mythic",
+      "desc": "Two striped candy-cane missiles that home in on the nearest enemies. Part of the Yuletide set.",
+      "color": "#E04050",
+      "weapon": {
+        "damage": 80,
+        "count": 2,
+        "interval": 3.8
+      },
+      "ammo": 10,
+      "look": "candy",
       "season": "christmas"
     },
     {
@@ -943,6 +979,24 @@
       "season": "halloween"
     },
     {
+      "id": "hw-skull-rockets",
+      "name": "Haunted Skull Rockets",
+      "category": "addon",
+      "slot": "payload",
+      "kind": "missiles",
+      "rarity": "mythic",
+      "desc": "Two black rockets with grinning skull warheads and green fire, homing in on the nearest enemies. Part of the Haunted set.",
+      "color": "#3A3542",
+      "weapon": {
+        "damage": 80,
+        "count": 2,
+        "interval": 3.8
+      },
+      "ammo": 10,
+      "look": "skull",
+      "season": "halloween"
+    },
+    {
       "id": "hw-bat-swarm",
       "name": "Haunted Bat Swarm",
       "category": "addon",
@@ -1040,6 +1094,24 @@
       },
       "ammo": 10,
       "look": "heatwave",
+      "season": "summer"
+    },
+    {
+      "id": "sum-firework-rockets",
+      "name": "Sunburst Firework Rockets",
+      "category": "addon",
+      "slot": "payload",
+      "kind": "missiles",
+      "rarity": "mythic",
+      "desc": "Three striped firework rockets that home in on the nearest enemies. Part of the Sunburst set.",
+      "color": "#E83A6A",
+      "weapon": {
+        "damage": 55,
+        "count": 3,
+        "interval": 3.8
+      },
+      "ammo": 10,
+      "look": "firework",
       "season": "summer"
     },
     {
