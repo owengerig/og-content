@@ -58,8 +58,14 @@ CARD_EFFECTS = {"damage", "heal", "draw", "extra_draw", "mill", "discard_hand", 
 
 NATO_GUNS = {"spread", "stream", "forwardAndDown"}
 NATO_PLANE_STATS = {"damage", "fireInterval", "hull", "speed", "regen"}
-NATO_KINDS = {"firepower": "gun", "bombs": "payload", "missiles": "payload", "drone": "support", "warthog": "support"}
-NATO_ADDON_STATS = {"damage", "fireRate", "crit"}
+# add-on kind -> its slot (NATO Squad's Battle.cs / ItemSets.cs handle each one)
+NATO_KINDS = {"firepower": "gun", "raillance": "gun",
+              "bombs": "payload", "missiles": "payload", "napalm": "payload", "nuke": "payload",
+              "drone": "support", "warthog": "support", "escort": "support", "gunner": "support", "torpedo": "support",
+              "bats": "support", "shield": "support", "swarm": "support"}
+NATO_ADDON_STATS = {"damage", "fireRate", "crit", "armor"}
+# kinds whose effect isn't a per-shot hit (the nuke clears the screen, the shield makes you invulnerable)
+NATO_NO_SHOT_DAMAGE = {"nuke", "shield"}
 
 OGG_SLOTS = {"board", "pieces", "cardback", "table"}
 OGG_SEASONS = {"summer", "halloween", "christmas"}
@@ -146,7 +152,7 @@ def check_nato(it, err, models):
         if kind == "firepower" and not st:
             err("a firepower add-on needs stats")
         if kind != "firepower":
-            if not w or w.get("damage", 0) <= 0 or w.get("interval", 0) <= 0:
+            if not w or w.get("interval", 0) <= 0 or (w.get("damage", 0) <= 0 and kind not in NATO_NO_SHOT_DAMAGE):
                 err("needs weapon.damage and weapon.interval (> 0)")
             if kind in ("bombs", "missiles") and not 1 <= w.get("count", 0) <= 8:
                 err("bombs and missiles need weapon.count 1-8")
