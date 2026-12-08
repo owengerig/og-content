@@ -13,12 +13,6 @@
    "file": "avatars/galaxy-fox.png"
   },
   {
-   "id": "hog-fuzzy-coat",
-   "name": "Fuzzy Coat",
-   "rarity": "common",
-   "file": "avatars/hog-fuzzy-coat.png"
-  },
-  {
    "id": "hog-gallery-portrait",
    "name": "Gallery Portrait",
    "rarity": "rare",
@@ -35,24 +29,6 @@
    "name": "DJ Panda",
    "rarity": "epic",
    "file": "avatars/dj-panda.png"
-  },
-  {
-   "id": "hog-ember-spikes",
-   "name": "Ember Spikes",
-   "rarity": "rare",
-   "file": "avatars/hog-ember-spikes.png"
-  },
-  {
-   "id": "hog-blue-sweater",
-   "name": "Blue Sweater",
-   "rarity": "rare",
-   "file": "avatars/hog-blue-sweater.png"
-  },
-  {
-   "id": "hog-ghost-sketch",
-   "name": "Ghost Sketch",
-   "rarity": "rare",
-   "file": "avatars/hog-ghost-sketch.png"
   },
   {
    "id": "hog-ink-portrait",
@@ -77,12 +53,6 @@
    "name": "Steampunk",
    "rarity": "epic",
    "file": "avatars/hog-steampunk.png"
-  },
-  {
-   "id": "hog-red-coat",
-   "name": "Red Coat",
-   "rarity": "rare",
-   "file": "avatars/hog-red-coat.png"
   },
   {
    "id": "hog-stained-glass",
@@ -127,12 +97,6 @@
    "file": "avatars/hog-neon-visor.png"
   },
   {
-   "id": "hog-little-sepia",
-   "name": "Little Sepia",
-   "rarity": "common",
-   "file": "avatars/hog-little-sepia.png"
-  },
-  {
    "id": "hog-tribal-hog",
    "name": "Tribal Hog",
    "rarity": "common",
@@ -149,18 +113,6 @@
    "name": "Diamond Birdie",
    "rarity": "epic",
    "file": "avatars/diamond-birdie.png"
-  },
-  {
-   "id": "hog-doll-eyes",
-   "name": "Doll Eyes",
-   "rarity": "common",
-   "file": "avatars/hog-doll-eyes.png"
-  },
-  {
-   "id": "hog-street-style",
-   "name": "Street Style",
-   "rarity": "rare",
-   "file": "avatars/hog-street-style.png"
   },
   {
    "id": "hog-glow-keeper",
@@ -181,18 +133,6 @@
    "file": "avatars/captain.png"
   },
   {
-   "id": "hog-studded-jacket",
-   "name": "Studded Jacket",
-   "rarity": "common",
-   "file": "avatars/hog-studded-jacket.png"
-  },
-  {
-   "id": "hog-black-leather",
-   "name": "Black Leather",
-   "rarity": "common",
-   "file": "avatars/hog-black-leather.png"
-  },
-  {
    "id": "hog-mushroom-glen",
    "name": "Mushroom Glen",
    "rarity": "rare",
@@ -203,18 +143,6 @@
    "name": "Jade",
    "rarity": "default",
    "file": "avatars/jade.png"
-  },
-  {
-   "id": "hog-lilac-gown",
-   "name": "Lilac Gown",
-   "rarity": "common",
-   "file": "avatars/hog-lilac-gown.png"
-  },
-  {
-   "id": "hog-office-hog",
-   "name": "Office Hog",
-   "rarity": "rare",
-   "file": "avatars/hog-office-hog.png"
   },
   {
    "id": "hog-leather-scout",
@@ -235,28 +163,10 @@
    "file": "avatars/storm-viking.png"
   },
   {
-   "id": "hog-flat-cap",
-   "name": "Flat Cap",
-   "rarity": "rare",
-   "file": "avatars/hog-flat-cap.png"
-  },
-  {
-   "id": "hog-spike-burst",
-   "name": "Spike Burst",
-   "rarity": "common",
-   "file": "avatars/hog-spike-burst.png"
-  },
-  {
    "id": "hog-sunburst",
    "name": "Sunburst",
    "rarity": "rare",
    "file": "avatars/hog-sunburst.png"
-  },
-  {
-   "id": "hog-old-master",
-   "name": "Old Master",
-   "rarity": "common",
-   "file": "avatars/hog-old-master.png"
   },
   {
    "id": "cool-cat",
@@ -269,12 +179,6 @@
    "name": "Golden Fleece",
    "rarity": "rare",
    "file": "avatars/hog-golden-fleece.png"
-  },
-  {
-   "id": "hog-skater",
-   "name": "Skater",
-   "rarity": "common",
-   "file": "avatars/hog-skater.png"
   },
   {
    "id": "hog-forest-warrior",
@@ -295,34 +199,16 @@
    "file": "avatars/hog-toy-hog.png"
   },
   {
-   "id": "hog-tinkerer",
-   "name": "Tinkerer",
-   "rarity": "common",
-   "file": "avatars/hog-tinkerer.png"
-  },
-  {
    "id": "hog-goggle-pilot",
    "name": "Goggle Pilot",
    "rarity": "epic",
    "file": "avatars/hog-goggle-pilot.png"
   },
   {
-   "id": "hog-rocker",
-   "name": "Rocker",
-   "rarity": "common",
-   "file": "avatars/hog-rocker.png"
-  },
-  {
    "id": "viking",
    "name": "Viking",
    "rarity": "default",
    "file": "avatars/viking.png"
-  },
-  {
-   "id": "hog-red-dress",
-   "name": "Red Dress",
-   "rarity": "common",
-   "file": "avatars/hog-red-dress.png"
   },
   {
    "id": "hog-night-garden",
@@ -337,34 +223,10 @@
    "file": "avatars/hog-teal-punk.png"
   },
   {
-   "id": "hog-filigree",
-   "name": "Filigree",
-   "rarity": "epic",
-   "file": "avatars/hog-filigree.png"
-  },
-  {
    "id": "ace",
    "name": "Ace",
    "rarity": "default",
    "file": "avatars/ace.png"
-  },
-  {
-   "id": "hog-red-suit",
-   "name": "Red Suit",
-   "rarity": "rare",
-   "file": "avatars/hog-red-suit.png"
-  },
-  {
-   "id": "hog-daydreamer",
-   "name": "Daydreamer",
-   "rarity": "rare",
-   "file": "avatars/hog-daydreamer.png"
-  },
-  {
-   "id": "hog-ranger",
-   "name": "Ranger",
-   "rarity": "epic",
-   "file": "avatars/hog-ranger.png"
   },
   {
    "id": "hog-silver-classic",
@@ -385,12 +247,6 @@
    "file": "avatars/hog-crowned-king.png"
   },
   {
-   "id": "hog-cool-sketch",
-   "name": "Cool Sketch",
-   "rarity": "rare",
-   "file": "avatars/hog-cool-sketch.png"
-  },
-  {
    "id": "hog-space-mechanic",
    "name": "Space Mechanic",
    "rarity": "epic",
@@ -409,46 +265,10 @@
    "file": "avatars/hog-biker.png"
   },
   {
-   "id": "hog-yellow-collar",
-   "name": "Yellow Collar",
-   "rarity": "rare",
-   "file": "avatars/hog-yellow-collar.png"
-  },
-  {
-   "id": "hog-wild-spikes",
-   "name": "Wild Spikes",
-   "rarity": "rare",
-   "file": "avatars/hog-wild-spikes.png"
-  },
-  {
-   "id": "hog-red-scarf",
-   "name": "Red Scarf",
-   "rarity": "common",
-   "file": "avatars/hog-red-scarf.png"
-  },
-  {
    "id": "bolt",
    "name": "Bolt",
    "rarity": "default",
    "file": "avatars/bolt.png"
-  },
-  {
-   "id": "hog-shades",
-   "name": "Shades",
-   "rarity": "common",
-   "file": "avatars/hog-shades.png"
-  },
-  {
-   "id": "hog-spear-runner",
-   "name": "Spear Runner",
-   "rarity": "common",
-   "file": "avatars/hog-spear-runner.png"
-  },
-  {
-   "id": "hog-midnight",
-   "name": "Midnight",
-   "rarity": "rare",
-   "file": "avatars/hog-midnight.png"
   },
   {
    "id": "hog-rainbow-meadow",
@@ -467,18 +287,6 @@
    "name": "Jungle Brawler",
    "rarity": "epic",
    "file": "avatars/hog-jungle-brawler.png"
-  },
-  {
-   "id": "hog-book-nap",
-   "name": "Book Nap",
-   "rarity": "common",
-   "file": "avatars/hog-book-nap.png"
-  },
-  {
-   "id": "hog-mushroom-hog",
-   "name": "Mushroom Hog",
-   "rarity": "common",
-   "file": "avatars/hog-mushroom-hog.png"
   },
   {
    "id": "monster",
@@ -523,18 +331,6 @@
    "file": "avatars/hog-wild-hunter.png"
   },
   {
-   "id": "hog-ink-spikes",
-   "name": "Ink Spikes",
-   "rarity": "common",
-   "file": "avatars/hog-ink-spikes.png"
-  },
-  {
-   "id": "hog-royal-portrait",
-   "name": "Royal Portrait",
-   "rarity": "common",
-   "file": "avatars/hog-royal-portrait.png"
-  },
-  {
    "id": "hog-rebel",
    "name": "Rebel",
    "rarity": "rare",
@@ -545,18 +341,6 @@
    "name": "Gold Shadow",
    "rarity": "epic",
    "file": "avatars/gold-shadow.png"
-  },
-  {
-   "id": "hog-golden-halo",
-   "name": "Golden Halo",
-   "rarity": "common",
-   "file": "avatars/hog-golden-halo.png"
-  },
-  {
-   "id": "hog-brown-suit",
-   "name": "Brown Suit",
-   "rarity": "rare",
-   "file": "avatars/hog-brown-suit.png"
   },
   {
    "id": "hog-sorcerer",
@@ -577,12 +361,6 @@
    "file": "avatars/hog-white-shades.png"
   },
   {
-   "id": "hog-dapper",
-   "name": "Dapper",
-   "rarity": "common",
-   "file": "avatars/hog-dapper.png"
-  },
-  {
    "id": "hog-bat-wings",
    "name": "Bat Wings",
    "rarity": "rare",
@@ -601,30 +379,6 @@
    "file": "avatars/skye.png"
   },
   {
-   "id": "hog-red-kimono",
-   "name": "Red Kimono",
-   "rarity": "common",
-   "file": "avatars/hog-red-kimono.png"
-  },
-  {
-   "id": "hog-tweed-gent",
-   "name": "Tweed Gent",
-   "rarity": "common",
-   "file": "avatars/hog-tweed-gent.png"
-  },
-  {
-   "id": "hog-sitting-pretty",
-   "name": "Sitting Pretty",
-   "rarity": "rare",
-   "file": "avatars/hog-sitting-pretty.png"
-  },
-  {
-   "id": "hog-cupboard-reader",
-   "name": "Cupboard Reader",
-   "rarity": "rare",
-   "file": "avatars/hog-cupboard-reader.png"
-  },
-  {
    "id": "royal-ace",
    "name": "Royal Ace",
    "rarity": "rare",
@@ -637,46 +391,10 @@
    "file": "avatars/hog-blossom.png"
   },
   {
-   "id": "hog-professor",
-   "name": "Professor",
-   "rarity": "rare",
-   "file": "avatars/hog-professor.png"
-  },
-  {
-   "id": "hog-hoodie",
-   "name": "Hoodie",
-   "rarity": "rare",
-   "file": "avatars/hog-hoodie.png"
-  },
-  {
    "id": "night-wolf",
    "name": "Night Wolf",
    "rarity": "default",
    "file": "avatars/night-wolf.png"
-  },
-  {
-   "id": "hog-fur-collar",
-   "name": "Fur Collar",
-   "rarity": "common",
-   "file": "avatars/hog-fur-collar.png"
-  },
-  {
-   "id": "hog-librarian",
-   "name": "Librarian",
-   "rarity": "common",
-   "file": "avatars/hog-librarian.png"
-  },
-  {
-   "id": "hog-frost-etching",
-   "name": "Frost Etching",
-   "rarity": "common",
-   "file": "avatars/hog-frost-etching.png"
-  },
-  {
-   "id": "hog-night-prowler",
-   "name": "Night Prowler",
-   "rarity": "common",
-   "file": "avatars/hog-night-prowler.png"
   },
   {
    "id": "owl-wing",
@@ -685,40 +403,16 @@
    "file": "avatars/owl-wing.png"
   },
   {
-   "id": "hog-gentleman",
-   "name": "Gentleman",
-   "rarity": "common",
-   "file": "avatars/hog-gentleman.png"
-  },
-  {
-   "id": "hog-cyber-alley",
-   "name": "Cyber Alley",
-   "rarity": "rare",
-   "file": "avatars/hog-cyber-alley.png"
-  },
-  {
    "id": "hog-golden-queen",
    "name": "Golden Queen",
    "rarity": "mythic",
    "file": "avatars/hog-golden-queen.png"
   },
   {
-   "id": "hog-rain-hat",
-   "name": "Rain Hat",
-   "rarity": "rare",
-   "file": "avatars/hog-rain-hat.png"
-  },
-  {
    "id": "inferno-sentinel",
    "name": "Inferno Sentinel",
    "rarity": "rare",
    "file": "avatars/inferno-sentinel.png"
-  },
-  {
-   "id": "hog-banker",
-   "name": "Banker",
-   "rarity": "common",
-   "file": "avatars/hog-banker.png"
   },
   {
    "id": "hog-astronaut",
@@ -733,22 +427,10 @@
    "file": "avatars/hog-hedgehog-sage.png"
   },
   {
-   "id": "hog-iron-snout",
-   "name": "Iron Snout",
-   "rarity": "common",
-   "file": "avatars/hog-iron-snout.png"
-  },
-  {
    "id": "grizzly",
    "name": "Grizzly",
    "rarity": "rare",
    "file": "avatars/grizzly.png"
-  },
-  {
-   "id": "hog-fluffball",
-   "name": "Fluffball",
-   "rarity": "common",
-   "file": "avatars/hog-fluffball.png"
   },
   {
    "id": "hog-book-nook",
@@ -781,12 +463,6 @@
    "file": "avatars/hog-lava-walker.png"
   },
   {
-   "id": "hog-ball-gown",
-   "name": "Ball Gown",
-   "rarity": "rare",
-   "file": "avatars/hog-ball-gown.png"
-  },
-  {
    "id": "hog-fiesta",
    "name": "Fiesta",
    "rarity": "mythic",
@@ -811,18 +487,6 @@
    "file": "avatars/hog-gold-mech.png"
   },
   {
-   "id": "hog-green-jacket",
-   "name": "Green Jacket",
-   "rarity": "common",
-   "file": "avatars/hog-green-jacket.png"
-  },
-  {
-   "id": "hog-leather-ranger",
-   "name": "Leather Ranger",
-   "rarity": "rare",
-   "file": "avatars/hog-leather-ranger.png"
-  },
-  {
    "id": "groovy",
    "name": "Groovy",
    "rarity": "rare",
@@ -833,12 +497,6 @@
    "name": "Red Eye Visor",
    "rarity": "epic",
    "file": "avatars/hog-red-eye-visor.png"
-  },
-  {
-   "id": "hog-top-hat",
-   "name": "Top Hat",
-   "rarity": "common",
-   "file": "avatars/hog-top-hat.png"
   },
   {
    "id": "hog-cyber-goggles",
@@ -859,18 +517,6 @@
    "file": "avatars/hog-lavender-puff.png"
   },
   {
-   "id": "hog-business-ink",
-   "name": "Business Ink",
-   "rarity": "common",
-   "file": "avatars/hog-business-ink.png"
-  },
-  {
-   "id": "hog-study-nook",
-   "name": "Study Nook",
-   "rarity": "common",
-   "file": "avatars/hog-study-nook.png"
-  },
-  {
    "id": "hog-kimono",
    "name": "Kimono",
    "rarity": "rare",
@@ -883,28 +529,10 @@
    "file": "avatars/cyber-cat.png"
   },
   {
-   "id": "hog-waistcoat",
-   "name": "Waistcoat",
-   "rarity": "rare",
-   "file": "avatars/hog-waistcoat.png"
-  },
-  {
    "id": "hog-mandala",
    "name": "Mandala",
    "rarity": "mythic",
    "file": "avatars/hog-mandala.png"
-  },
-  {
-   "id": "hog-super-hog",
-   "name": "Super Hog",
-   "rarity": "rare",
-   "file": "avatars/hog-super-hog.png"
-  },
-  {
-   "id": "hog-spotlight",
-   "name": "Spotlight",
-   "rarity": "common",
-   "file": "avatars/hog-spotlight.png"
   },
   {
    "id": "robo",
@@ -943,22 +571,10 @@
    "file": "avatars/hog-ukiyo-e.png"
   },
   {
-   "id": "hog-wanderer",
-   "name": "Wanderer",
-   "rarity": "common",
-   "file": "avatars/hog-wanderer.png"
-  },
-  {
    "id": "hog-bookworm",
    "name": "Bookworm",
    "rarity": "common",
    "file": "avatars/hog-bookworm.png"
-  },
-  {
-   "id": "hog-vintage-plate",
-   "name": "Vintage Plate",
-   "rarity": "common",
-   "file": "avatars/hog-vintage-plate.png"
   },
   {
    "id": "eagle",
@@ -979,12 +595,6 @@
    "file": "avatars/hog-ninja-hog.png"
   },
   {
-   "id": "hog-stone-mask",
-   "name": "Stone Mask",
-   "rarity": "epic",
-   "file": "avatars/hog-stone-mask.png"
-  },
-  {
    "id": "hog-ember-eyes",
    "name": "Ember Eyes",
    "rarity": "epic",
@@ -1001,12 +611,6 @@
    "name": "Psychedelic",
    "rarity": "mythic",
    "file": "avatars/hog-psychedelic.png"
-  },
-  {
-   "id": "hog-golden-mane",
-   "name": "Golden Mane",
-   "rarity": "rare",
-   "file": "avatars/hog-golden-mane.png"
   },
   {
    "id": "hog-forest-card",
