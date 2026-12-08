@@ -1,9 +1,9 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "files": [
     {
       "path": "cosmetics.json",
-      "sha": "26f430a423a3c7dcc7ebeafe9f04b152258bbcb0"
+      "sha": "ce9e12df306c7f3dd9acdd9dd1afada6c59479fd"
     },
     {
       "path": "economy.json",
