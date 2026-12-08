@@ -1,9 +1,13 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "files": [
     {
       "path": "games/nato-squad/emote-moods.json",
       "sha": "1ed82d8b6fe31285a388b04f9b7c4ee976ce949c"
+    },
+    {
+      "path": "games/nato-squad/enemy-stickers.json",
+      "sha": "15c99592d608615b17ae3b5426c75893559d9aa5"
     },
     {
       "path": "games/nato-squad/stickers.json",
