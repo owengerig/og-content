@@ -33,5 +33,9 @@ Live content every app downloads at runtime. **Public repo: never put anything p
     core code waits for that release (leave its PR open and say so). Games and apps always point at `v1`, never
     `main`, in what's committed (a local `#main` is fine for testing). Commit `packages-lock.json` /
     `.og-core-version` with the change that updates them.
+11. **Third-party assets are documented.** When a repo gets new third-party content (art, models, sounds, music,
+    fonts, code or packages someone else made), add it to the README's **Third-party assets** section in the same PR:
+    the pack and its author, the licence, what it's used for and where the files are. Check the licence first: files
+    whose licence forbids public repos never go in og-content or any other public repo.
 
 How building, versions, store releases, tags and rebuilding work: project-default-unity's `docs/RELEASING.md`.
