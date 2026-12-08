@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "files": [
     {
       "path": "cosmetics.json",
@@ -7,7 +7,7 @@
     },
     {
       "path": "economy.json",
-      "sha": "040212a32764f3f6782a559dcc48da63c70df646"
+      "sha": "ce833fa30025e9f889a889ef7cd7dfd696332a91"
     },
     {
       "path": "headlines.json",
