@@ -1,1986 +1,1986 @@
 {
-  "avatars": [
-    {
-      "id": "shadow",
-      "name": "Shadow",
-      "rarity": "default",
-      "file": "avatars/shadow.png"
-    },
-    {
-      "id": "violet",
-      "name": "Violet",
-      "rarity": "default",
-      "file": "avatars/violet.png"
-    },
-    {
-      "id": "neon-fox",
-      "name": "Neon Fox",
-      "rarity": "default",
-      "file": "avatars/neon-fox.png"
-    },
-    {
-      "id": "sentinel",
-      "name": "Sentinel",
-      "rarity": "default",
-      "file": "avatars/sentinel.png"
-    },
-    {
-      "id": "ace",
-      "name": "Ace",
-      "rarity": "default",
-      "file": "avatars/ace.png"
-    },
-    {
-      "id": "skye",
-      "name": "Skye",
-      "rarity": "default",
-      "file": "avatars/skye.png"
-    },
-    {
-      "id": "birdie",
-      "name": "Birdie",
-      "rarity": "default",
-      "file": "avatars/birdie.png"
-    },
-    {
-      "id": "eagle",
-      "name": "Eagle",
-      "rarity": "default",
-      "file": "avatars/eagle.png"
-    },
-    {
-      "id": "crimson",
-      "name": "Crimson",
-      "rarity": "default",
-      "file": "avatars/crimson.png"
-    },
-    {
-      "id": "jade",
-      "name": "Jade",
-      "rarity": "default",
-      "file": "avatars/jade.png"
-    },
-    {
-      "id": "static",
-      "name": "Static",
-      "rarity": "default",
-      "file": "avatars/static.png"
-    },
-    {
-      "id": "night-wolf",
-      "name": "Night Wolf",
-      "rarity": "default",
-      "file": "avatars/night-wolf.png"
-    },
-    {
-      "id": "cool-cat",
-      "name": "Cool Cat",
-      "rarity": "default",
-      "file": "avatars/cool-cat.png"
-    },
-    {
-      "id": "bolt",
-      "name": "Bolt",
-      "rarity": "default",
-      "file": "avatars/bolt.png"
-    },
-    {
-      "id": "captain",
-      "name": "Captain",
-      "rarity": "default",
-      "file": "avatars/captain.png"
-    },
-    {
-      "id": "viking",
-      "name": "Viking",
-      "rarity": "default",
-      "file": "avatars/viking.png"
-    },
-    {
-      "id": "pirate",
-      "name": "Pirate",
-      "rarity": "default",
-      "file": "avatars/pirate.png"
-    },
-    {
-      "id": "astro",
-      "name": "Astro",
-      "rarity": "default",
-      "file": "avatars/astro.png"
-    },
-    {
-      "id": "bear-pro",
-      "name": "Bear Pro",
-      "rarity": "default",
-      "file": "avatars/bear-pro.png"
-    },
-    {
-      "id": "owl-wing",
-      "name": "Owl Wing",
-      "rarity": "default",
-      "file": "avatars/owl-wing.png"
-    },
-    {
-      "id": "inferno-sentinel",
-      "name": "Inferno Sentinel",
-      "rarity": "rare",
-      "file": "avatars/inferno-sentinel.png"
-    },
-    {
-      "id": "royal-ace",
-      "name": "Royal Ace",
-      "rarity": "rare",
-      "file": "avatars/royal-ace.png"
-    },
-    {
-      "id": "cyber-cat",
-      "name": "Cyber Cat",
-      "rarity": "rare",
-      "file": "avatars/cyber-cat.png"
-    },
-    {
-      "id": "gold-shadow",
-      "name": "Gold Shadow",
-      "rarity": "epic",
-      "file": "avatars/gold-shadow.png"
-    },
-    {
-      "id": "diamond-birdie",
-      "name": "Diamond Birdie",
-      "rarity": "epic",
-      "file": "avatars/diamond-birdie.png"
-    },
-    {
-      "id": "storm-viking",
-      "name": "Storm Viking",
-      "rarity": "epic",
-      "file": "avatars/storm-viking.png"
-    },
-    {
-      "id": "galaxy-fox",
-      "name": "Galaxy Fox",
-      "rarity": "mythic",
-      "file": "avatars/galaxy-fox.png"
-    },
-    {
-      "id": "phantom",
-      "name": "Phantom",
-      "rarity": "mythic",
-      "file": "avatars/phantom.png"
-    },
-    {
-      "id": "monster",
-      "name": "Monster",
-      "rarity": "epic",
-      "file": "avatars/monster.png"
-    },
-    {
-      "id": "grizzly",
-      "name": "Grizzly",
-      "rarity": "rare",
-      "file": "avatars/grizzly.png"
-    },
-    {
-      "id": "little-green",
-      "name": "Little Green",
-      "rarity": "common",
-      "file": "avatars/little-green.png"
-    },
-    {
-      "id": "groovy",
-      "name": "Groovy",
-      "rarity": "rare",
-      "file": "avatars/groovy.png"
-    },
-    {
-      "id": "dj-panda",
-      "name": "DJ Panda",
-      "rarity": "epic",
-      "file": "avatars/dj-panda.png"
-    },
-    {
-      "id": "cowgirl",
-      "name": "Cowgirl",
-      "rarity": "rare",
-      "file": "avatars/cowgirl.png"
-    },
-    {
-      "id": "robo",
-      "name": "Robo",
-      "rarity": "common",
-      "file": "avatars/robo.png"
-    },
-    {
-      "id": "norseman",
-      "name": "Norseman",
-      "rarity": "epic",
-      "file": "avatars/norseman.png"
-    },
-    {
-      "id": "reaper",
-      "name": "Reaper",
-      "rarity": "mythic",
-      "file": "avatars/reaper.png"
-    },
-    {
-      "id": "hog-iron-snout",
-      "name": "Iron Snout",
-      "rarity": "common",
-      "file": "avatars/hog-iron-snout.png"
-    },
-    {
-      "id": "hog-hokusai-hog",
-      "name": "Hokusai Hog",
-      "rarity": "rare",
-      "file": "avatars/hog-hokusai-hog.png"
-    },
-    {
-      "id": "hog-mushroom-hog",
-      "name": "Mushroom Hog",
-      "rarity": "common",
-      "file": "avatars/hog-mushroom-hog.png"
-    },
-    {
-      "id": "hog-ninja-hog",
-      "name": "Ninja Hog",
-      "rarity": "mythic",
-      "file": "avatars/hog-ninja-hog.png"
-    },
-    {
-      "id": "hog-ghost-sketch",
-      "name": "Ghost Sketch",
-      "rarity": "rare",
-      "file": "avatars/hog-ghost-sketch.png"
-    },
-    {
-      "id": "hog-ink-spikes",
-      "name": "Ink Spikes",
-      "rarity": "common",
-      "file": "avatars/hog-ink-spikes.png"
-    },
-    {
-      "id": "hog-pencil-hog",
-      "name": "Pencil Hog",
-      "rarity": "rare",
-      "file": "avatars/hog-pencil-hog.png"
-    },
-    {
-      "id": "hog-night-prowler",
-      "name": "Night Prowler",
-      "rarity": "common",
-      "file": "avatars/hog-night-prowler.png"
-    },
-    {
-      "id": "hog-cyber-goggles",
-      "name": "Cyber Goggles",
-      "rarity": "epic",
-      "file": "avatars/hog-cyber-goggles.png"
-    },
-    {
-      "id": "hog-bat-wings",
-      "name": "Bat Wings",
-      "rarity": "rare",
-      "file": "avatars/hog-bat-wings.png"
-    },
-    {
-      "id": "hog-red-eye-visor",
-      "name": "Red Eye Visor",
-      "rarity": "epic",
-      "file": "avatars/hog-red-eye-visor.png"
-    },
-    {
-      "id": "hog-gentleman",
-      "name": "Gentleman",
-      "rarity": "common",
-      "file": "avatars/hog-gentleman.png"
-    },
-    {
-      "id": "hog-neon-runner",
-      "name": "Neon Runner",
-      "rarity": "epic",
-      "file": "avatars/hog-neon-runner.png"
-    },
-    {
-      "id": "hog-forest-card",
-      "name": "Forest Card",
-      "rarity": "rare",
-      "file": "avatars/hog-forest-card.png"
-    },
-    {
-      "id": "hog-laser-blaster",
-      "name": "Laser Blaster",
-      "rarity": "epic",
-      "file": "avatars/hog-laser-blaster.png"
-    },
-    {
-      "id": "hog-bookworm",
-      "name": "Bookworm",
-      "rarity": "common",
-      "file": "avatars/hog-bookworm.png"
-    },
-    {
-      "id": "hog-sorcerer",
-      "name": "Sorcerer",
-      "rarity": "mythic",
-      "file": "avatars/hog-sorcerer.png"
-    },
-    {
-      "id": "hog-daydreamer",
-      "name": "Daydreamer",
-      "rarity": "rare",
-      "file": "avatars/hog-daydreamer.png"
-    },
-    {
-      "id": "hog-tribal-hog",
-      "name": "Tribal Hog",
-      "rarity": "common",
-      "file": "avatars/hog-tribal-hog.png"
-    },
-    {
-      "id": "hog-cyber-alley",
-      "name": "Cyber Alley",
-      "rarity": "rare",
-      "file": "avatars/hog-cyber-alley.png"
-    },
-    {
-      "id": "hog-top-hat",
-      "name": "Top Hat",
-      "rarity": "common",
-      "file": "avatars/hog-top-hat.png"
-    },
-    {
-      "id": "hog-filigree",
-      "name": "Filigree",
-      "rarity": "epic",
-      "file": "avatars/hog-filigree.png"
-    },
-    {
-      "id": "hog-bowler-hat",
-      "name": "Bowler Hat",
-      "rarity": "rare",
-      "file": "avatars/hog-bowler-hat.png"
-    },
-    {
-      "id": "hog-fluffball",
-      "name": "Fluffball",
-      "rarity": "common",
-      "file": "avatars/hog-fluffball.png"
-    },
-    {
-      "id": "hog-golden-mane",
-      "name": "Golden Mane",
-      "rarity": "rare",
-      "file": "avatars/hog-golden-mane.png"
-    },
-    {
-      "id": "hog-stone-mask",
-      "name": "Stone Mask",
-      "rarity": "epic",
-      "file": "avatars/hog-stone-mask.png"
-    },
-    {
-      "id": "hog-toy-hog",
-      "name": "Toy Hog",
-      "rarity": "common",
-      "file": "avatars/hog-toy-hog.png"
-    },
-    {
-      "id": "hog-psychedelic",
-      "name": "Psychedelic",
-      "rarity": "mythic",
-      "file": "avatars/hog-psychedelic.png"
-    },
-    {
-      "id": "hog-tree-stump",
-      "name": "Tree Stump",
-      "rarity": "rare",
-      "file": "avatars/hog-tree-stump.png"
-    },
-    {
-      "id": "hog-spike-burst",
-      "name": "Spike Burst",
-      "rarity": "common",
-      "file": "avatars/hog-spike-burst.png"
-    },
-    {
-      "id": "hog-stained-glass",
-      "name": "Stained Glass",
-      "rarity": "epic",
-      "file": "avatars/hog-stained-glass.png"
-    },
-    {
-      "id": "hog-professor",
-      "name": "Professor",
-      "rarity": "rare",
-      "file": "avatars/hog-professor.png"
-    },
-    {
-      "id": "hog-librarian",
-      "name": "Librarian",
-      "rarity": "common",
-      "file": "avatars/hog-librarian.png"
-    },
-    {
-      "id": "hog-red-suit",
-      "name": "Red Suit",
-      "rarity": "rare",
-      "file": "avatars/hog-red-suit.png"
-    },
-    {
-      "id": "hog-shades",
-      "name": "Shades",
-      "rarity": "common",
-      "file": "avatars/hog-shades.png"
-    },
-    {
-      "id": "hog-ranger",
-      "name": "Ranger",
-      "rarity": "epic",
-      "file": "avatars/hog-ranger.png"
-    },
-    {
-      "id": "hog-white-shades",
-      "name": "White Shades",
-      "rarity": "rare",
-      "file": "avatars/hog-white-shades.png"
-    },
-    {
-      "id": "hog-little-sepia",
-      "name": "Little Sepia",
-      "rarity": "common",
-      "file": "avatars/hog-little-sepia.png"
-    },
-    {
-      "id": "hog-cool-sketch",
-      "name": "Cool Sketch",
-      "rarity": "rare",
-      "file": "avatars/hog-cool-sketch.png"
-    },
-    {
-      "id": "hog-adventurer",
-      "name": "Adventurer",
-      "rarity": "common",
-      "file": "avatars/hog-adventurer.png"
-    },
-    {
-      "id": "hog-ink-portrait",
-      "name": "Ink Portrait",
-      "rarity": "rare",
-      "file": "avatars/hog-ink-portrait.png"
-    },
-    {
-      "id": "hog-hedgehog-sage",
-      "name": "Hedgehog Sage",
-      "rarity": "common",
-      "file": "avatars/hog-hedgehog-sage.png"
-    },
-    {
-      "id": "hog-sitting-pretty",
-      "name": "Sitting Pretty",
-      "rarity": "rare",
-      "file": "avatars/hog-sitting-pretty.png"
-    },
-    {
-      "id": "hog-ember-eyes",
-      "name": "Ember Eyes",
-      "rarity": "epic",
-      "file": "avatars/hog-ember-eyes.png"
-    },
-    {
-      "id": "hog-spear-runner",
-      "name": "Spear Runner",
-      "rarity": "common",
-      "file": "avatars/hog-spear-runner.png"
-    },
-    {
-      "id": "hog-wild-spikes",
-      "name": "Wild Spikes",
-      "rarity": "rare",
-      "file": "avatars/hog-wild-spikes.png"
-    },
-    {
-      "id": "hog-vintage-plate",
-      "name": "Vintage Plate",
-      "rarity": "common",
-      "file": "avatars/hog-vintage-plate.png"
-    },
-    {
-      "id": "hog-shadow-glow",
-      "name": "Shadow Glow",
-      "rarity": "epic",
-      "file": "avatars/hog-shadow-glow.png"
-    },
-    {
-      "id": "hog-super-hog",
-      "name": "Super Hog",
-      "rarity": "rare",
-      "file": "avatars/hog-super-hog.png"
-    },
-    {
-      "id": "hog-swordmaster",
-      "name": "Swordmaster",
-      "rarity": "epic",
-      "file": "avatars/hog-swordmaster.png"
-    },
-    {
-      "id": "hog-business-ink",
-      "name": "Business Ink",
-      "rarity": "common",
-      "file": "avatars/hog-business-ink.png"
-    },
-    {
-      "id": "hog-armored-knight",
-      "name": "Armored Knight",
-      "rarity": "epic",
-      "file": "avatars/hog-armored-knight.png"
-    },
-    {
-      "id": "hog-blue-sweater",
-      "name": "Blue Sweater",
-      "rarity": "rare",
-      "file": "avatars/hog-blue-sweater.png"
-    },
-    {
-      "id": "hog-goggle-pilot",
-      "name": "Goggle Pilot",
-      "rarity": "epic",
-      "file": "avatars/hog-goggle-pilot.png"
-    },
-    {
-      "id": "hog-old-master",
-      "name": "Old Master",
-      "rarity": "common",
-      "file": "avatars/hog-old-master.png"
-    },
-    {
-      "id": "hog-steampunk",
-      "name": "Steampunk",
-      "rarity": "epic",
-      "file": "avatars/hog-steampunk.png"
-    },
-    {
-      "id": "hog-gallery-portrait",
-      "name": "Gallery Portrait",
-      "rarity": "rare",
-      "file": "avatars/hog-gallery-portrait.png"
-    },
-    {
-      "id": "hog-forest-warrior",
-      "name": "Forest Warrior",
-      "rarity": "epic",
-      "file": "avatars/hog-forest-warrior.png"
-    },
-    {
-      "id": "hog-neon-visor",
-      "name": "Neon Visor",
-      "rarity": "mythic",
-      "file": "avatars/hog-neon-visor.png"
-    },
-    {
-      "id": "hog-wild-hunter",
-      "name": "Wild Hunter",
-      "rarity": "epic",
-      "file": "avatars/hog-wild-hunter.png"
-    },
-    {
-      "id": "hog-jungle-brawler",
-      "name": "Jungle Brawler",
-      "rarity": "epic",
-      "file": "avatars/hog-jungle-brawler.png"
-    },
-    {
-      "id": "hog-royal-portrait",
-      "name": "Royal Portrait",
-      "rarity": "common",
-      "file": "avatars/hog-royal-portrait.png"
-    },
-    {
-      "id": "hog-astronaut",
-      "name": "Astronaut",
-      "rarity": "epic",
-      "file": "avatars/hog-astronaut.png"
-    },
-    {
-      "id": "hog-lava-walker",
-      "name": "Lava Walker",
-      "rarity": "epic",
-      "file": "avatars/hog-lava-walker.png"
-    },
-    {
-      "id": "hog-spike-tunnel",
-      "name": "Spike Tunnel",
-      "rarity": "rare",
-      "file": "avatars/hog-spike-tunnel.png"
-    },
-    {
-      "id": "hog-ukiyo-e",
-      "name": "Ukiyo-e",
-      "rarity": "common",
-      "file": "avatars/hog-ukiyo-e.png"
-    },
-    {
-      "id": "hog-yellow-collar",
-      "name": "Yellow Collar",
-      "rarity": "rare",
-      "file": "avatars/hog-yellow-collar.png"
-    },
-    {
-      "id": "hog-teacup",
-      "name": "Teacup",
-      "rarity": "common",
-      "file": "avatars/hog-teacup.png"
-    },
-    {
-      "id": "hog-sunburst",
-      "name": "Sunburst",
-      "rarity": "rare",
-      "file": "avatars/hog-sunburst.png"
-    },
-    {
-      "id": "hog-doll-eyes",
-      "name": "Doll Eyes",
-      "rarity": "common",
-      "file": "avatars/hog-doll-eyes.png"
-    },
-    {
-      "id": "hog-hoodie",
-      "name": "Hoodie",
-      "rarity": "rare",
-      "file": "avatars/hog-hoodie.png"
-    },
-    {
-      "id": "hog-glow-keeper",
-      "name": "Glow Keeper",
-      "rarity": "epic",
-      "file": "avatars/hog-glow-keeper.png"
-    },
-    {
-      "id": "hog-blossom",
-      "name": "Blossom",
-      "rarity": "common",
-      "file": "avatars/hog-blossom.png"
-    },
-    {
-      "id": "hog-night-garden",
-      "name": "Night Garden",
-      "rarity": "rare",
-      "file": "avatars/hog-night-garden.png"
-    },
-    {
-      "id": "hog-frost-etching",
-      "name": "Frost Etching",
-      "rarity": "common",
-      "file": "avatars/hog-frost-etching.png"
-    },
-    {
-      "id": "hog-midnight",
-      "name": "Midnight",
-      "rarity": "rare",
-      "file": "avatars/hog-midnight.png"
-    },
-    {
-      "id": "hog-leather-scout",
-      "name": "Leather Scout",
-      "rarity": "epic",
-      "file": "avatars/hog-leather-scout.png"
-    },
-    {
-      "id": "hog-woodland-path",
-      "name": "Woodland Path",
-      "rarity": "common",
-      "file": "avatars/hog-woodland-path.png"
-    },
-    {
-      "id": "hog-crowned-king",
-      "name": "Crowned King",
-      "rarity": "mythic",
-      "file": "avatars/hog-crowned-king.png"
-    },
-    {
-      "id": "hog-golden-queen",
-      "name": "Golden Queen",
-      "rarity": "mythic",
-      "file": "avatars/hog-golden-queen.png"
-    },
-    {
-      "id": "hog-cupboard-reader",
-      "name": "Cupboard Reader",
-      "rarity": "rare",
-      "file": "avatars/hog-cupboard-reader.png"
-    },
-    {
-      "id": "hog-study-nook",
-      "name": "Study Nook",
-      "rarity": "common",
-      "file": "avatars/hog-study-nook.png"
-    },
-    {
-      "id": "hog-mystic-mane",
-      "name": "Mystic Mane",
-      "rarity": "epic",
-      "file": "avatars/hog-mystic-mane.png"
-    },
-    {
-      "id": "hog-book-nook",
-      "name": "Book Nook",
-      "rarity": "rare",
-      "file": "avatars/hog-book-nook.png"
-    },
-    {
-      "id": "hog-lavender-puff",
-      "name": "Lavender Puff",
-      "rarity": "epic",
-      "file": "avatars/hog-lavender-puff.png"
-    },
-    {
-      "id": "hog-wanderer",
-      "name": "Wanderer",
-      "rarity": "common",
-      "file": "avatars/hog-wanderer.png"
-    },
-    {
-      "id": "hog-mandala",
-      "name": "Mandala",
-      "rarity": "mythic",
-      "file": "avatars/hog-mandala.png"
-    },
-    {
-      "id": "hog-mushroom-glen",
-      "name": "Mushroom Glen",
-      "rarity": "rare",
-      "file": "avatars/hog-mushroom-glen.png"
-    },
-    {
-      "id": "hog-rainbow-meadow",
-      "name": "Rainbow Meadow",
-      "rarity": "common",
-      "file": "avatars/hog-rainbow-meadow.png"
-    },
-    {
-      "id": "hog-watercolor",
-      "name": "Watercolor",
-      "rarity": "rare",
-      "file": "avatars/hog-watercolor.png"
-    },
-    {
-      "id": "hog-cosmic-rider",
-      "name": "Cosmic Rider",
-      "rarity": "epic",
-      "file": "avatars/hog-cosmic-rider.png"
-    },
-    {
-      "id": "hog-golden-halo",
-      "name": "Golden Halo",
-      "rarity": "common",
-      "file": "avatars/hog-golden-halo.png"
-    },
-    {
-      "id": "hog-temple-guardian",
-      "name": "Temple Guardian",
-      "rarity": "epic",
-      "file": "avatars/hog-temple-guardian.png"
-    },
-    {
-      "id": "hog-classic",
-      "name": "Classic",
-      "rarity": "rare",
-      "file": "avatars/hog-classic.png"
-    },
-    {
-      "id": "hog-spotlight",
-      "name": "Spotlight",
-      "rarity": "common",
-      "file": "avatars/hog-spotlight.png"
-    },
-    {
-      "id": "hog-red-coat",
-      "name": "Red Coat",
-      "rarity": "rare",
-      "file": "avatars/hog-red-coat.png"
-    },
-    {
-      "id": "hog-tinkerer",
-      "name": "Tinkerer",
-      "rarity": "common",
-      "file": "avatars/hog-tinkerer.png"
-    },
-    {
-      "id": "hog-leather-ranger",
-      "name": "Leather Ranger",
-      "rarity": "rare",
-      "file": "avatars/hog-leather-ranger.png"
-    },
-    {
-      "id": "hog-spirit-mandala",
-      "name": "Spirit Mandala",
-      "rarity": "mythic",
-      "file": "avatars/hog-spirit-mandala.png"
-    },
-    {
-      "id": "hog-lilac-gown",
-      "name": "Lilac Gown",
-      "rarity": "common",
-      "file": "avatars/hog-lilac-gown.png"
-    },
-    {
-      "id": "hog-ball-gown",
-      "name": "Ball Gown",
-      "rarity": "rare",
-      "file": "avatars/hog-ball-gown.png"
-    },
-    {
-      "id": "hog-fuzzy-coat",
-      "name": "Fuzzy Coat",
-      "rarity": "common",
-      "file": "avatars/hog-fuzzy-coat.png"
-    },
-    {
-      "id": "hog-silk-robe",
-      "name": "Silk Robe",
-      "rarity": "rare",
-      "file": "avatars/hog-silk-robe.png"
-    },
-    {
-      "id": "hog-red-kimono",
-      "name": "Red Kimono",
-      "rarity": "common",
-      "file": "avatars/hog-red-kimono.png"
-    },
-    {
-      "id": "hog-kimono",
-      "name": "Kimono",
-      "rarity": "rare",
-      "file": "avatars/hog-kimono.png"
-    },
-    {
-      "id": "hog-red-dress",
-      "name": "Red Dress",
-      "rarity": "common",
-      "file": "avatars/hog-red-dress.png"
-    },
-    {
-      "id": "hog-flat-cap",
-      "name": "Flat Cap",
-      "rarity": "rare",
-      "file": "avatars/hog-flat-cap.png"
-    },
-    {
-      "id": "hog-tweed-gent",
-      "name": "Tweed Gent",
-      "rarity": "common",
-      "file": "avatars/hog-tweed-gent.png"
-    },
-    {
-      "id": "hog-waistcoat",
-      "name": "Waistcoat",
-      "rarity": "rare",
-      "file": "avatars/hog-waistcoat.png"
-    },
-    {
-      "id": "hog-space-mechanic",
-      "name": "Space Mechanic",
-      "rarity": "epic",
-      "file": "avatars/hog-space-mechanic.png"
-    },
-    {
-      "id": "hog-mariachi",
-      "name": "Mariachi",
-      "rarity": "mythic",
-      "file": "avatars/hog-mariachi.png"
-    },
-    {
-      "id": "hog-dapper",
-      "name": "Dapper",
-      "rarity": "common",
-      "file": "avatars/hog-dapper.png"
-    },
-    {
-      "id": "hog-brown-suit",
-      "name": "Brown Suit",
-      "rarity": "rare",
-      "file": "avatars/hog-brown-suit.png"
-    },
-    {
-      "id": "hog-green-jacket",
-      "name": "Green Jacket",
-      "rarity": "common",
-      "file": "avatars/hog-green-jacket.png"
-    },
-    {
-      "id": "hog-office-hog",
-      "name": "Office Hog",
-      "rarity": "rare",
-      "file": "avatars/hog-office-hog.png"
-    },
-    {
-      "id": "hog-fur-collar",
-      "name": "Fur Collar",
-      "rarity": "common",
-      "file": "avatars/hog-fur-collar.png"
-    },
-    {
-      "id": "hog-rain-hat",
-      "name": "Rain Hat",
-      "rarity": "rare",
-      "file": "avatars/hog-rain-hat.png"
-    },
-    {
-      "id": "hog-banker",
-      "name": "Banker",
-      "rarity": "common",
-      "file": "avatars/hog-banker.png"
-    },
-    {
-      "id": "hog-street-style",
-      "name": "Street Style",
-      "rarity": "rare",
-      "file": "avatars/hog-street-style.png"
-    },
-    {
-      "id": "hog-rocker",
-      "name": "Rocker",
-      "rarity": "common",
-      "file": "avatars/hog-rocker.png"
-    },
-    {
-      "id": "hog-teal-punk",
-      "name": "Teal Punk",
-      "rarity": "epic",
-      "file": "avatars/hog-teal-punk.png"
-    },
-    {
-      "id": "hog-gold-mech",
-      "name": "Gold Mech",
-      "rarity": "epic",
-      "file": "avatars/hog-gold-mech.png"
-    },
-    {
-      "id": "hog-fiesta",
-      "name": "Fiesta",
-      "rarity": "mythic",
-      "file": "avatars/hog-fiesta.png"
-    },
-    {
-      "id": "hog-rebel",
-      "name": "Rebel",
-      "rarity": "rare",
-      "file": "avatars/hog-rebel.png"
-    },
-    {
-      "id": "hog-studded-jacket",
-      "name": "Studded Jacket",
-      "rarity": "common",
-      "file": "avatars/hog-studded-jacket.png"
-    },
-    {
-      "id": "hog-golden-fleece",
-      "name": "Golden Fleece",
-      "rarity": "rare",
-      "file": "avatars/hog-golden-fleece.png"
-    },
-    {
-      "id": "hog-red-scarf",
-      "name": "Red Scarf",
-      "rarity": "common",
-      "file": "avatars/hog-red-scarf.png"
-    },
-    {
-      "id": "hog-biker",
-      "name": "Biker",
-      "rarity": "rare",
-      "file": "avatars/hog-biker.png"
-    },
-    {
-      "id": "hog-black-leather",
-      "name": "Black Leather",
-      "rarity": "common",
-      "file": "avatars/hog-black-leather.png"
-    },
-    {
-      "id": "hog-ember-spikes",
-      "name": "Ember Spikes",
-      "rarity": "rare",
-      "file": "avatars/hog-ember-spikes.png"
-    },
-    {
-      "id": "hog-skater",
-      "name": "Skater",
-      "rarity": "common",
-      "file": "avatars/hog-skater.png"
-    },
-    {
-      "id": "hog-silver-classic",
-      "name": "Silver Classic",
-      "rarity": "rare",
-      "file": "avatars/hog-silver-classic.png"
-    },
-    {
-      "id": "hog-book-nap",
-      "name": "Book Nap",
-      "rarity": "common",
-      "file": "avatars/hog-book-nap.png"
-    }
-  ],
-  "emotes": [
-    {
-      "id": "big-smile",
-      "name": "Big Smile",
-      "rarity": "default",
-      "file": "emotes/big-smile.png"
-    },
-    {
-      "id": "beaming",
-      "name": "Beaming",
-      "rarity": "common",
-      "file": "emotes/beaming.png"
-    },
-    {
-      "id": "blush",
-      "name": "Blush",
-      "rarity": "common",
-      "file": "emotes/blush.png"
-    },
-    {
-      "id": "yum",
-      "name": "Yum",
-      "rarity": "common",
-      "file": "emotes/yum.png"
-    },
-    {
-      "id": "tears-of-joy",
-      "name": "LOL",
-      "rarity": "default",
-      "file": "emotes/tears-of-joy.png"
-    },
-    {
-      "id": "shocked",
-      "name": "Shocked",
-      "rarity": "default",
-      "file": "emotes/shocked.png"
-    },
-    {
-      "id": "yikes",
-      "name": "Yikes",
-      "rarity": "common",
-      "file": "emotes/yikes.png"
-    },
-    {
-      "id": "meh",
-      "name": "Meh",
-      "rarity": "default",
-      "file": "emotes/meh.png"
-    },
-    {
-      "id": "sunglasses",
-      "name": "Too Cool",
-      "rarity": "rare",
-      "file": "emotes/sunglasses.png"
-    },
-    {
-      "id": "angel",
-      "name": "Angel",
-      "rarity": "epic",
-      "file": "emotes/angel.png"
-    },
-    {
-      "id": "phew",
-      "name": "Phew",
-      "rarity": "common",
-      "file": "emotes/phew.png"
-    },
-    {
-      "id": "love-you",
-      "name": "Love You",
-      "rarity": "epic",
-      "file": "emotes/love-you.png"
-    },
-    {
-      "id": "bliss",
-      "name": "Bliss",
-      "rarity": "common",
-      "file": "emotes/bliss.png"
-    },
-    {
-      "id": "wink",
-      "name": "Wink",
-      "rarity": "default",
-      "file": "emotes/wink.png"
-    },
-    {
-      "id": "silly",
-      "name": "Silly",
-      "rarity": "common",
-      "file": "emotes/silly.png"
-    },
-    {
-      "id": "nerd",
-      "name": "Nerd",
-      "rarity": "rare",
-      "file": "emotes/nerd.png"
-    },
-    {
-      "id": "kissy",
-      "name": "Kissy",
-      "rarity": "common",
-      "file": "emotes/kissy.png"
-    },
-    {
-      "id": "pensive",
-      "name": "Pensive",
-      "rarity": "common",
-      "file": "emotes/pensive.png"
-    },
-    {
-      "id": "confused",
-      "name": "Confused",
-      "rarity": "common",
-      "file": "emotes/confused.png"
-    },
-    {
-      "id": "sob",
-      "name": "Sob",
-      "rarity": "rare",
-      "file": "emotes/sob.png"
-    },
-    {
-      "id": "eye-roll",
-      "name": "Eye Roll",
-      "rarity": "rare",
-      "file": "emotes/eye-roll.png"
-    },
-    {
-      "id": "blank",
-      "name": "Blank",
-      "rarity": "common",
-      "file": "emotes/blank.png"
-    },
-    {
-      "id": "frown",
-      "name": "Frown",
-      "rarity": "default",
-      "file": "emotes/frown.png"
-    },
-    {
-      "id": "furious",
-      "name": "Furious",
-      "rarity": "epic",
-      "file": "emotes/furious.png"
-    },
-    {
-      "id": "blue-smile",
-      "name": "Blue Smile",
-      "rarity": "common",
-      "file": "emotes/blue-smile.png"
-    },
-    {
-      "id": "blue-gasp",
-      "name": "Gasp",
-      "rarity": "common",
-      "file": "emotes/blue-gasp.png"
-    },
-    {
-      "id": "worried",
-      "name": "Worried",
-      "rarity": "common",
-      "file": "emotes/worried.png"
-    },
-    {
-      "id": "blue-grin",
-      "name": "Blue Grin",
-      "rarity": "common",
-      "file": "emotes/blue-grin.png"
-    },
-    {
-      "id": "delight",
-      "name": "Delight",
-      "rarity": "rare",
-      "file": "emotes/delight.png"
-    },
-    {
-      "id": "ooh",
-      "name": "Ooh",
-      "rarity": "common",
-      "file": "emotes/ooh.png"
-    },
-    {
-      "id": "scream",
-      "name": "Scream",
-      "rarity": "rare",
-      "file": "emotes/scream.png"
-    },
-    {
-      "id": "upset",
-      "name": "Upset",
-      "rarity": "rare",
-      "file": "emotes/upset.png"
-    },
-    {
-      "id": "woozy",
-      "name": "Woozy",
-      "rarity": "rare",
-      "file": "emotes/woozy.png"
-    },
-    {
-      "id": "unimpressed",
-      "name": "Unimpressed",
-      "rarity": "common",
-      "file": "emotes/unimpressed.png"
-    },
-    {
-      "id": "alien",
-      "name": "Alien",
-      "rarity": "epic",
-      "file": "emotes/alien.png"
-    },
-    {
-      "id": "unsure",
-      "name": "Unsure",
-      "rarity": "common",
-      "file": "emotes/unsure.png"
-    },
-    {
-      "id": "goofy",
-      "name": "Goofy",
-      "rarity": "rare",
-      "file": "emotes/goofy.png"
-    },
-    {
-      "id": "cringe",
-      "name": "Cringe",
-      "rarity": "rare",
-      "file": "emotes/cringe.png"
-    },
-    {
-      "id": "geek",
-      "name": "Geek",
-      "rarity": "epic",
-      "file": "emotes/geek.png"
-    },
-    {
-      "id": "squint-grin",
-      "name": "Squint Grin",
-      "rarity": "common",
-      "file": "emotes/squint-grin.png"
-    },
-    {
-      "id": "nervous",
-      "name": "Nervous",
-      "rarity": "common",
-      "file": "emotes/nervous.png"
-    },
-    {
-      "id": "gasp",
-      "name": "Gasp!",
-      "rarity": "common",
-      "file": "emotes/gasp.png"
-    },
-    {
-      "id": "aghast",
-      "name": "Aghast",
-      "rarity": "rare",
-      "file": "emotes/aghast.png"
-    },
-    {
-      "id": "raspberry",
-      "name": "Raspberry",
-      "rarity": "rare",
-      "file": "emotes/raspberry.png"
-    },
-    {
-      "id": "annoyed",
-      "name": "Annoyed",
-      "rarity": "default",
-      "file": "emotes/annoyed.png"
-    },
-    {
-      "id": "cheery",
-      "name": "Cheery",
-      "rarity": "common",
-      "file": "emotes/cheery.png"
-    },
-    {
-      "id": "smug",
-      "name": "Smug",
-      "rarity": "rare",
-      "file": "emotes/smug.png"
-    },
-    {
-      "id": "heart-eyes",
-      "name": "Heart Eyes",
-      "rarity": "epic",
-      "file": "emotes/heart-eyes.png"
-    },
-    {
-      "id": "thinking",
-      "name": "Thinking",
-      "rarity": "common",
-      "file": "emotes/thinking.png"
-    },
-    {
-      "id": "oh-my",
-      "name": "Oh My",
-      "rarity": "rare",
-      "file": "emotes/oh-my.png"
-    },
-    {
-      "id": "piggy",
-      "name": "Piggy",
-      "rarity": "epic",
-      "file": "emotes/piggy.png"
-    },
-    {
-      "id": "sad",
-      "name": "Sad",
-      "rarity": "common",
-      "file": "emotes/sad.png"
-    },
-    {
-      "id": "sneaky",
-      "name": "Sneaky",
-      "rarity": "rare",
-      "file": "emotes/sneaky.png"
-    },
-    {
-      "id": "knocked-out",
-      "name": "K.O.",
-      "rarity": "epic",
-      "file": "emotes/knocked-out.png"
-    },
-    {
-      "id": "thumbs-down",
-      "name": "Thumbs Down",
-      "rarity": "rare",
-      "file": "emotes/thumbs-down.png"
-    },
-    {
-      "id": "drool",
-      "name": "Drool",
-      "rarity": "common",
-      "file": "emotes/drool.png"
-    },
-    {
-      "id": "serious",
-      "name": "Serious",
-      "rarity": "common",
-      "file": "emotes/serious.png"
-    },
-    {
-      "id": "scheming",
-      "name": "Scheming",
-      "rarity": "rare",
-      "file": "emotes/scheming.png"
-    },
-    {
-      "id": "huh",
-      "name": "Huh?",
-      "rarity": "common",
-      "file": "emotes/huh.png"
-    },
-    {
-      "id": "teary",
-      "name": "Teary",
-      "rarity": "rare",
-      "file": "emotes/teary.png"
-    },
-    {
-      "id": "cheeky",
-      "name": "Cheeky",
-      "rarity": "common",
-      "file": "emotes/cheeky.png"
-    },
-    {
-      "id": "bonk",
-      "name": "Bonk",
-      "rarity": "epic",
-      "file": "emotes/bonk.png"
-    },
-    {
-      "id": "cat",
-      "name": "Cat",
-      "rarity": "epic",
-      "file": "emotes/cat.png"
-    },
-    {
-      "id": "grumpy",
-      "name": "Grumpy",
-      "rarity": "common",
-      "file": "emotes/grumpy.png"
-    },
-    {
-      "id": "sleepy",
-      "name": "Sleepy",
-      "rarity": "rare",
-      "file": "emotes/sleepy.png"
-    },
-    {
-      "id": "blah",
-      "name": "Blah!",
-      "rarity": "rare",
-      "file": "emotes/blah.png"
-    },
-    {
-      "id": "whistle",
-      "name": "Whistle",
-      "rarity": "rare",
-      "file": "emotes/whistle.png"
-    },
-    {
-      "id": "radioactive",
-      "name": "Radioactive",
-      "rarity": "mythic",
-      "file": "emotes/radioactive.png"
-    },
-    {
-      "id": "glum",
-      "name": "Glum",
-      "rarity": "common",
-      "file": "emotes/glum.png"
-    },
-    {
-      "id": "jamming",
-      "name": "Jamming",
-      "rarity": "epic",
-      "file": "emotes/jamming.png"
-    },
-    {
-      "id": "money",
-      "name": "Money",
-      "rarity": "mythic",
-      "file": "emotes/money.png"
-    },
-    {
-      "id": "snooze",
-      "name": "Snooze",
-      "rarity": "epic",
-      "file": "emotes/snooze.png"
-    },
-    {
-      "id": "biohazard",
-      "name": "Biohazard",
-      "rarity": "mythic",
-      "file": "emotes/biohazard.png"
-    },
-    {
-      "id": "for-you",
-      "name": "For You",
-      "rarity": "epic",
-      "file": "emotes/for-you.png"
-    },
-    {
-      "id": "clown",
-      "name": "Clown",
-      "rarity": "mythic",
-      "file": "emotes/clown.png"
-    },
-    {
-      "id": "little-angel",
-      "name": "Little Angel",
-      "rarity": "mythic",
-      "file": "emotes/little-angel.png"
-    },
-    {
-      "id": "call-me",
-      "name": "Call Me",
-      "rarity": "rare",
-      "file": "emotes/call-me.png"
-    },
-    {
-      "id": "smooch",
-      "name": "Smooch",
-      "rarity": "rare",
-      "file": "emotes/smooch.png"
-    },
-    {
-      "id": "puppy",
-      "name": "Puppy",
-      "rarity": "epic",
-      "file": "emotes/puppy.png"
-    },
-    {
-      "id": "devil",
-      "name": "Devil",
-      "rarity": "mythic",
-      "file": "emotes/devil.png"
-    },
-    {
-      "id": "shh",
-      "name": "Shh",
-      "rarity": "rare",
-      "file": "emotes/shh.png"
-    },
-    {
-      "id": "boss",
-      "name": "Boss",
-      "rarity": "epic",
-      "file": "emotes/boss.png"
-    },
-    {
-      "id": "no-comment",
-      "name": "No Comment",
-      "rarity": "rare",
-      "file": "emotes/no-comment.png"
-    },
-    {
-      "id": "moo",
-      "name": "Moo",
-      "rarity": "epic",
-      "file": "emotes/moo.png"
-    },
-    {
-      "id": "pirate",
-      "name": "Pirate",
-      "rarity": "mythic",
-      "file": "emotes/pirate.png"
-    },
-    {
-      "id": "sick",
-      "name": "Sick",
-      "rarity": "rare",
-      "file": "emotes/sick.png"
-    },
-    {
-      "id": "embarrassed",
-      "name": "Embarrassed",
-      "rarity": "common",
-      "file": "emotes/embarrassed.png"
-    },
-    {
-      "id": "masked",
-      "name": "Masked",
-      "rarity": "epic",
-      "file": "emotes/masked.png"
-    },
-    {
-      "id": "ouch",
-      "name": "Ouch",
-      "rarity": "rare",
-      "file": "emotes/ouch.png"
-    },
-    {
-      "id": "stop",
-      "name": "Stop",
-      "rarity": "epic",
-      "file": "emotes/stop.png"
-    },
-    {
-      "id": "bye-bye",
-      "name": "Bye Bye",
-      "rarity": "common",
-      "file": "emotes/bye-bye.png"
-    },
-    {
-      "id": "wave",
-      "name": "Wave",
-      "rarity": "default",
-      "file": "emotes/wave.png"
-    },
-    {
-      "id": "no-way",
-      "name": "No Way",
-      "rarity": "epic",
-      "file": "emotes/no-way.png"
-    },
-    {
-      "id": "builder",
-      "name": "Builder",
-      "rarity": "epic",
-      "file": "emotes/builder.png"
-    },
-    {
-      "id": "toothy-grin",
-      "name": "Toothy Grin",
-      "rarity": "common",
-      "file": "emotes/toothy-grin.png"
-    },
-    {
-      "id": "vampire",
-      "name": "Vampire",
-      "rarity": "mythic",
-      "file": "emotes/vampire.png"
-    },
-    {
-      "id": "wf-emberpeak-a",
-      "name": "Fury (Emberpeak)",
-      "rarity": "mythic",
-      "file": "emotes/wf-emberpeak-a.png"
-    },
-    {
-      "id": "wf-emberpeak-b",
-      "name": "Ha Ha Ha (Emberpeak)",
-      "rarity": "epic",
-      "file": "emotes/wf-emberpeak-b.png"
-    },
-    {
-      "id": "wf-magma-hollow-a",
-      "name": "Fireball (Magma Hollow)",
-      "rarity": "epic",
-      "file": "emotes/wf-magma-hollow-a.png"
-    },
-    {
-      "id": "wf-magma-hollow-b",
-      "name": "Big Yawn (Magma Hollow)",
-      "rarity": "epic",
-      "file": "emotes/wf-magma-hollow-b.png"
-    },
-    {
-      "id": "wf-cinder-ridge-a",
-      "name": "Smirk (Cinder Ridge)",
-      "rarity": "epic",
-      "file": "emotes/wf-cinder-ridge-a.png"
-    },
-    {
-      "id": "wf-cinder-ridge-b",
-      "name": "Facepalm (Cinder Ridge)",
-      "rarity": "epic",
-      "file": "emotes/wf-cinder-ridge-b.png"
-    },
-    {
-      "id": "wf-frostmere-a",
-      "name": "Ice Cold (Frostmere)",
-      "rarity": "mythic",
-      "file": "emotes/wf-frostmere-a.png"
-    },
-    {
-      "id": "wf-frostmere-b",
-      "name": "Frost Breath (Frostmere)",
-      "rarity": "epic",
-      "file": "emotes/wf-frostmere-b.png"
-    },
-    {
-      "id": "wf-glacier-deep-a",
-      "name": "Eek (Glacier Deep)",
-      "rarity": "epic",
-      "file": "emotes/wf-glacier-deep-a.png"
-    },
-    {
-      "id": "wf-glacier-deep-b",
-      "name": "Smitten (Glacier Deep)",
-      "rarity": "epic",
-      "file": "emotes/wf-glacier-deep-b.png"
-    },
-    {
-      "id": "wf-silver-tundra-a",
-      "name": "Majestic (Silver Tundra)",
-      "rarity": "epic",
-      "file": "emotes/wf-silver-tundra-a.png"
-    },
-    {
-      "id": "wf-silver-tundra-b",
-      "name": "Puzzled (Silver Tundra)",
-      "rarity": "epic",
-      "file": "emotes/wf-silver-tundra-b.png"
-    },
-    {
-      "id": "wf-verdant-coil-a",
-      "name": "Dragon Nap (Verdant Coil)",
-      "rarity": "epic",
-      "file": "emotes/wf-verdant-coil-a.png"
-    },
-    {
-      "id": "wf-verdant-coil-b",
-      "name": "Thumbs Up (Verdant Coil)",
-      "rarity": "epic",
-      "file": "emotes/wf-verdant-coil-b.png"
-    },
-    {
-      "id": "wf-feather-canopy-a",
-      "name": "Party (Feather Canopy)",
-      "rarity": "epic",
-      "file": "emotes/wf-feather-canopy-a.png"
-    },
-    {
-      "id": "wf-feather-canopy-b",
-      "name": "Sing Along (Feather Canopy)",
-      "rarity": "epic",
-      "file": "emotes/wf-feather-canopy-b.png"
-    },
-    {
-      "id": "wf-thorn-maze-a",
-      "name": "Giggle (Thorn Maze)",
-      "rarity": "epic",
-      "file": "emotes/wf-thorn-maze-a.png"
-    },
-    {
-      "id": "wf-thorn-maze-b",
-      "name": "Bawl (Thorn Maze)",
-      "rarity": "epic",
-      "file": "emotes/wf-thorn-maze-b.png"
-    },
-    {
-      "id": "wf-stormreach-a",
-      "name": "Zapped (Stormreach)",
-      "rarity": "epic",
-      "file": "emotes/wf-stormreach-a.png"
-    },
-    {
-      "id": "wf-stormreach-b",
-      "name": "Thunder Rage (Stormreach)",
-      "rarity": "mythic",
-      "file": "emotes/wf-stormreach-b.png"
-    },
-    {
-      "id": "wf-tide-abyss-a",
-      "name": "Waterworks (Tide Abyss)",
-      "rarity": "epic",
-      "file": "emotes/wf-tide-abyss-a.png"
-    },
-    {
-      "id": "wf-tide-abyss-b",
-      "name": "Bubble (Tide Abyss)",
-      "rarity": "epic",
-      "file": "emotes/wf-tide-abyss-b.png"
-    },
-    {
-      "id": "wf-gale-spire-a",
-      "name": "Salute (Gale Spire)",
-      "rarity": "mythic",
-      "file": "emotes/wf-gale-spire-a.png"
-    },
-    {
-      "id": "wf-gale-spire-b",
-      "name": "Wink Wink (Gale Spire)",
-      "rarity": "epic",
-      "file": "emotes/wf-gale-spire-b.png"
-    },
-    {
-      "id": "wf-umbral-depths-a",
-      "name": "Menace (Umbral Depths)",
-      "rarity": "mythic",
-      "file": "emotes/wf-umbral-depths-a.png"
-    },
-    {
-      "id": "wf-umbral-depths-b",
-      "name": "Lurk (Umbral Depths)",
-      "rarity": "epic",
-      "file": "emotes/wf-umbral-depths-b.png"
-    },
-    {
-      "id": "wf-bone-hollow-a",
-      "name": "Rattled (Bone Hollow)",
-      "rarity": "epic",
-      "file": "emotes/wf-bone-hollow-a.png"
-    },
-    {
-      "id": "wf-bone-hollow-b",
-      "name": "Cackle (Bone Hollow)",
-      "rarity": "mythic",
-      "file": "emotes/wf-bone-hollow-b.png"
-    },
-    {
-      "id": "wf-gloom-marsh-a",
-      "name": "Three Heads? (Gloom Marsh)",
-      "rarity": "epic",
-      "file": "emotes/wf-gloom-marsh-a.png"
-    },
-    {
-      "id": "wf-gloom-marsh-b",
-      "name": "Seeing Stars (Gloom Marsh)",
-      "rarity": "mythic",
-      "file": "emotes/wf-gloom-marsh-b.png"
-    },
-    {
-      "id": "wf-crystal-cavern-a",
-      "name": "Starstruck (Crystal Cavern)",
-      "rarity": "mythic",
-      "file": "emotes/wf-crystal-cavern-a.png"
-    },
-    {
-      "id": "wf-crystal-cavern-b",
-      "name": "Gasp (Crystal Cavern)",
-      "rarity": "epic",
-      "file": "emotes/wf-crystal-cavern-b.png"
-    },
-    {
-      "id": "wf-ember-imp",
-      "name": "Ember Imp",
-      "rarity": "common",
-      "file": "emotes/wf-ember-imp.png"
-    },
-    {
-      "id": "wf-fire-griffin",
-      "name": "Fire Griffin",
-      "rarity": "rare",
-      "file": "emotes/wf-fire-griffin.png"
-    },
-    {
-      "id": "wf-magma-tortoise",
-      "name": "Magma Tortoise",
-      "rarity": "common",
-      "file": "emotes/wf-magma-tortoise.png"
-    },
-    {
-      "id": "wf-ruby-slug",
-      "name": "Ruby Slug",
-      "rarity": "rare",
-      "file": "emotes/wf-ruby-slug.png"
-    },
-    {
-      "id": "wf-fire-wisp",
-      "name": "Fire Wisp",
-      "rarity": "common",
-      "file": "emotes/wf-fire-wisp.png"
-    },
-    {
-      "id": "wf-ash-moth",
-      "name": "Ash Moth",
-      "rarity": "rare",
-      "file": "emotes/wf-ash-moth.png"
-    },
-    {
-      "id": "wf-snow-hare",
-      "name": "Snow Hare",
-      "rarity": "common",
-      "file": "emotes/wf-snow-hare.png"
-    },
-    {
-      "id": "wf-frost-owl",
-      "name": "Frost Owl",
-      "rarity": "rare",
-      "file": "emotes/wf-frost-owl.png"
-    },
-    {
-      "id": "wf-penguin-brute",
-      "name": "Penguin Brute",
-      "rarity": "common",
-      "file": "emotes/wf-penguin-brute.png"
-    },
-    {
-      "id": "wf-crystal-narwhal",
-      "name": "Crystal Narwhal",
-      "rarity": "rare",
-      "file": "emotes/wf-crystal-narwhal.png"
-    },
-    {
-      "id": "wf-snow-lynx",
-      "name": "Snow Lynx",
-      "rarity": "common",
-      "file": "emotes/wf-snow-lynx.png"
-    },
-    {
-      "id": "wf-frost-yeti",
-      "name": "Frost Yeti",
-      "rarity": "rare",
-      "file": "emotes/wf-frost-yeti.png"
-    },
-    {
-      "id": "wf-moss-bear",
-      "name": "Moss Bear",
-      "rarity": "common",
-      "file": "emotes/wf-moss-bear.png"
-    },
-    {
-      "id": "wf-forest-unicorn",
-      "name": "Forest Unicorn",
-      "rarity": "rare",
-      "file": "emotes/wf-forest-unicorn.png"
-    },
-    {
-      "id": "wf-mushroom-myconid-sprite",
-      "name": "Mushroom Myconid Sprite",
-      "rarity": "common",
-      "file": "emotes/wf-mushroom-myconid-sprite.png"
-    },
-    {
-      "id": "wf-jungle-toad",
-      "name": "Jungle Toad",
-      "rarity": "rare",
-      "file": "emotes/wf-jungle-toad.png"
-    },
-    {
-      "id": "wf-thorn-hedgehog",
-      "name": "Thorn Hedgehog",
-      "rarity": "common",
-      "file": "emotes/wf-thorn-hedgehog.png"
-    },
-    {
-      "id": "wf-rose-crowned-dryad",
-      "name": "Rose Crowned Dryad",
-      "rarity": "rare",
-      "file": "emotes/wf-rose-crowned-dryad.png"
-    },
-    {
-      "id": "wf-thunder-ram",
-      "name": "Thunder Ram",
-      "rarity": "common",
-      "file": "emotes/wf-thunder-ram.png"
-    },
-    {
-      "id": "wf-storm-crow",
-      "name": "Storm Crow",
-      "rarity": "rare",
-      "file": "emotes/wf-storm-crow.png"
-    },
-    {
-      "id": "wf-tide-anglerfish",
-      "name": "Tide Anglerfish",
-      "rarity": "common",
-      "file": "emotes/wf-tide-anglerfish.png"
-    },
-    {
-      "id": "wf-ghost-nautilus",
-      "name": "Ghost Nautilus",
-      "rarity": "rare",
-      "file": "emotes/wf-ghost-nautilus.png"
-    },
-    {
-      "id": "wf-cloud-sheep",
-      "name": "Cloud Sheep",
-      "rarity": "common",
-      "file": "emotes/wf-cloud-sheep.png"
-    },
-    {
-      "id": "wf-gale-hawk",
-      "name": "Gale Hawk",
-      "rarity": "rare",
-      "file": "emotes/wf-gale-hawk.png"
-    },
-    {
-      "id": "wf-shadow-panther",
-      "name": "Shadow Panther",
-      "rarity": "common",
-      "file": "emotes/wf-shadow-panther.png"
-    },
-    {
-      "id": "wf-umbral-moth",
-      "name": "Umbral Moth",
-      "rarity": "rare",
-      "file": "emotes/wf-umbral-moth.png"
-    },
-    {
-      "id": "wf-bone-raven",
-      "name": "Bone Raven",
-      "rarity": "common",
-      "file": "emotes/wf-bone-raven.png"
-    },
-    {
-      "id": "wf-skeleton-warrior",
-      "name": "Skeleton Warrior",
-      "rarity": "rare",
-      "file": "emotes/wf-skeleton-warrior.png"
-    },
-    {
-      "id": "wf-gloom-slime",
-      "name": "Gloom Slime",
-      "rarity": "common",
-      "file": "emotes/wf-gloom-slime.png"
-    },
-    {
-      "id": "wf-bog-frog",
-      "name": "Bog Frog",
-      "rarity": "rare",
-      "file": "emotes/wf-bog-frog.png"
-    },
-    {
-      "id": "wf-crystal-beetle",
-      "name": "Crystal Beetle",
-      "rarity": "common",
-      "file": "emotes/wf-crystal-beetle.png"
-    },
-    {
-      "id": "wf-geode-spirit",
-      "name": "Geode Spirit",
-      "rarity": "rare",
-      "file": "emotes/wf-geode-spirit.png"
-    }
-  ]
+ "avatars": [
+  {
+   "id": "shadow",
+   "name": "Shadow",
+   "rarity": "default",
+   "file": "avatars/shadow.png"
+  },
+  {
+   "id": "galaxy-fox",
+   "name": "Galaxy Fox",
+   "rarity": "mythic",
+   "file": "avatars/galaxy-fox.png"
+  },
+  {
+   "id": "hog-fuzzy-coat",
+   "name": "Fuzzy Coat",
+   "rarity": "common",
+   "file": "avatars/hog-fuzzy-coat.png"
+  },
+  {
+   "id": "hog-gallery-portrait",
+   "name": "Gallery Portrait",
+   "rarity": "rare",
+   "file": "avatars/hog-gallery-portrait.png"
+  },
+  {
+   "id": "hog-classic",
+   "name": "Classic",
+   "rarity": "rare",
+   "file": "avatars/hog-classic.png"
+  },
+  {
+   "id": "dj-panda",
+   "name": "DJ Panda",
+   "rarity": "epic",
+   "file": "avatars/dj-panda.png"
+  },
+  {
+   "id": "hog-ember-spikes",
+   "name": "Ember Spikes",
+   "rarity": "rare",
+   "file": "avatars/hog-ember-spikes.png"
+  },
+  {
+   "id": "hog-blue-sweater",
+   "name": "Blue Sweater",
+   "rarity": "rare",
+   "file": "avatars/hog-blue-sweater.png"
+  },
+  {
+   "id": "hog-ghost-sketch",
+   "name": "Ghost Sketch",
+   "rarity": "rare",
+   "file": "avatars/hog-ghost-sketch.png"
+  },
+  {
+   "id": "hog-ink-portrait",
+   "name": "Ink Portrait",
+   "rarity": "rare",
+   "file": "avatars/hog-ink-portrait.png"
+  },
+  {
+   "id": "birdie",
+   "name": "Birdie",
+   "rarity": "default",
+   "file": "avatars/birdie.png"
+  },
+  {
+   "id": "hog-armored-knight",
+   "name": "Armored Knight",
+   "rarity": "epic",
+   "file": "avatars/hog-armored-knight.png"
+  },
+  {
+   "id": "hog-steampunk",
+   "name": "Steampunk",
+   "rarity": "epic",
+   "file": "avatars/hog-steampunk.png"
+  },
+  {
+   "id": "hog-red-coat",
+   "name": "Red Coat",
+   "rarity": "rare",
+   "file": "avatars/hog-red-coat.png"
+  },
+  {
+   "id": "hog-stained-glass",
+   "name": "Stained Glass",
+   "rarity": "epic",
+   "file": "avatars/hog-stained-glass.png"
+  },
+  {
+   "id": "little-green",
+   "name": "Little Green",
+   "rarity": "common",
+   "file": "avatars/little-green.png"
+  },
+  {
+   "id": "hog-pencil-hog",
+   "name": "Pencil Hog",
+   "rarity": "rare",
+   "file": "avatars/hog-pencil-hog.png"
+  },
+  {
+   "id": "hog-laser-blaster",
+   "name": "Laser Blaster",
+   "rarity": "epic",
+   "file": "avatars/hog-laser-blaster.png"
+  },
+  {
+   "id": "hog-spirit-mandala",
+   "name": "Spirit Mandala",
+   "rarity": "mythic",
+   "file": "avatars/hog-spirit-mandala.png"
+  },
+  {
+   "id": "neon-fox",
+   "name": "Neon Fox",
+   "rarity": "default",
+   "file": "avatars/neon-fox.png"
+  },
+  {
+   "id": "hog-neon-visor",
+   "name": "Neon Visor",
+   "rarity": "mythic",
+   "file": "avatars/hog-neon-visor.png"
+  },
+  {
+   "id": "hog-little-sepia",
+   "name": "Little Sepia",
+   "rarity": "common",
+   "file": "avatars/hog-little-sepia.png"
+  },
+  {
+   "id": "hog-tribal-hog",
+   "name": "Tribal Hog",
+   "rarity": "common",
+   "file": "avatars/hog-tribal-hog.png"
+  },
+  {
+   "id": "hog-neon-runner",
+   "name": "Neon Runner",
+   "rarity": "epic",
+   "file": "avatars/hog-neon-runner.png"
+  },
+  {
+   "id": "diamond-birdie",
+   "name": "Diamond Birdie",
+   "rarity": "epic",
+   "file": "avatars/diamond-birdie.png"
+  },
+  {
+   "id": "hog-doll-eyes",
+   "name": "Doll Eyes",
+   "rarity": "common",
+   "file": "avatars/hog-doll-eyes.png"
+  },
+  {
+   "id": "hog-street-style",
+   "name": "Street Style",
+   "rarity": "rare",
+   "file": "avatars/hog-street-style.png"
+  },
+  {
+   "id": "hog-glow-keeper",
+   "name": "Glow Keeper",
+   "rarity": "epic",
+   "file": "avatars/hog-glow-keeper.png"
+  },
+  {
+   "id": "hog-swordmaster",
+   "name": "Swordmaster",
+   "rarity": "epic",
+   "file": "avatars/hog-swordmaster.png"
+  },
+  {
+   "id": "captain",
+   "name": "Captain",
+   "rarity": "default",
+   "file": "avatars/captain.png"
+  },
+  {
+   "id": "hog-studded-jacket",
+   "name": "Studded Jacket",
+   "rarity": "common",
+   "file": "avatars/hog-studded-jacket.png"
+  },
+  {
+   "id": "hog-black-leather",
+   "name": "Black Leather",
+   "rarity": "common",
+   "file": "avatars/hog-black-leather.png"
+  },
+  {
+   "id": "hog-mushroom-glen",
+   "name": "Mushroom Glen",
+   "rarity": "rare",
+   "file": "avatars/hog-mushroom-glen.png"
+  },
+  {
+   "id": "jade",
+   "name": "Jade",
+   "rarity": "default",
+   "file": "avatars/jade.png"
+  },
+  {
+   "id": "hog-lilac-gown",
+   "name": "Lilac Gown",
+   "rarity": "common",
+   "file": "avatars/hog-lilac-gown.png"
+  },
+  {
+   "id": "hog-office-hog",
+   "name": "Office Hog",
+   "rarity": "rare",
+   "file": "avatars/hog-office-hog.png"
+  },
+  {
+   "id": "hog-leather-scout",
+   "name": "Leather Scout",
+   "rarity": "epic",
+   "file": "avatars/hog-leather-scout.png"
+  },
+  {
+   "id": "hog-teacup",
+   "name": "Teacup",
+   "rarity": "common",
+   "file": "avatars/hog-teacup.png"
+  },
+  {
+   "id": "storm-viking",
+   "name": "Storm Viking",
+   "rarity": "epic",
+   "file": "avatars/storm-viking.png"
+  },
+  {
+   "id": "hog-flat-cap",
+   "name": "Flat Cap",
+   "rarity": "rare",
+   "file": "avatars/hog-flat-cap.png"
+  },
+  {
+   "id": "hog-spike-burst",
+   "name": "Spike Burst",
+   "rarity": "common",
+   "file": "avatars/hog-spike-burst.png"
+  },
+  {
+   "id": "hog-sunburst",
+   "name": "Sunburst",
+   "rarity": "rare",
+   "file": "avatars/hog-sunburst.png"
+  },
+  {
+   "id": "hog-old-master",
+   "name": "Old Master",
+   "rarity": "common",
+   "file": "avatars/hog-old-master.png"
+  },
+  {
+   "id": "cool-cat",
+   "name": "Cool Cat",
+   "rarity": "default",
+   "file": "avatars/cool-cat.png"
+  },
+  {
+   "id": "hog-golden-fleece",
+   "name": "Golden Fleece",
+   "rarity": "rare",
+   "file": "avatars/hog-golden-fleece.png"
+  },
+  {
+   "id": "hog-skater",
+   "name": "Skater",
+   "rarity": "common",
+   "file": "avatars/hog-skater.png"
+  },
+  {
+   "id": "hog-forest-warrior",
+   "name": "Forest Warrior",
+   "rarity": "epic",
+   "file": "avatars/hog-forest-warrior.png"
+  },
+  {
+   "id": "pirate",
+   "name": "Pirate",
+   "rarity": "default",
+   "file": "avatars/pirate.png"
+  },
+  {
+   "id": "hog-toy-hog",
+   "name": "Toy Hog",
+   "rarity": "common",
+   "file": "avatars/hog-toy-hog.png"
+  },
+  {
+   "id": "hog-tinkerer",
+   "name": "Tinkerer",
+   "rarity": "common",
+   "file": "avatars/hog-tinkerer.png"
+  },
+  {
+   "id": "hog-goggle-pilot",
+   "name": "Goggle Pilot",
+   "rarity": "epic",
+   "file": "avatars/hog-goggle-pilot.png"
+  },
+  {
+   "id": "hog-rocker",
+   "name": "Rocker",
+   "rarity": "common",
+   "file": "avatars/hog-rocker.png"
+  },
+  {
+   "id": "viking",
+   "name": "Viking",
+   "rarity": "default",
+   "file": "avatars/viking.png"
+  },
+  {
+   "id": "hog-red-dress",
+   "name": "Red Dress",
+   "rarity": "common",
+   "file": "avatars/hog-red-dress.png"
+  },
+  {
+   "id": "hog-night-garden",
+   "name": "Night Garden",
+   "rarity": "rare",
+   "file": "avatars/hog-night-garden.png"
+  },
+  {
+   "id": "hog-teal-punk",
+   "name": "Teal Punk",
+   "rarity": "epic",
+   "file": "avatars/hog-teal-punk.png"
+  },
+  {
+   "id": "hog-filigree",
+   "name": "Filigree",
+   "rarity": "epic",
+   "file": "avatars/hog-filigree.png"
+  },
+  {
+   "id": "ace",
+   "name": "Ace",
+   "rarity": "default",
+   "file": "avatars/ace.png"
+  },
+  {
+   "id": "hog-red-suit",
+   "name": "Red Suit",
+   "rarity": "rare",
+   "file": "avatars/hog-red-suit.png"
+  },
+  {
+   "id": "hog-daydreamer",
+   "name": "Daydreamer",
+   "rarity": "rare",
+   "file": "avatars/hog-daydreamer.png"
+  },
+  {
+   "id": "hog-ranger",
+   "name": "Ranger",
+   "rarity": "epic",
+   "file": "avatars/hog-ranger.png"
+  },
+  {
+   "id": "hog-silver-classic",
+   "name": "Silver Classic",
+   "rarity": "rare",
+   "file": "avatars/hog-silver-classic.png"
+  },
+  {
+   "id": "phantom",
+   "name": "Phantom",
+   "rarity": "mythic",
+   "file": "avatars/phantom.png"
+  },
+  {
+   "id": "hog-crowned-king",
+   "name": "Crowned King",
+   "rarity": "mythic",
+   "file": "avatars/hog-crowned-king.png"
+  },
+  {
+   "id": "hog-cool-sketch",
+   "name": "Cool Sketch",
+   "rarity": "rare",
+   "file": "avatars/hog-cool-sketch.png"
+  },
+  {
+   "id": "hog-space-mechanic",
+   "name": "Space Mechanic",
+   "rarity": "epic",
+   "file": "avatars/hog-space-mechanic.png"
+  },
+  {
+   "id": "astro",
+   "name": "Astro",
+   "rarity": "default",
+   "file": "avatars/astro.png"
+  },
+  {
+   "id": "hog-biker",
+   "name": "Biker",
+   "rarity": "rare",
+   "file": "avatars/hog-biker.png"
+  },
+  {
+   "id": "hog-yellow-collar",
+   "name": "Yellow Collar",
+   "rarity": "rare",
+   "file": "avatars/hog-yellow-collar.png"
+  },
+  {
+   "id": "hog-wild-spikes",
+   "name": "Wild Spikes",
+   "rarity": "rare",
+   "file": "avatars/hog-wild-spikes.png"
+  },
+  {
+   "id": "hog-red-scarf",
+   "name": "Red Scarf",
+   "rarity": "common",
+   "file": "avatars/hog-red-scarf.png"
+  },
+  {
+   "id": "bolt",
+   "name": "Bolt",
+   "rarity": "default",
+   "file": "avatars/bolt.png"
+  },
+  {
+   "id": "hog-shades",
+   "name": "Shades",
+   "rarity": "common",
+   "file": "avatars/hog-shades.png"
+  },
+  {
+   "id": "hog-spear-runner",
+   "name": "Spear Runner",
+   "rarity": "common",
+   "file": "avatars/hog-spear-runner.png"
+  },
+  {
+   "id": "hog-midnight",
+   "name": "Midnight",
+   "rarity": "rare",
+   "file": "avatars/hog-midnight.png"
+  },
+  {
+   "id": "hog-rainbow-meadow",
+   "name": "Rainbow Meadow",
+   "rarity": "common",
+   "file": "avatars/hog-rainbow-meadow.png"
+  },
+  {
+   "id": "norseman",
+   "name": "Norseman",
+   "rarity": "epic",
+   "file": "avatars/norseman.png"
+  },
+  {
+   "id": "hog-jungle-brawler",
+   "name": "Jungle Brawler",
+   "rarity": "epic",
+   "file": "avatars/hog-jungle-brawler.png"
+  },
+  {
+   "id": "hog-book-nap",
+   "name": "Book Nap",
+   "rarity": "common",
+   "file": "avatars/hog-book-nap.png"
+  },
+  {
+   "id": "hog-mushroom-hog",
+   "name": "Mushroom Hog",
+   "rarity": "common",
+   "file": "avatars/hog-mushroom-hog.png"
+  },
+  {
+   "id": "monster",
+   "name": "Monster",
+   "rarity": "epic",
+   "file": "avatars/monster.png"
+  },
+  {
+   "id": "hog-shadow-glow",
+   "name": "Shadow Glow",
+   "rarity": "epic",
+   "file": "avatars/hog-shadow-glow.png"
+  },
+  {
+   "id": "hog-woodland-path",
+   "name": "Woodland Path",
+   "rarity": "common",
+   "file": "avatars/hog-woodland-path.png"
+  },
+  {
+   "id": "hog-temple-guardian",
+   "name": "Temple Guardian",
+   "rarity": "epic",
+   "file": "avatars/hog-temple-guardian.png"
+  },
+  {
+   "id": "hog-bowler-hat",
+   "name": "Bowler Hat",
+   "rarity": "rare",
+   "file": "avatars/hog-bowler-hat.png"
+  },
+  {
+   "id": "crimson",
+   "name": "Crimson",
+   "rarity": "default",
+   "file": "avatars/crimson.png"
+  },
+  {
+   "id": "hog-wild-hunter",
+   "name": "Wild Hunter",
+   "rarity": "epic",
+   "file": "avatars/hog-wild-hunter.png"
+  },
+  {
+   "id": "hog-ink-spikes",
+   "name": "Ink Spikes",
+   "rarity": "common",
+   "file": "avatars/hog-ink-spikes.png"
+  },
+  {
+   "id": "hog-royal-portrait",
+   "name": "Royal Portrait",
+   "rarity": "common",
+   "file": "avatars/hog-royal-portrait.png"
+  },
+  {
+   "id": "hog-rebel",
+   "name": "Rebel",
+   "rarity": "rare",
+   "file": "avatars/hog-rebel.png"
+  },
+  {
+   "id": "gold-shadow",
+   "name": "Gold Shadow",
+   "rarity": "epic",
+   "file": "avatars/gold-shadow.png"
+  },
+  {
+   "id": "hog-golden-halo",
+   "name": "Golden Halo",
+   "rarity": "common",
+   "file": "avatars/hog-golden-halo.png"
+  },
+  {
+   "id": "hog-brown-suit",
+   "name": "Brown Suit",
+   "rarity": "rare",
+   "file": "avatars/hog-brown-suit.png"
+  },
+  {
+   "id": "hog-sorcerer",
+   "name": "Sorcerer",
+   "rarity": "mythic",
+   "file": "avatars/hog-sorcerer.png"
+  },
+  {
+   "id": "bear-pro",
+   "name": "Bear Pro",
+   "rarity": "default",
+   "file": "avatars/bear-pro.png"
+  },
+  {
+   "id": "hog-white-shades",
+   "name": "White Shades",
+   "rarity": "rare",
+   "file": "avatars/hog-white-shades.png"
+  },
+  {
+   "id": "hog-dapper",
+   "name": "Dapper",
+   "rarity": "common",
+   "file": "avatars/hog-dapper.png"
+  },
+  {
+   "id": "hog-bat-wings",
+   "name": "Bat Wings",
+   "rarity": "rare",
+   "file": "avatars/hog-bat-wings.png"
+  },
+  {
+   "id": "hog-adventurer",
+   "name": "Adventurer",
+   "rarity": "common",
+   "file": "avatars/hog-adventurer.png"
+  },
+  {
+   "id": "skye",
+   "name": "Skye",
+   "rarity": "default",
+   "file": "avatars/skye.png"
+  },
+  {
+   "id": "hog-red-kimono",
+   "name": "Red Kimono",
+   "rarity": "common",
+   "file": "avatars/hog-red-kimono.png"
+  },
+  {
+   "id": "hog-tweed-gent",
+   "name": "Tweed Gent",
+   "rarity": "common",
+   "file": "avatars/hog-tweed-gent.png"
+  },
+  {
+   "id": "hog-sitting-pretty",
+   "name": "Sitting Pretty",
+   "rarity": "rare",
+   "file": "avatars/hog-sitting-pretty.png"
+  },
+  {
+   "id": "hog-cupboard-reader",
+   "name": "Cupboard Reader",
+   "rarity": "rare",
+   "file": "avatars/hog-cupboard-reader.png"
+  },
+  {
+   "id": "royal-ace",
+   "name": "Royal Ace",
+   "rarity": "rare",
+   "file": "avatars/royal-ace.png"
+  },
+  {
+   "id": "hog-blossom",
+   "name": "Blossom",
+   "rarity": "common",
+   "file": "avatars/hog-blossom.png"
+  },
+  {
+   "id": "hog-professor",
+   "name": "Professor",
+   "rarity": "rare",
+   "file": "avatars/hog-professor.png"
+  },
+  {
+   "id": "hog-hoodie",
+   "name": "Hoodie",
+   "rarity": "rare",
+   "file": "avatars/hog-hoodie.png"
+  },
+  {
+   "id": "night-wolf",
+   "name": "Night Wolf",
+   "rarity": "default",
+   "file": "avatars/night-wolf.png"
+  },
+  {
+   "id": "hog-fur-collar",
+   "name": "Fur Collar",
+   "rarity": "common",
+   "file": "avatars/hog-fur-collar.png"
+  },
+  {
+   "id": "hog-librarian",
+   "name": "Librarian",
+   "rarity": "common",
+   "file": "avatars/hog-librarian.png"
+  },
+  {
+   "id": "hog-frost-etching",
+   "name": "Frost Etching",
+   "rarity": "common",
+   "file": "avatars/hog-frost-etching.png"
+  },
+  {
+   "id": "hog-night-prowler",
+   "name": "Night Prowler",
+   "rarity": "common",
+   "file": "avatars/hog-night-prowler.png"
+  },
+  {
+   "id": "owl-wing",
+   "name": "Owl Wing",
+   "rarity": "default",
+   "file": "avatars/owl-wing.png"
+  },
+  {
+   "id": "hog-gentleman",
+   "name": "Gentleman",
+   "rarity": "common",
+   "file": "avatars/hog-gentleman.png"
+  },
+  {
+   "id": "hog-cyber-alley",
+   "name": "Cyber Alley",
+   "rarity": "rare",
+   "file": "avatars/hog-cyber-alley.png"
+  },
+  {
+   "id": "hog-golden-queen",
+   "name": "Golden Queen",
+   "rarity": "mythic",
+   "file": "avatars/hog-golden-queen.png"
+  },
+  {
+   "id": "hog-rain-hat",
+   "name": "Rain Hat",
+   "rarity": "rare",
+   "file": "avatars/hog-rain-hat.png"
+  },
+  {
+   "id": "inferno-sentinel",
+   "name": "Inferno Sentinel",
+   "rarity": "rare",
+   "file": "avatars/inferno-sentinel.png"
+  },
+  {
+   "id": "hog-banker",
+   "name": "Banker",
+   "rarity": "common",
+   "file": "avatars/hog-banker.png"
+  },
+  {
+   "id": "hog-astronaut",
+   "name": "Astronaut",
+   "rarity": "epic",
+   "file": "avatars/hog-astronaut.png"
+  },
+  {
+   "id": "hog-hedgehog-sage",
+   "name": "Hedgehog Sage",
+   "rarity": "common",
+   "file": "avatars/hog-hedgehog-sage.png"
+  },
+  {
+   "id": "hog-iron-snout",
+   "name": "Iron Snout",
+   "rarity": "common",
+   "file": "avatars/hog-iron-snout.png"
+  },
+  {
+   "id": "grizzly",
+   "name": "Grizzly",
+   "rarity": "rare",
+   "file": "avatars/grizzly.png"
+  },
+  {
+   "id": "hog-fluffball",
+   "name": "Fluffball",
+   "rarity": "common",
+   "file": "avatars/hog-fluffball.png"
+  },
+  {
+   "id": "hog-book-nook",
+   "name": "Book Nook",
+   "rarity": "rare",
+   "file": "avatars/hog-book-nook.png"
+  },
+  {
+   "id": "hog-mystic-mane",
+   "name": "Mystic Mane",
+   "rarity": "epic",
+   "file": "avatars/hog-mystic-mane.png"
+  },
+  {
+   "id": "violet",
+   "name": "Violet",
+   "rarity": "default",
+   "file": "avatars/violet.png"
+  },
+  {
+   "id": "hog-silk-robe",
+   "name": "Silk Robe",
+   "rarity": "rare",
+   "file": "avatars/hog-silk-robe.png"
+  },
+  {
+   "id": "hog-lava-walker",
+   "name": "Lava Walker",
+   "rarity": "epic",
+   "file": "avatars/hog-lava-walker.png"
+  },
+  {
+   "id": "hog-ball-gown",
+   "name": "Ball Gown",
+   "rarity": "rare",
+   "file": "avatars/hog-ball-gown.png"
+  },
+  {
+   "id": "hog-fiesta",
+   "name": "Fiesta",
+   "rarity": "mythic",
+   "file": "avatars/hog-fiesta.png"
+  },
+  {
+   "id": "sentinel",
+   "name": "Sentinel",
+   "rarity": "default",
+   "file": "avatars/sentinel.png"
+  },
+  {
+   "id": "hog-watercolor",
+   "name": "Watercolor",
+   "rarity": "rare",
+   "file": "avatars/hog-watercolor.png"
+  },
+  {
+   "id": "hog-gold-mech",
+   "name": "Gold Mech",
+   "rarity": "epic",
+   "file": "avatars/hog-gold-mech.png"
+  },
+  {
+   "id": "hog-green-jacket",
+   "name": "Green Jacket",
+   "rarity": "common",
+   "file": "avatars/hog-green-jacket.png"
+  },
+  {
+   "id": "hog-leather-ranger",
+   "name": "Leather Ranger",
+   "rarity": "rare",
+   "file": "avatars/hog-leather-ranger.png"
+  },
+  {
+   "id": "groovy",
+   "name": "Groovy",
+   "rarity": "rare",
+   "file": "avatars/groovy.png"
+  },
+  {
+   "id": "hog-red-eye-visor",
+   "name": "Red Eye Visor",
+   "rarity": "epic",
+   "file": "avatars/hog-red-eye-visor.png"
+  },
+  {
+   "id": "hog-top-hat",
+   "name": "Top Hat",
+   "rarity": "common",
+   "file": "avatars/hog-top-hat.png"
+  },
+  {
+   "id": "hog-cyber-goggles",
+   "name": "Cyber Goggles",
+   "rarity": "epic",
+   "file": "avatars/hog-cyber-goggles.png"
+  },
+  {
+   "id": "cowgirl",
+   "name": "Cowgirl",
+   "rarity": "rare",
+   "file": "avatars/cowgirl.png"
+  },
+  {
+   "id": "hog-lavender-puff",
+   "name": "Lavender Puff",
+   "rarity": "epic",
+   "file": "avatars/hog-lavender-puff.png"
+  },
+  {
+   "id": "hog-business-ink",
+   "name": "Business Ink",
+   "rarity": "common",
+   "file": "avatars/hog-business-ink.png"
+  },
+  {
+   "id": "hog-study-nook",
+   "name": "Study Nook",
+   "rarity": "common",
+   "file": "avatars/hog-study-nook.png"
+  },
+  {
+   "id": "hog-kimono",
+   "name": "Kimono",
+   "rarity": "rare",
+   "file": "avatars/hog-kimono.png"
+  },
+  {
+   "id": "cyber-cat",
+   "name": "Cyber Cat",
+   "rarity": "rare",
+   "file": "avatars/cyber-cat.png"
+  },
+  {
+   "id": "hog-waistcoat",
+   "name": "Waistcoat",
+   "rarity": "rare",
+   "file": "avatars/hog-waistcoat.png"
+  },
+  {
+   "id": "hog-mandala",
+   "name": "Mandala",
+   "rarity": "mythic",
+   "file": "avatars/hog-mandala.png"
+  },
+  {
+   "id": "hog-super-hog",
+   "name": "Super Hog",
+   "rarity": "rare",
+   "file": "avatars/hog-super-hog.png"
+  },
+  {
+   "id": "hog-spotlight",
+   "name": "Spotlight",
+   "rarity": "common",
+   "file": "avatars/hog-spotlight.png"
+  },
+  {
+   "id": "robo",
+   "name": "Robo",
+   "rarity": "common",
+   "file": "avatars/robo.png"
+  },
+  {
+   "id": "hog-mariachi",
+   "name": "Mariachi",
+   "rarity": "mythic",
+   "file": "avatars/hog-mariachi.png"
+  },
+  {
+   "id": "hog-hokusai-hog",
+   "name": "Hokusai Hog",
+   "rarity": "rare",
+   "file": "avatars/hog-hokusai-hog.png"
+  },
+  {
+   "id": "hog-cosmic-rider",
+   "name": "Cosmic Rider",
+   "rarity": "epic",
+   "file": "avatars/hog-cosmic-rider.png"
+  },
+  {
+   "id": "reaper",
+   "name": "Reaper",
+   "rarity": "mythic",
+   "file": "avatars/reaper.png"
+  },
+  {
+   "id": "hog-ukiyo-e",
+   "name": "Ukiyo-e",
+   "rarity": "common",
+   "file": "avatars/hog-ukiyo-e.png"
+  },
+  {
+   "id": "hog-wanderer",
+   "name": "Wanderer",
+   "rarity": "common",
+   "file": "avatars/hog-wanderer.png"
+  },
+  {
+   "id": "hog-bookworm",
+   "name": "Bookworm",
+   "rarity": "common",
+   "file": "avatars/hog-bookworm.png"
+  },
+  {
+   "id": "hog-vintage-plate",
+   "name": "Vintage Plate",
+   "rarity": "common",
+   "file": "avatars/hog-vintage-plate.png"
+  },
+  {
+   "id": "eagle",
+   "name": "Eagle",
+   "rarity": "default",
+   "file": "avatars/eagle.png"
+  },
+  {
+   "id": "hog-tree-stump",
+   "name": "Tree Stump",
+   "rarity": "rare",
+   "file": "avatars/hog-tree-stump.png"
+  },
+  {
+   "id": "hog-ninja-hog",
+   "name": "Ninja Hog",
+   "rarity": "mythic",
+   "file": "avatars/hog-ninja-hog.png"
+  },
+  {
+   "id": "hog-stone-mask",
+   "name": "Stone Mask",
+   "rarity": "epic",
+   "file": "avatars/hog-stone-mask.png"
+  },
+  {
+   "id": "hog-ember-eyes",
+   "name": "Ember Eyes",
+   "rarity": "epic",
+   "file": "avatars/hog-ember-eyes.png"
+  },
+  {
+   "id": "static",
+   "name": "Static",
+   "rarity": "default",
+   "file": "avatars/static.png"
+  },
+  {
+   "id": "hog-psychedelic",
+   "name": "Psychedelic",
+   "rarity": "mythic",
+   "file": "avatars/hog-psychedelic.png"
+  },
+  {
+   "id": "hog-golden-mane",
+   "name": "Golden Mane",
+   "rarity": "rare",
+   "file": "avatars/hog-golden-mane.png"
+  },
+  {
+   "id": "hog-forest-card",
+   "name": "Forest Card",
+   "rarity": "rare",
+   "file": "avatars/hog-forest-card.png"
+  },
+  {
+   "id": "hog-spike-tunnel",
+   "name": "Spike Tunnel",
+   "rarity": "rare",
+   "file": "avatars/hog-spike-tunnel.png"
+  }
+ ],
+ "emotes": [
+  {
+   "id": "wf-ash-moth",
+   "name": "Ash Moth",
+   "rarity": "rare",
+   "file": "emotes/wf-ash-moth.png"
+  },
+  {
+   "id": "raspberry",
+   "name": "Raspberry",
+   "rarity": "rare",
+   "file": "emotes/raspberry.png"
+  },
+  {
+   "id": "teary",
+   "name": "Teary",
+   "rarity": "rare",
+   "file": "emotes/teary.png"
+  },
+  {
+   "id": "wf-bog-frog",
+   "name": "Bog Frog",
+   "rarity": "rare",
+   "file": "emotes/wf-bog-frog.png"
+  },
+  {
+   "id": "yikes",
+   "name": "Yikes",
+   "rarity": "common",
+   "file": "emotes/yikes.png"
+  },
+  {
+   "id": "gasp",
+   "name": "Gasp!",
+   "rarity": "common",
+   "file": "emotes/gasp.png"
+  },
+  {
+   "id": "wf-verdant-coil-b",
+   "name": "Thumbs Up (Verdant Coil)",
+   "rarity": "epic",
+   "file": "emotes/wf-verdant-coil-b.png"
+  },
+  {
+   "id": "blue-smile",
+   "name": "Blue Smile",
+   "rarity": "common",
+   "file": "emotes/blue-smile.png"
+  },
+  {
+   "id": "thinking",
+   "name": "Thinking",
+   "rarity": "common",
+   "file": "emotes/thinking.png"
+  },
+  {
+   "id": "wf-glacier-deep-b",
+   "name": "Smitten (Glacier Deep)",
+   "rarity": "epic",
+   "file": "emotes/wf-glacier-deep-b.png"
+  },
+  {
+   "id": "geek",
+   "name": "Geek",
+   "rarity": "epic",
+   "file": "emotes/geek.png"
+  },
+  {
+   "id": "pirate",
+   "name": "Pirate",
+   "rarity": "mythic",
+   "file": "emotes/pirate.png"
+  },
+  {
+   "id": "wf-bone-hollow-a",
+   "name": "Rattled (Bone Hollow)",
+   "rarity": "epic",
+   "file": "emotes/wf-bone-hollow-a.png"
+  },
+  {
+   "id": "beaming",
+   "name": "Beaming",
+   "rarity": "common",
+   "file": "emotes/beaming.png"
+  },
+  {
+   "id": "unsure",
+   "name": "Unsure",
+   "rarity": "common",
+   "file": "emotes/unsure.png"
+  },
+  {
+   "id": "wf-tide-abyss-a",
+   "name": "Waterworks (Tide Abyss)",
+   "rarity": "epic",
+   "file": "emotes/wf-tide-abyss-a.png"
+  },
+  {
+   "id": "boss",
+   "name": "Boss",
+   "rarity": "epic",
+   "file": "emotes/boss.png"
+  },
+  {
+   "id": "snooze",
+   "name": "Snooze",
+   "rarity": "epic",
+   "file": "emotes/snooze.png"
+  },
+  {
+   "id": "wf-frostmere-a",
+   "name": "Ice Cold (Frostmere)",
+   "rarity": "mythic",
+   "file": "emotes/wf-frostmere-a.png"
+  },
+  {
+   "id": "nerd",
+   "name": "Nerd",
+   "rarity": "rare",
+   "file": "emotes/nerd.png"
+  },
+  {
+   "id": "smooch",
+   "name": "Smooch",
+   "rarity": "rare",
+   "file": "emotes/smooch.png"
+  },
+  {
+   "id": "wf-tide-anglerfish",
+   "name": "Tide Anglerfish",
+   "rarity": "common",
+   "file": "emotes/wf-tide-anglerfish.png"
+  },
+  {
+   "id": "call-me",
+   "name": "Call Me",
+   "rarity": "rare",
+   "file": "emotes/call-me.png"
+  },
+  {
+   "id": "cheeky",
+   "name": "Cheeky",
+   "rarity": "common",
+   "file": "emotes/cheeky.png"
+  },
+  {
+   "id": "wf-geode-spirit",
+   "name": "Geode Spirit",
+   "rarity": "rare",
+   "file": "emotes/wf-geode-spirit.png"
+  },
+  {
+   "id": "aghast",
+   "name": "Aghast",
+   "rarity": "rare",
+   "file": "emotes/aghast.png"
+  },
+  {
+   "id": "angel",
+   "name": "Angel",
+   "rarity": "epic",
+   "file": "emotes/angel.png"
+  },
+  {
+   "id": "wf-cinder-ridge-b",
+   "name": "Facepalm (Cinder Ridge)",
+   "rarity": "epic",
+   "file": "emotes/wf-cinder-ridge-b.png"
+  },
+  {
+   "id": "puppy",
+   "name": "Puppy",
+   "rarity": "epic",
+   "file": "emotes/puppy.png"
+  },
+  {
+   "id": "delight",
+   "name": "Delight",
+   "rarity": "rare",
+   "file": "emotes/delight.png"
+  },
+  {
+   "id": "wf-ember-imp",
+   "name": "Ember Imp",
+   "rarity": "common",
+   "file": "emotes/wf-ember-imp.png"
+  },
+  {
+   "id": "woozy",
+   "name": "Woozy",
+   "rarity": "rare",
+   "file": "emotes/woozy.png"
+  },
+  {
+   "id": "blue-grin",
+   "name": "Blue Grin",
+   "rarity": "common",
+   "file": "emotes/blue-grin.png"
+  },
+  {
+   "id": "wf-mushroom-myconid-sprite",
+   "name": "Mushroom Myconid Sprite",
+   "rarity": "common",
+   "file": "emotes/wf-mushroom-myconid-sprite.png"
+  },
+  {
+   "id": "bye-bye",
+   "name": "Bye Bye",
+   "rarity": "common",
+   "file": "emotes/bye-bye.png"
+  },
+  {
+   "id": "goofy",
+   "name": "Goofy",
+   "rarity": "rare",
+   "file": "emotes/goofy.png"
+  },
+  {
+   "id": "wf-feather-canopy-a",
+   "name": "Party (Feather Canopy)",
+   "rarity": "epic",
+   "file": "emotes/wf-feather-canopy-a.png"
+  },
+  {
+   "id": "scheming",
+   "name": "Scheming",
+   "rarity": "rare",
+   "file": "emotes/scheming.png"
+  },
+  {
+   "id": "blank",
+   "name": "Blank",
+   "rarity": "common",
+   "file": "emotes/blank.png"
+  },
+  {
+   "id": "wf-magma-hollow-b",
+   "name": "Big Yawn (Magma Hollow)",
+   "rarity": "epic",
+   "file": "emotes/wf-magma-hollow-b.png"
+  },
+  {
+   "id": "piggy",
+   "name": "Piggy",
+   "rarity": "epic",
+   "file": "emotes/piggy.png"
+  },
+  {
+   "id": "thumbs-down",
+   "name": "Thumbs Down",
+   "rarity": "rare",
+   "file": "emotes/thumbs-down.png"
+  },
+  {
+   "id": "wf-umbral-depths-a",
+   "name": "Menace (Umbral Depths)",
+   "rarity": "mythic",
+   "file": "emotes/wf-umbral-depths-a.png"
+  },
+  {
+   "id": "ooh",
+   "name": "Ooh",
+   "rarity": "common",
+   "file": "emotes/ooh.png"
+  },
+  {
+   "id": "biohazard",
+   "name": "Biohazard",
+   "rarity": "mythic",
+   "file": "emotes/biohazard.png"
+  },
+  {
+   "id": "wf-silver-tundra-a",
+   "name": "Majestic (Silver Tundra)",
+   "rarity": "epic",
+   "file": "emotes/wf-silver-tundra-a.png"
+  },
+  {
+   "id": "unimpressed",
+   "name": "Unimpressed",
+   "rarity": "common",
+   "file": "emotes/unimpressed.png"
+  },
+  {
+   "id": "squint-grin",
+   "name": "Squint Grin",
+   "rarity": "common",
+   "file": "emotes/squint-grin.png"
+  },
+  {
+   "id": "wf-crystal-cavern-b",
+   "name": "Gasp (Crystal Cavern)",
+   "rarity": "epic",
+   "file": "emotes/wf-crystal-cavern-b.png"
+  },
+  {
+   "id": "nervous",
+   "name": "Nervous",
+   "rarity": "common",
+   "file": "emotes/nervous.png"
+  },
+  {
+   "id": "no-comment",
+   "name": "No Comment",
+   "rarity": "rare",
+   "file": "emotes/no-comment.png"
+  },
+  {
+   "id": "wf-gale-hawk",
+   "name": "Gale Hawk",
+   "rarity": "rare",
+   "file": "emotes/wf-gale-hawk.png"
+  },
+  {
+   "id": "yum",
+   "name": "Yum",
+   "rarity": "common",
+   "file": "emotes/yum.png"
+  },
+  {
+   "id": "grumpy",
+   "name": "Grumpy",
+   "rarity": "common",
+   "file": "emotes/grumpy.png"
+  },
+  {
+   "id": "wf-thorn-maze-b",
+   "name": "Bawl (Thorn Maze)",
+   "rarity": "epic",
+   "file": "emotes/wf-thorn-maze-b.png"
+  },
+  {
+   "id": "embarrassed",
+   "name": "Embarrassed",
+   "rarity": "common",
+   "file": "emotes/embarrassed.png"
+  },
+  {
+   "id": "smug",
+   "name": "Smug",
+   "rarity": "rare",
+   "file": "emotes/smug.png"
+  },
+  {
+   "id": "wf-snow-lynx",
+   "name": "Snow Lynx",
+   "rarity": "common",
+   "file": "emotes/wf-snow-lynx.png"
+  },
+  {
+   "id": "alien",
+   "name": "Alien",
+   "rarity": "epic",
+   "file": "emotes/alien.png"
+  },
+  {
+   "id": "upset",
+   "name": "Upset",
+   "rarity": "rare",
+   "file": "emotes/upset.png"
+  },
+  {
+   "id": "wf-rose-crowned-dryad",
+   "name": "Rose Crowned Dryad",
+   "rarity": "rare",
+   "file": "emotes/wf-rose-crowned-dryad.png"
+  },
+  {
+   "id": "blush",
+   "name": "Blush",
+   "rarity": "common",
+   "file": "emotes/blush.png"
+  },
+  {
+   "id": "sleepy",
+   "name": "Sleepy",
+   "rarity": "rare",
+   "file": "emotes/sleepy.png"
+  },
+  {
+   "id": "wf-frost-yeti",
+   "name": "Frost Yeti",
+   "rarity": "rare",
+   "file": "emotes/wf-frost-yeti.png"
+  },
+  {
+   "id": "sunglasses",
+   "name": "Too Cool",
+   "rarity": "rare",
+   "file": "emotes/sunglasses.png"
+  },
+  {
+   "id": "serious",
+   "name": "Serious",
+   "rarity": "common",
+   "file": "emotes/serious.png"
+  },
+  {
+   "id": "wf-silver-tundra-b",
+   "name": "Puzzled (Silver Tundra)",
+   "rarity": "epic",
+   "file": "emotes/wf-silver-tundra-b.png"
+  },
+  {
+   "id": "cringe",
+   "name": "Cringe",
+   "rarity": "rare",
+   "file": "emotes/cringe.png"
+  },
+  {
+   "id": "radioactive",
+   "name": "Radioactive",
+   "rarity": "mythic",
+   "file": "emotes/radioactive.png"
+  },
+  {
+   "id": "wf-gloom-marsh-b",
+   "name": "Seeing Stars (Gloom Marsh)",
+   "rarity": "mythic",
+   "file": "emotes/wf-gloom-marsh-b.png"
+  },
+  {
+   "id": "shh",
+   "name": "Shh",
+   "rarity": "rare",
+   "file": "emotes/shh.png"
+  },
+  {
+   "id": "whistle",
+   "name": "Whistle",
+   "rarity": "rare",
+   "file": "emotes/whistle.png"
+  },
+  {
+   "id": "wf-stormreach-a",
+   "name": "Zapped (Stormreach)",
+   "rarity": "epic",
+   "file": "emotes/wf-stormreach-a.png"
+  },
+  {
+   "id": "heart-eyes",
+   "name": "Heart Eyes",
+   "rarity": "epic",
+   "file": "emotes/heart-eyes.png"
+  },
+  {
+   "id": "bonk",
+   "name": "Bonk",
+   "rarity": "epic",
+   "file": "emotes/bonk.png"
+  },
+  {
+   "id": "wf-skeleton-warrior",
+   "name": "Skeleton Warrior",
+   "rarity": "rare",
+   "file": "emotes/wf-skeleton-warrior.png"
+  },
+  {
+   "id": "phew",
+   "name": "Phew",
+   "rarity": "common",
+   "file": "emotes/phew.png"
+  },
+  {
+   "id": "furious",
+   "name": "Furious",
+   "rarity": "epic",
+   "file": "emotes/furious.png"
+  },
+  {
+   "id": "wf-jungle-toad",
+   "name": "Jungle Toad",
+   "rarity": "rare",
+   "file": "emotes/wf-jungle-toad.png"
+  },
+  {
+   "id": "worried",
+   "name": "Worried",
+   "rarity": "common",
+   "file": "emotes/worried.png"
+  },
+  {
+   "id": "knocked-out",
+   "name": "K.O.",
+   "rarity": "epic",
+   "file": "emotes/knocked-out.png"
+  },
+  {
+   "id": "wf-emberpeak-a",
+   "name": "Fury (Emberpeak)",
+   "rarity": "mythic",
+   "file": "emotes/wf-emberpeak-a.png"
+  },
+  {
+   "id": "sneaky",
+   "name": "Sneaky",
+   "rarity": "rare",
+   "file": "emotes/sneaky.png"
+  },
+  {
+   "id": "cheery",
+   "name": "Cheery",
+   "rarity": "common",
+   "file": "emotes/cheery.png"
+  },
+  {
+   "id": "wf-umbral-depths-b",
+   "name": "Lurk (Umbral Depths)",
+   "rarity": "epic",
+   "file": "emotes/wf-umbral-depths-b.png"
+  },
+  {
+   "id": "sob",
+   "name": "Sob",
+   "rarity": "rare",
+   "file": "emotes/sob.png"
+  },
+  {
+   "id": "jamming",
+   "name": "Jamming",
+   "rarity": "epic",
+   "file": "emotes/jamming.png"
+  },
+  {
+   "id": "wf-gale-spire-a",
+   "name": "Salute (Gale Spire)",
+   "rarity": "mythic",
+   "file": "emotes/wf-gale-spire-a.png"
+  },
+  {
+   "id": "no-way",
+   "name": "No Way",
+   "rarity": "epic",
+   "file": "emotes/no-way.png"
+  },
+  {
+   "id": "blah",
+   "name": "Blah!",
+   "rarity": "rare",
+   "file": "emotes/blah.png"
+  },
+  {
+   "id": "wf-ghost-nautilus",
+   "name": "Ghost Nautilus",
+   "rarity": "rare",
+   "file": "emotes/wf-ghost-nautilus.png"
+  },
+  {
+   "id": "moo",
+   "name": "Moo",
+   "rarity": "epic",
+   "file": "emotes/moo.png"
+  },
+  {
+   "id": "vampire",
+   "name": "Vampire",
+   "rarity": "mythic",
+   "file": "emotes/vampire.png"
+  },
+  {
+   "id": "wf-crystal-narwhal",
+   "name": "Crystal Narwhal",
+   "rarity": "rare",
+   "file": "emotes/wf-crystal-narwhal.png"
+  },
+  {
+   "id": "oh-my",
+   "name": "Oh My",
+   "rarity": "rare",
+   "file": "emotes/oh-my.png"
+  },
+  {
+   "id": "little-angel",
+   "name": "Little Angel",
+   "rarity": "mythic",
+   "file": "emotes/little-angel.png"
+  },
+  {
+   "id": "wf-thunder-ram",
+   "name": "Thunder Ram",
+   "rarity": "common",
+   "file": "emotes/wf-thunder-ram.png"
+  },
+  {
+   "id": "devil",
+   "name": "Devil",
+   "rarity": "mythic",
+   "file": "emotes/devil.png"
+  },
+  {
+   "id": "drool",
+   "name": "Drool",
+   "rarity": "common",
+   "file": "emotes/drool.png"
+  },
+  {
+   "id": "wf-forest-unicorn",
+   "name": "Forest Unicorn",
+   "rarity": "rare",
+   "file": "emotes/wf-forest-unicorn.png"
+  },
+  {
+   "id": "bliss",
+   "name": "Bliss",
+   "rarity": "common",
+   "file": "emotes/bliss.png"
+  },
+  {
+   "id": "huh",
+   "name": "Huh?",
+   "rarity": "common",
+   "file": "emotes/huh.png"
+  },
+  {
+   "id": "wf-bone-hollow-b",
+   "name": "Cackle (Bone Hollow)",
+   "rarity": "mythic",
+   "file": "emotes/wf-bone-hollow-b.png"
+  },
+  {
+   "id": "cat",
+   "name": "Cat",
+   "rarity": "epic",
+   "file": "emotes/cat.png"
+  },
+  {
+   "id": "silly",
+   "name": "Silly",
+   "rarity": "common",
+   "file": "emotes/silly.png"
+  },
+  {
+   "id": "wf-tide-abyss-b",
+   "name": "Bubble (Tide Abyss)",
+   "rarity": "epic",
+   "file": "emotes/wf-tide-abyss-b.png"
+  },
+  {
+   "id": "pensive",
+   "name": "Pensive",
+   "rarity": "common",
+   "file": "emotes/pensive.png"
+  },
+  {
+   "id": "big-smile",
+   "name": "Big Smile",
+   "rarity": "default",
+   "file": "emotes/big-smile.png"
+  },
+  {
+   "id": "tears-of-joy",
+   "name": "LOL",
+   "rarity": "default",
+   "file": "emotes/tears-of-joy.png"
+  },
+  {
+   "id": "shocked",
+   "name": "Shocked",
+   "rarity": "default",
+   "file": "emotes/shocked.png"
+  },
+  {
+   "id": "meh",
+   "name": "Meh",
+   "rarity": "default",
+   "file": "emotes/meh.png"
+  },
+  {
+   "id": "wink",
+   "name": "Wink",
+   "rarity": "default",
+   "file": "emotes/wink.png"
+  },
+  {
+   "id": "frown",
+   "name": "Frown",
+   "rarity": "default",
+   "file": "emotes/frown.png"
+  },
+  {
+   "id": "annoyed",
+   "name": "Annoyed",
+   "rarity": "default",
+   "file": "emotes/annoyed.png"
+  },
+  {
+   "id": "wf-ruby-slug",
+   "name": "Ruby Slug",
+   "rarity": "rare",
+   "file": "emotes/wf-ruby-slug.png"
+  },
+  {
+   "id": "confused",
+   "name": "Confused",
+   "rarity": "common",
+   "file": "emotes/confused.png"
+  },
+  {
+   "id": "eye-roll",
+   "name": "Eye Roll",
+   "rarity": "rare",
+   "file": "emotes/eye-roll.png"
+  },
+  {
+   "id": "wf-storm-crow",
+   "name": "Storm Crow",
+   "rarity": "rare",
+   "file": "emotes/wf-storm-crow.png"
+  },
+  {
+   "id": "sick",
+   "name": "Sick",
+   "rarity": "rare",
+   "file": "emotes/sick.png"
+  },
+  {
+   "id": "blue-gasp",
+   "name": "Gasp",
+   "rarity": "common",
+   "file": "emotes/blue-gasp.png"
+  },
+  {
+   "id": "wf-crystal-beetle",
+   "name": "Crystal Beetle",
+   "rarity": "common",
+   "file": "emotes/wf-crystal-beetle.png"
+  },
+  {
+   "id": "stop",
+   "name": "Stop",
+   "rarity": "epic",
+   "file": "emotes/stop.png"
+  },
+  {
+   "id": "for-you",
+   "name": "For You",
+   "rarity": "epic",
+   "file": "emotes/for-you.png"
+  },
+  {
+   "id": "wf-gale-spire-b",
+   "name": "Wink Wink (Gale Spire)",
+   "rarity": "epic",
+   "file": "emotes/wf-gale-spire-b.png"
+  },
+  {
+   "id": "builder",
+   "name": "Builder",
+   "rarity": "epic",
+   "file": "emotes/builder.png"
+  },
+  {
+   "id": "masked",
+   "name": "Masked",
+   "rarity": "epic",
+   "file": "emotes/masked.png"
+  },
+  {
+   "id": "wf-stormreach-b",
+   "name": "Thunder Rage (Stormreach)",
+   "rarity": "mythic",
+   "file": "emotes/wf-stormreach-b.png"
+  },
+  {
+   "id": "money",
+   "name": "Money",
+   "rarity": "mythic",
+   "file": "emotes/money.png"
+  },
+  {
+   "id": "clown",
+   "name": "Clown",
+   "rarity": "mythic",
+   "file": "emotes/clown.png"
+  },
+  {
+   "id": "wf-magma-tortoise",
+   "name": "Magma Tortoise",
+   "rarity": "common",
+   "file": "emotes/wf-magma-tortoise.png"
+  },
+  {
+   "id": "kissy",
+   "name": "Kissy",
+   "rarity": "common",
+   "file": "emotes/kissy.png"
+  },
+  {
+   "id": "wave",
+   "name": "Wave",
+   "rarity": "default",
+   "file": "emotes/wave.png"
+  },
+  {
+   "id": "wf-bone-raven",
+   "name": "Bone Raven",
+   "rarity": "common",
+   "file": "emotes/wf-bone-raven.png"
+  },
+  {
+   "id": "scream",
+   "name": "Scream",
+   "rarity": "rare",
+   "file": "emotes/scream.png"
+  },
+  {
+   "id": "sad",
+   "name": "Sad",
+   "rarity": "common",
+   "file": "emotes/sad.png"
+  },
+  {
+   "id": "wf-shadow-panther",
+   "name": "Shadow Panther",
+   "rarity": "common",
+   "file": "emotes/wf-shadow-panther.png"
+  },
+  {
+   "id": "ouch",
+   "name": "Ouch",
+   "rarity": "rare",
+   "file": "emotes/ouch.png"
+  },
+  {
+   "id": "toothy-grin",
+   "name": "Toothy Grin",
+   "rarity": "common",
+   "file": "emotes/toothy-grin.png"
+  },
+  {
+   "id": "wf-verdant-coil-a",
+   "name": "Dragon Nap (Verdant Coil)",
+   "rarity": "epic",
+   "file": "emotes/wf-verdant-coil-a.png"
+  },
+  {
+   "id": "glum",
+   "name": "Glum",
+   "rarity": "common",
+   "file": "emotes/glum.png"
+  },
+  {
+   "id": "love-you",
+   "name": "Love You",
+   "rarity": "epic",
+   "file": "emotes/love-you.png"
+  },
+  {
+   "id": "wf-crystal-cavern-a",
+   "name": "Starstruck (Crystal Cavern)",
+   "rarity": "mythic",
+   "file": "emotes/wf-crystal-cavern-a.png"
+  },
+  {
+   "id": "wf-snow-hare",
+   "name": "Snow Hare",
+   "rarity": "common",
+   "file": "emotes/wf-snow-hare.png"
+  },
+  {
+   "id": "wf-cinder-ridge-a",
+   "name": "Smirk (Cinder Ridge)",
+   "rarity": "epic",
+   "file": "emotes/wf-cinder-ridge-a.png"
+  },
+  {
+   "id": "wf-gloom-marsh-a",
+   "name": "Three Heads? (Gloom Marsh)",
+   "rarity": "epic",
+   "file": "emotes/wf-gloom-marsh-a.png"
+  },
+  {
+   "id": "wf-fire-griffin",
+   "name": "Fire Griffin",
+   "rarity": "rare",
+   "file": "emotes/wf-fire-griffin.png"
+  },
+  {
+   "id": "wf-frostmere-b",
+   "name": "Frost Breath (Frostmere)",
+   "rarity": "epic",
+   "file": "emotes/wf-frostmere-b.png"
+  },
+  {
+   "id": "wf-thorn-maze-a",
+   "name": "Giggle (Thorn Maze)",
+   "rarity": "epic",
+   "file": "emotes/wf-thorn-maze-a.png"
+  },
+  {
+   "id": "wf-penguin-brute",
+   "name": "Penguin Brute",
+   "rarity": "common",
+   "file": "emotes/wf-penguin-brute.png"
+  },
+  {
+   "id": "wf-gloom-slime",
+   "name": "Gloom Slime",
+   "rarity": "common",
+   "file": "emotes/wf-gloom-slime.png"
+  },
+  {
+   "id": "wf-fire-wisp",
+   "name": "Fire Wisp",
+   "rarity": "common",
+   "file": "emotes/wf-fire-wisp.png"
+  },
+  {
+   "id": "wf-umbral-moth",
+   "name": "Umbral Moth",
+   "rarity": "rare",
+   "file": "emotes/wf-umbral-moth.png"
+  },
+  {
+   "id": "wf-thorn-hedgehog",
+   "name": "Thorn Hedgehog",
+   "rarity": "common",
+   "file": "emotes/wf-thorn-hedgehog.png"
+  },
+  {
+   "id": "wf-cloud-sheep",
+   "name": "Cloud Sheep",
+   "rarity": "common",
+   "file": "emotes/wf-cloud-sheep.png"
+  },
+  {
+   "id": "wf-glacier-deep-a",
+   "name": "Eek (Glacier Deep)",
+   "rarity": "epic",
+   "file": "emotes/wf-glacier-deep-a.png"
+  },
+  {
+   "id": "wf-emberpeak-b",
+   "name": "Ha Ha Ha (Emberpeak)",
+   "rarity": "epic",
+   "file": "emotes/wf-emberpeak-b.png"
+  },
+  {
+   "id": "wf-moss-bear",
+   "name": "Moss Bear",
+   "rarity": "common",
+   "file": "emotes/wf-moss-bear.png"
+  },
+  {
+   "id": "wf-magma-hollow-a",
+   "name": "Fireball (Magma Hollow)",
+   "rarity": "epic",
+   "file": "emotes/wf-magma-hollow-a.png"
+  },
+  {
+   "id": "wf-frost-owl",
+   "name": "Frost Owl",
+   "rarity": "rare",
+   "file": "emotes/wf-frost-owl.png"
+  },
+  {
+   "id": "wf-feather-canopy-b",
+   "name": "Sing Along (Feather Canopy)",
+   "rarity": "epic",
+   "file": "emotes/wf-feather-canopy-b.png"
+  }
+ ]
 }
