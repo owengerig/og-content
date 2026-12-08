@@ -20,7 +20,8 @@
       "rarity": "common",
       "a": "#FFFFFF",
       "b": "#3B4250",
-      "blurb": "Pieces for chess and checkers."
+      "blurb": "Art Deco pieces in ivory marble and black onyx with brass trim. For chess (checkers use the colours).",
+      "model": "deco"
     },
     {
       "id": "marble-cardback",

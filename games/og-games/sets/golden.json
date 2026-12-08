@@ -20,7 +20,8 @@
       "rarity": "mythic",
       "a": "#FFF4CC",
       "b": "#8C6516",
-      "blurb": "Pieces for chess and checkers."
+      "blurb": "Egyptian pieces carved in sandstone and basalt with gold bands. For chess (checkers use the colours).",
+      "model": "egypt"
     },
     {
       "id": "golden-cardback",
