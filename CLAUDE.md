@@ -37,5 +37,9 @@ Live content every app downloads at runtime. **Public repo: never put anything p
     fonts, code or packages someone else made), add it to the README's **Third-party assets** section in the same PR:
     the pack and its author, the licence, what it's used for and where the files are. Check the licence first: files
     whose licence forbids public repos never go in og-content or any other public repo.
+12. **Links.** Whenever a URL is relevant to what Owen asks (a store page, a console page, docs, a PR, a run), include
+    the link.
+13. **PowerShell for what the chat can't do.** When an operation can't be done from the chat but Owen could do it on
+    his PC, post the PowerShell code for it (ready to paste, with the paths filled in).
 
 How building, versions, store releases, tags and rebuilding work: project-default-unity's `docs/RELEASING.md`.
