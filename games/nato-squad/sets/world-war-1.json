@@ -643,6 +643,7 @@
     },
     {
       "id": "ww1-twin-vickers",
+      "onJet": true,
       "name": "Twin Vickers Guns",
       "category": "addon",
       "slot": "gun",
@@ -753,6 +754,7 @@
     },
     {
       "id": "ww1-spandaus",
+      "onJet": true,
       "name": "Ace's Twin Spandaus",
       "category": "addon",
       "slot": "gun",

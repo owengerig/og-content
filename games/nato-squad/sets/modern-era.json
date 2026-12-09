@@ -874,6 +874,7 @@
     },
     {
       "id": "mod-rail-lance",
+      "onJet": true,
       "name": "Rail Lance",
       "category": "addon",
       "slot": "gun",
