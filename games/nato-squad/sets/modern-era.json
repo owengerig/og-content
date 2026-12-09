@@ -902,7 +902,7 @@
       "desc": "Two 500 lb bombs a stick.",
       "color": "#6E7266",
       "weapon": {
-        "damage": 40,
+        "damage": 49,
         "count": 2,
         "interval": 3.5
       },
@@ -951,7 +951,7 @@
       "desc": "Two guided heavy bombs a stick.",
       "color": "#5E6670",
       "weapon": {
-        "damage": 110,
+        "damage": 135,
         "count": 2,
         "interval": 3.8
       },

@@ -745,7 +745,7 @@
       "desc": "Three heavy stealth glide bombs a stick. Part of the Raider set.",
       "color": "#3A4048",
       "weapon": {
-        "damage": 150,
+        "damage": 255,
         "count": 3,
         "interval": 3.2
       },
@@ -832,7 +832,7 @@
       "desc": "Three Christmas trees a stick. Part of the Yuletide set.",
       "color": "#2E9A48",
       "weapon": {
-        "damage": 70,
+        "damage": 120,
         "count": 3,
         "interval": 3.5
       },
@@ -850,7 +850,7 @@
       "desc": "Four lumps of glowing coal a stick: the naughty list strikes. Part of the Yuletide set.",
       "color": "#3A3A40",
       "weapon": {
-        "damage": 60,
+        "damage": 120,
         "count": 4,
         "interval": 3.5
       },
@@ -957,7 +957,7 @@
       "desc": "Three glowing jack-o'-lanterns a stick. Part of the Haunted set.",
       "color": "#E07A1A",
       "weapon": {
-        "damage": 70,
+        "damage": 120,
         "count": 3,
         "interval": 3.5
       },
@@ -975,7 +975,7 @@
       "desc": "Two heavy golden sarcophagi a stick. Part of the Haunted set.",
       "color": "#D8A830",
       "weapon": {
-        "damage": 85,
+        "damage": 120,
         "count": 2,
         "interval": 3.5
       },
@@ -1077,7 +1077,7 @@
       "desc": "Three striped beach balls a stick. Part of the Sunburst set.",
       "color": "#F4D04A",
       "weapon": {
-        "damage": 60,
+        "damage": 82,
         "count": 3,
         "interval": 3.5
       },
@@ -1095,7 +1095,7 @@
       "desc": "Three blazing fireballs a stick. Part of the Sunburst set.",
       "color": "#F28A1A",
       "weapon": {
-        "damage": 70,
+        "damage": 82,
         "count": 3,
         "interval": 3.5
       },
