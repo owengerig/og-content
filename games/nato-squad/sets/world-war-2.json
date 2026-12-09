@@ -524,6 +524,7 @@
     },
     {
       "id": "ww2-mk108",
+      "onJet": true,
       "name": "MK 108 Cannon Upgrade",
       "category": "addon",
       "slot": "gun",
@@ -634,6 +635,7 @@
     },
     {
       "id": "ww2-mk214",
+      "onJet": true,
       "name": "MK 214 50 mm Cannon",
       "category": "addon",
       "slot": "gun",
