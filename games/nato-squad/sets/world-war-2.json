@@ -560,7 +560,7 @@
       "kind": "bombs",
       "rarity": "common",
       "weapon": {
-        "damage": 30.0,
+        "damage": 32,
         "count": 2,
         "interval": 3.5
       },
@@ -576,7 +576,7 @@
       "kind": "bombs",
       "rarity": "rare",
       "weapon": {
-        "damage": 54.4,
+        "damage": 58,
         "count": 2,
         "interval": 3.5
       },
@@ -658,7 +658,7 @@
       "desc": "Two heavy 500 kg bombs a stick.",
       "color": "#5A5846",
       "weapon": {
-        "damage": 90,
+        "damage": 112,
         "count": 2,
         "interval": 3.6
       },

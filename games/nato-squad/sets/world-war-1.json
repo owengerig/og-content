@@ -679,7 +679,7 @@
       "kind": "bombs",
       "rarity": "common",
       "weapon": {
-        "damage": 22.0,
+        "damage": 23,
         "count": 2,
         "interval": 3.8
       },
@@ -695,7 +695,7 @@
       "kind": "bombs",
       "rarity": "rare",
       "weapon": {
-        "damage": 40.0,
+        "damage": 42,
         "count": 2,
         "interval": 3.6
       },
@@ -778,7 +778,7 @@
       "desc": "Three small fire bombs for every stick, for trenches and gun pits.",
       "color": "#8A4A2A",
       "weapon": {
-        "damage": 30,
+        "damage": 84,
         "count": 3,
         "interval": 3.6
       },
