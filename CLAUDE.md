@@ -41,10 +41,14 @@ Live content every app downloads at runtime. **Public repo: never put anything p
     the link.
 13. **PowerShell for what the chat can't do.** When an operation can't be done from the chat but Owen could do it on
     his PC, post the PowerShell code for it (ready to paste, with the paths filled in).
-14. **Testing plan.** Every app and game has a testing plan in `docs/TESTING.md`, linked near the top of its README:
-    what to check by hand (tests with IDs such as `NS-12`, no checkboxes) and which automated tests exist. A pull
-    request that adds or changes a feature, or fixes a bug that reached testers, updates the plan in the same PR (a
-    fixed bug gets a test that would have caught it). Before a **Store release** build is submitted, the whole plan is
-    run and the result added to its log.
+14. **Testing plan, automated wherever possible.** Every app and game has a testing plan in `docs/TESTING.md`,
+    linked near the top of its README (tests with IDs such as `NS-12`, no checkboxes). **Automate every test that can
+    be automated** (unit tests for rules and maths, engine tests such as Unity's Test Framework or Unreal's Automation
+    tests, UI and screenshot tests, API tests against a test server) and run them on every pull request; the plan says
+    which tests are automated and where. Only what truly needs a person stays manual (how it looks and feels, real
+    devices, store purchases, two-phone online play). A pull request that adds or changes a feature, or fixes a bug
+    that reached testers, updates the plan and adds or updates its automated tests in the same PR (a fixed bug gets a
+    test that would have caught it). Before a **Store release** build is submitted, the automated tests pass and the
+    manual tests are run, with the result added to the plan's log.
 
 How building, versions, store releases, tags and rebuilding work: project-default-unity's `docs/RELEASING.md`.
