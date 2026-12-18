@@ -41,5 +41,10 @@ Live content every app downloads at runtime. **Public repo: never put anything p
     the link.
 13. **PowerShell for what the chat can't do.** When an operation can't be done from the chat but Owen could do it on
     his PC, post the PowerShell code for it (ready to paste, with the paths filled in).
+14. **Testing plan.** Every app and game has a testing plan in `docs/TESTING.md`, linked near the top of its README:
+    what to check by hand (tests with IDs such as `NS-12`, no checkboxes) and which automated tests exist. A pull
+    request that adds or changes a feature, or fixes a bug that reached testers, updates the plan in the same PR (a
+    fixed bug gets a test that would have caught it). Before a **Store release** build is submitted, the whole plan is
+    run and the result added to its log.
 
 How building, versions, store releases, tags and rebuilding work: project-default-unity's `docs/RELEASING.md`.
