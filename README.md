@@ -5,6 +5,8 @@ credits headlines. Apps download it at startup, so changes here reach players **
 This repository is public on purpose: released apps read it from the **`v1` branch**,
 `https://raw.githubusercontent.com/owengerig/og-content/v1/`. Never put anything private here.
 
+**Release:** [Checklist for Release](https://github.com/owengerig/OG-Spec/blob/main/docs/RELEASE-CHECKLIST.md): everything an app needs before it goes to the stores.
+
 **`main` is where changes are made; `v1` is what players get.** Nothing on `main` reaches players until it is
 merged into `v1` (see "Building and releasing" below).
 
@@ -174,6 +176,12 @@ December 2026; apps only check that the version changed, not that it went up).
    ends by listing these TODOs. A production release is a Store release build (for the kit, the OG Core and
    og-content: running Release); for an app, also run the manual tests in `docs/TESTING.md` and add the result to
    its log.
+
+## Next Release TODOs
+
+Long-running items left for a later release (see rule 5 in `CLAUDE.md`): moved here from **TODO** when they're
+intentionally not done for the coming release, so **TODO** is clean before each release. Numbered on their own
+("next TODO 2").
 
 ## Credits
 
