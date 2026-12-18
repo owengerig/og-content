@@ -169,6 +169,11 @@ December 2026; apps only check that the version changed, not that it went up).
    that each one exists, is the right size, and shows the app as it is now.
 2. **Turn on "Automatically delete head branches"** (Settings → General → Pull Requests), so merged branches go
    away on their own.
+3. **Run the full tests before every production release (standing: stays on this list).** On your PC, in og-utils:
+   `.\fetch-pull-all.ps1 og-content -Test` runs every automated test (pull-request checks only run the quick ones) and
+   ends by listing these TODOs. A production release is a Store release build (for the kit, the OG Core and
+   og-content: running Release); for an app, also run the manual tests in `docs/TESTING.md` and add the result to
+   its log.
 
 ## Credits
 

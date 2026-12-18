@@ -44,11 +44,17 @@ Live content every app downloads at runtime. **Public repo: never put anything p
 14. **Testing plan, automated wherever possible.** Every app and game has a testing plan in `docs/TESTING.md`,
     linked near the top of its README (tests with IDs such as `NS-12`, no checkboxes). **Automate every test that can
     be automated** (unit tests for rules and maths, engine tests such as Unity's Test Framework or Unreal's Automation
-    tests, UI and screenshot tests, API tests against a test server) and run them on every pull request; the plan says
-    which tests are automated and where. Only what truly needs a person stays manual (how it looks and feels, real
-    devices, store purchases, two-phone online play). A pull request that adds or changes a feature, or fixes a bug
-    that reached testers, updates the plan and adds or updates its automated tests in the same PR (a fixed bug gets a
-    test that would have caught it). Before a **Store release** build is submitted, the automated tests pass and the
-    manual tests are run, with the result added to the plan's log.
+    tests, UI and screenshot tests, API tests against a test server); the plan says which tests are automated and
+    where. Only what truly needs a person stays manual (how it looks and feels, real devices, store purchases,
+    two-phone online play). **Pull-request checks stay slim**, to keep GitHub usage low: only quick checks that need
+    no game engine, Android SDK, emulator or browser (lint, data checks, plain unit tests; about a minute). **The full
+    tests run on Owen's PC** with og-utils' `.\fetch-pull-all.ps1 <repo> -Test`, which finds every kind of test the
+    same way in every repo (pytest, npm test, Gradle unit tests, Unity EditMode / PlayMode, `tools\*-test.ps1`,
+    Unreal Automation, Playwright end-to-end) and ends by listing the README's TODOs; a new kind of test is added to
+    `-Test`, not to a GitHub workflow. A pull request that adds or changes a feature, or fixes a bug that reached
+    testers, updates the plan and adds or updates its automated tests in the same PR (a fixed bug gets a test that
+    would have caught it). Before every production release (a **Store release** build; for the kit, the OG Core and
+    og-content, their Release), `-Test` passes and, for an app, the manual tests are run, with the result added to
+    the plan's log.
 
 How building, versions, store releases, tags and rebuilding work: project-default-unity's `docs/RELEASING.md`.
