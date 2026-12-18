@@ -14,9 +14,12 @@ Live content every app downloads at runtime. **Public repo: never put anything p
    write changes under `## Unreleased` in the CHANGELOG; the Release workflow sets the version.
 4. Say so **before** making a kit or OG Core change that is **breaking** (a game or app on `v1` would no longer compile
    or work): that needs a major release (`v2`), which is Owen's decision.
-5. The README's **TODO** section is a numbered list with no checkboxes (one numbering per repo), so Owen can say
-   "TODO N is done"; when an item is removed, renumber the ones after it. Items for every project get a copy in
-   each project's README.
+5. The README has two numbered TODO lists (no checkboxes, each with its own numbering): **TODO**, for the coming
+   release, and under it **Next Release TODOs**, for long-running items left for a later release (a platform not
+   built yet, say). So Owen can say "TODO 4 is done" or "next TODO 2 is done"; when an item is removed or moved,
+   renumber the ones after it in that list. Before a release the TODO list is clean (only standing items, such as
+   running the full tests): anything intentionally not done moves to **Next Release TODOs**, with Owen's OK. Items for
+   every project get a copy in each project's README.
 6. Secrets, keys, signing files and anything that needs backing up never go in a repo: they live in
    `C:\og\vault\software secrets` on Owen's PC.
 7. **Store listings:** every app's store age rating and privacy answers say cartoon violence only, no blood, crude
@@ -56,5 +59,14 @@ Live content every app downloads at runtime. **Public repo: never put anything p
     would have caught it). Before every production release (a **Store release** build; for the kit, the OG Core and
     og-content, their Release), `-Test` passes and, for an app, the manual tests are run, with the result added to
     the plan's log.
+15. **Release checklist.** OG-Spec's [Checklist for Release](https://github.com/owengerig/OG-Spec/blob/main/docs/RELEASE-CHECKLIST.md) is what makes an app ready for its stores
+    (accounts, signing and secrets, the build and its tests, in-app purchases, the OG Software site and privacy pages,
+    store text, images and videos, ratings and declarations, testing tracks, submission). Whenever Owen says an app is
+    close to release, ready to ship, going to the stores or to review, or asks for a Store release build, go through
+    the whole checklist for that app first: check every item you can (the repo, the store consoles and the OG
+    Software site in the browser, og-content), do what the chat can (asking before anything that publishes or sends
+    for review), and report what's done, what you did, what's left for Owen (with links and PowerShell) and what
+    doesn't apply. Help him get the TODO list clean (rule 5). Never call an app ready while an item is open. Anything
+    learned on a release that the checklist doesn't have goes into the checklist in the same chat.
 
 How building, versions, store releases, tags and rebuilding work: project-default-unity's `docs/RELEASING.md`.
