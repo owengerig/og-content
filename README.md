@@ -140,7 +140,8 @@ Every color also has an `id` (lowercase, hyphens) and a display `name`.
 | `frame` | outlines of panels, cards, boxes and popups |
 | `ambient` | a subtle tint over every menu background, the horizon glow, floating shapes, sparkles |
 
-Never themed (they carry meaning): PLAY / confirm green, back / cancel red, currency gold, rarity colors.
+Never themed: rarity colors. Confirm (green), back (red) and currency (gold) buttons keep their meaning, but a theme's
+button set may give each a seasonal shade (below).
 Text color is never stored: apps pick white or dark ink for each surface, whichever contrasts more.
 
 **Each app's own default theme** (`apps` in `themes.json`): used when the player turns **Monthly color themes** off
@@ -157,6 +158,39 @@ picks which color takes which role and checks:
 If a month can't pass, it says why; nudge the shade (keep the name; an `adjustedFrom` field remembers the original).
 `python3 tools/themes.py preview docs/themes-preview.png` redraws the preview. The **Build manifest** workflow runs the
 check on every push, and the apps run it again before using a theme, falling back to `default` if it fails.
+
+### Button sets (OG-SPEC THEME-10 to THEME-16)
+
+Any theme (`default`, a month, an app) may add an optional `buttons` object; every field in it is optional and a
+missing one comes from the app's theme, then `default`, then the OG Core's `shared/tokens.json`. Apps give every button
+a **role** and paint it from the current set, so a season restyles every button with data alone (no app build).
+
+```json
+"buttons": {
+  "colors": { "confirm": "#2E9E46", "back": "#C8102E", "currency": "#F2B01E",
+              "primary": "#B3202E", "secondary": "#1F6F43", "disabled": "#4A465E" },
+  "style": "Glass",
+  "finish": "frost",
+  "shape": { "cornerRadius": 30, "outline": 3, "shadow": 7, "shine": true },
+  "decoration": "holly"
+}
+```
+
+- **colors**, one per role: `confirm`, `back`, `currency`, `primary`, `secondary`, `disabled`. primary and secondary
+  default to the theme's own primary and secondary.
+- **style**: `Colored`, `Outlined`, `Glass`, or `skin:<id>` (an art skin). The player's Button style setting wins
+  unless it's Automatic.
+- **finish**: `none`, `dimples`, `frost`, `sparkle`. **decoration** (on the button's top edge or corner, never over the
+  label): `none`, `snow-cap`, `cobweb`, `holly`, `petals`, `leaves`, `hearts`, `eggs`, `sun`, `stars`.
+
+`tools/themes.py check` also checks every button set: confirm stays green (hue 85–160), back stays red (340–15) and
+currency stays gold (35–55), each at least 45% saturated; every role's text reaches 4.5:1 and stands out from the panel;
+primary and secondary don't look like the set's confirm, back or currency (also with color blindness); disabled doesn't
+look like an active role. An unknown style, finish or decoration only warns (apps skip what they can't draw, so a new
+look can ship before every app draws it). Tests: `python3 -m pytest tools`.
+
+**Not live yet:** no theme has a `buttons` set until the kit and the OG Core draw them (their README TODOs); add the
+first sets after those releases.
 
 ## Versions
 
@@ -176,6 +210,9 @@ December 2026; apps only check that the version changed, not that it went up).
    ends by listing these TODOs. A production release is a Store release build (for the kit, the OG Core and
    og-content: running Release); for an app, also run the manual tests in `docs/TESTING.md` and add the result to
    its log.
+4. **First seasonal button sets** (OG-SPEC THEME-11): once the kit and the OG Core releases draw button sets, add
+   `buttons` to the seasonal months (December: holly, a deep red back and pine green confirm; October: cobweb; winter:
+   snow-cap and frost; spring: petals) and run `python3 tools/themes.py check`.
 
 ## Next Release TODOs
 

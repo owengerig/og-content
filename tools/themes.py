@@ -20,6 +20,16 @@ Rules (a theme that breaks one is rejected, and apps fall back to the default th
   3. primary and secondary don't look like the fixed PLAY green, back red or currency gold (dE >= 20),
      also for the common color-blind types (protan, deutan, tritan simulation, dE >= 12)
   4. frame reaches 3:1 against the dark panel it outlines
+
+Button sets (optional "buttons" on any theme; OG-SPEC THEME-10 to THEME-16): colors per role (confirm, back,
+currency, primary, secondary, disabled), style, finish, shape, decoration. Each field is optional; a missing one
+comes from the app theme, then the default theme, then the OG Core's tokens.json.
+  5. confirm stays green (hue 85-160), back stays red (hue 340-15), currency stays gold (hue 35-55), each with
+     saturation >= 45% (HSV), so a seasonal shade keeps the button's meaning
+  6. every role's text (white or ink) reaches 4.5:1, every active role stands out from the panel (1.6:1)
+  7. primary and secondary don't look like this set's confirm, back or currency (rule 3), and disabled doesn't look
+     like any active role (dE >= 20)
+  8. style / finish / decoration not in the known lists only warn: apps skip what they can't draw (THEME-15)
 """
 import itertools, json, math, os, subprocess, sys
 
@@ -28,6 +38,13 @@ PATH = os.path.join(ROOT, "themes.json")
 WHITE, INK, PANEL = "#FFFFFF", "#14121C", "#1E1A38"
 FIXED = {"PLAY green": "#43C53A", "back red": "#D62F3A", "currency gold": "#FFB820"}
 ROLES = ["primary", "secondary", "frame", "ambient"]
+BUTTON_ROLES = ["confirm", "back", "currency", "primary", "secondary", "disabled"]
+BUTTON_DEFAULTS = {"confirm": "#43C53A", "back": "#D62F3A", "currency": "#FFB820", "disabled": "#4A465E"}
+MEANING_HUES = {"confirm": (85, 160), "back": (340, 15), "currency": (35, 55)}
+STYLES = {"Colored", "Outlined", "Glass"}
+FINISHES = {"none", "dimples", "frost", "sparkle"}
+DECORATIONS = {"none", "snow-cap", "cobweb", "holly", "petals", "leaves", "hearts", "eggs", "sun", "stars"}
+SHAPE_KEYS = {"cornerRadius", "outline", "shadow", "shine"}
 
 
 def rgb(h):
@@ -106,6 +123,80 @@ def problems(t):
     return out
 
 
+def hue_sat(h):
+    r, g, b = rgb(h)
+    mx, mn = max(r, g, b), min(r, g, b)
+    if mx == mn:
+        return 0.0, 0.0
+    d = mx - mn
+    if mx == r:
+        hue = 60 * (((g - b) / d) % 6)
+    elif mx == g:
+        hue = 60 * ((b - r) / d + 2)
+    else:
+        hue = 60 * ((r - g) / d + 4)
+    return hue, d / mx
+
+
+def in_hue(h, lo, hi):
+    return lo <= h <= hi if lo <= hi else (h >= lo or h <= hi)
+
+
+def button_colors(t, fallback):
+    """A theme's button colours by role: its own, else the fallback theme's, else the fixed defaults."""
+    out = dict(BUTTON_DEFAULTS)
+    out["primary"], out["secondary"] = t["primary"]["hex"], t["secondary"]["hex"]
+    for src in (fallback, t):
+        for r, h in ((src or {}).get("buttons") or {}).get("colors", {}).items():
+            out[r] = h
+    return out
+
+
+def button_problems(t, fallback=None):
+    """Rules 5 to 7 for a theme's button set, plus rule 8 warnings (prefixed 'warning:')."""
+    b = t.get("buttons")
+    if not b:
+        return []
+    out = []
+    for k in b:
+        if k not in ("colors", "style", "finish", "shape", "decoration", "_comment"):
+            out.append(f"buttons: unknown field '{k}'")
+    for r, h in b.get("colors", {}).items():
+        if r not in BUTTON_ROLES:
+            out.append(f"buttons.colors: unknown role '{r}' (roles: {', '.join(BUTTON_ROLES)})")
+        elif not (isinstance(h, str) and len(h) == 7 and h[0] == "#" and all(ch in "0123456789ABCDEF" for ch in h[1:])):
+            out.append(f"buttons.colors.{r}: hex must be #RRGGBB uppercase, got {h}")
+    if out:
+        return out
+    c = button_colors(t, fallback)
+    for r, (lo, hi) in MEANING_HUES.items():
+        hue, sat = hue_sat(c[r])
+        if not in_hue(hue, lo, hi) or sat < 0.45:
+            out.append(f"buttons {r} {c[r]} loses its meaning (hue {hue:.0f}, saturation {sat:.0%}; needs hue {lo}-{hi}, >= 45%)")
+    for r in BUTTON_ROLES:
+        if contrast(c[r], best_text(c[r])) < 4.5 and r != "disabled":
+            out.append(f"buttons {r} {c[r]}: text contrast {contrast(c[r], best_text(c[r])):.2f} < 4.5")
+        if r != "disabled" and contrast(c[r], PANEL) < 1.6:
+            out.append(f"buttons {r} {c[r]}: too close to the dark panel ({contrast(c[r], PANEL):.2f} < 1.6)")
+    for r in ("primary", "secondary"):
+        for m in MEANING_HUES:
+            if c[r] != c[m] and de(c[r], c[m]) < 20:
+                out.append(f"buttons {r} {c[r]} looks like this set's {m} {c[m]} (dE {de(c[r], c[m]):.0f} < 20)")
+            for v in CVD:
+                if de(c[r], c[m], v) < 12:
+                    out.append(f"buttons {r} {c[r]} looks like this set's {m} with {v} color blindness")
+    for r in BUTTON_ROLES[:-1]:
+        if de(c["disabled"], c[r]) < 20:
+            out.append(f"buttons disabled {c['disabled']} looks like {r} {c[r]} (dE {de(c['disabled'], c[r]):.0f} < 20)")
+    for k, known in (("style", STYLES), ("finish", FINISHES), ("decoration", DECORATIONS)):
+        if k in b and b[k] not in known and not str(b[k]).startswith("skin:"):
+            out.append(f"warning: buttons {k} '{b[k]}' isn't one the apps know yet ({', '.join(sorted(known))}); apps skip it")
+    for k in b.get("shape", {}):
+        if k not in SHAPE_KEYS:
+            out.append(f"buttons.shape: unknown field '{k}' ({', '.join(sorted(SHAPE_KEYS))})")
+    return out
+
+
 def score(t):
     c = {r: t[r]["hex"] for r in ROLES}
     return (min(contrast(c[r], best_text(c[r])) for r in ("primary", "secondary"))
@@ -146,6 +237,10 @@ def check(d):
         for p in problems(t):
             print(f"[{key}] {p}")
             bad += 1
+        fallback = None if key == "default" else d["default"]
+        for p in button_problems(t, fallback):
+            print(f"[{key}] {p}")
+            bad += 0 if p.startswith("warning:") else 1
     print("themes OK" if not bad else f"{bad} problem(s)")
     return bad == 0
 
