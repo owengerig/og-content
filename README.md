@@ -210,6 +210,9 @@ December 2026; apps only check that the version changed, not that it went up).
    ends by listing these TODOs. A production release is a Store release build (for the kit, the OG Core and
    og-content: running Release); for an app, also run the manual tests in `docs/TESTING.md` and add the result to
    its log.
+4. **First seasonal button sets** (OG-SPEC THEME-11): once the kit and the OG Core releases draw button sets, add
+   `buttons` to the seasonal months (December: holly, a deep red back and pine green confirm; October: cobweb; winter:
+   snow-cap and frost; spring: petals) and run `python3 tools/themes.py check`.
 
 ## Next Release TODOs
 
