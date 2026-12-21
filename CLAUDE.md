@@ -14,12 +14,14 @@ Live content every app downloads at runtime. **Public repo: never put anything p
    write changes under `## Unreleased` in the CHANGELOG; the Release workflow sets the version.
 4. Say so **before** making a kit or OG Core change that is **breaking** (a game or app on `v1` would no longer compile
    or work): that needs a major release (`v2`), which is Owen's decision.
-5. The README has two numbered TODO lists (no checkboxes, each with its own numbering): **TODO**, for the coming
-   release, and under it **Next Release TODOs**, for long-running items left for a later release (a platform not
-   built yet, say). So Owen can say "TODO 4 is done" or "next TODO 2 is done"; when an item is removed or moved,
-   renumber the ones after it in that list. Before a release the TODO list is clean (only standing items, such as
-   running the full tests): anything intentionally not done moves to **Next Release TODOs**, with Owen's OK. Items for
-   every project get a copy in each project's README.
+5. The README has two numbered TODO lists (no checkboxes, each with its own numbering): **TODOs** (headed "TODOs (see
+   parent TODOs)", linking OG-Spec's [parent TODOs](https://github.com/owengerig/OG-Spec/blob/main/docs/TODO.md)),
+   for the coming release, and under it **Next Release TODOs**, for long-running items left for a later release (a
+   platform not built yet, say). So Owen can say "TODO 4 is done" or "next TODO 2 is done"; when an item is removed or
+   moved, renumber the ones after it in that list. Before a release the TODO list is clean (only standing items):
+   anything intentionally not done moves to **Next Release TODOs**, with Owen's OK. Items for every project, or for
+   several, go once in the parent TODOs ("parent TODO 3", listing the projects they apply to), not in each README;
+   check them too before a release.
 6. Secrets, keys, signing files and anything that needs backing up never go in a repo: they live in
    `C:\og\vault\software secrets` on Owen's PC.
 7. **Store listings:** every app's store age rating and privacy answers say cartoon violence only, no blood, crude

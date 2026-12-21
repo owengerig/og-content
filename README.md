@@ -198,19 +198,9 @@ Every app's Settings → VERSIONS lists `Content <shared version>` and `Game con
 `1.0.0` and `1.0.3`: the versions in `manifest.json` and `games/<game>/manifest.json` (both restarted at 1.0.0 in
 December 2026; apps only check that the version changed, not that it went up).
 
-## TODO
+## TODOs (see [parent TODOs](https://github.com/owengerig/OG-Spec/blob/main/docs/TODO.md))
 
-1. **Review all store-required images** (all apps). Go through every image each store asks for (Google Play,
-   Apple App Store, Microsoft Store): app icon, feature graphic, screenshots for each device size, and so on. Check
-   that each one exists, is the right size, and shows the app as it is now.
-2. **Turn on "Automatically delete head branches"** (Settings → General → Pull Requests), so merged branches go
-   away on their own.
-3. **Run the full tests before every production release (standing: stays on this list).** On your PC, in og-utils:
-   `.\fetch-pull-all.ps1 og-content -Test` runs every automated test (pull-request checks only run the quick ones) and
-   ends by listing these TODOs. A production release is a Store release build (for the kit, the OG Core and
-   og-content: running Release); for an app, also run the manual tests in `docs/TESTING.md` and add the result to
-   its log.
-4. **First seasonal button sets** (OG-SPEC THEME-11): once the kit and the OG Core releases draw button sets, add
+1. **First seasonal button sets** (OG-SPEC THEME-11): once the kit and the OG Core releases draw button sets, add
    `buttons` to the seasonal months (December: holly, a deep red back and pine green confirm; October: cobweb; winter:
    snow-cap and frost; spring: petals) and run `python3 tools/themes.py check`.
 
