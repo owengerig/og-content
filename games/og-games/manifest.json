@@ -1,6 +1,10 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "files": [
+    {
+      "path": "games/og-games/doodle-prompts.json",
+      "sha": "789ff20993b292413c4d4e95a12f4860aed5ea86"
+    },
     {
       "path": "games/og-games/poser-clues.json",
       "sha": "cd42feeb14668a8e039e5b680ef9bf83073ee135"
