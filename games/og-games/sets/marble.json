@@ -30,7 +30,8 @@
       "rarity": "common",
       "a": "#5E6B7D",
       "b": "#E6E9EE",
-      "blurb": "The back of every card."
+      "blurb": "The back of every card.",
+      "pattern": "rosette"
     },
     {
       "id": "marble-table",
@@ -39,7 +40,11 @@
       "rarity": "common",
       "a": "#B9BEC7",
       "b": "#34495E",
-      "blurb": "The table the cards are dealt on."
+      "blurb": "The table the cards are dealt on.",
+      "shape": "oval",
+      "surface": "marble",
+      "rail": "padded",
+      "c": "#E6E9EE"
     }
   ]
 }

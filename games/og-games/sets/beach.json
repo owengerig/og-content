@@ -31,7 +31,8 @@
       "rarity": "mythic",
       "a": "#3FC1E8",
       "b": "#FFE08A",
-      "blurb": "Sea and sunshine on every card."
+      "blurb": "Sea and sunshine on every card.",
+      "pattern": "waves"
     },
     {
       "id": "beach-table",
@@ -40,7 +41,13 @@
       "rarity": "mythic",
       "a": "#C9A46A",
       "b": "#2E9CCA",
-      "blurb": "A beach towel to deal on."
+      "blurb": "A beach towel to deal on.",
+      "shape": "oval",
+      "surface": "felt",
+      "rail": "wood",
+      "pattern": "waves",
+      "deco": "shells",
+      "c": "#FFE08A"
     }
   ]
 }

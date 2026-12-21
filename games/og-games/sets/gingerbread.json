@@ -31,7 +31,8 @@
       "rarity": "mythic",
       "a": "#A8642E",
       "b": "#FFFFFF",
-      "blurb": "Iced cookie on every card."
+      "blurb": "Iced cookie on every card.",
+      "pattern": "snowflakes"
     },
     {
       "id": "gingerbread-table",
@@ -40,7 +41,13 @@
       "rarity": "mythic",
       "a": "#5A3418",
       "b": "#2F8F5B",
-      "blurb": "A festive kitchen table."
+      "blurb": "A festive kitchen table.",
+      "shape": "round",
+      "surface": "felt",
+      "rail": "wood",
+      "pattern": "plaid",
+      "deco": "snow",
+      "c": "#F4E3C3"
     }
   ]
 }

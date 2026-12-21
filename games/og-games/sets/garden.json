@@ -29,7 +29,8 @@
       "rarity": "common",
       "a": "#4E9A54",
       "b": "#F7F1D6",
-      "blurb": "The back of every card."
+      "blurb": "The back of every card.",
+      "pattern": "leaves"
     },
     {
       "id": "garden-table",
@@ -38,7 +39,13 @@
       "rarity": "common",
       "a": "#8C6A43",
       "b": "#5FA35A",
-      "blurb": "The table the cards are dealt on."
+      "blurb": "The table the cards are dealt on.",
+      "shape": "rect",
+      "surface": "felt",
+      "rail": "wood",
+      "pattern": "leaves",
+      "deco": "flowers",
+      "c": "#F7F1D6"
     }
   ]
 }

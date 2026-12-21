@@ -30,7 +30,8 @@
       "rarity": "mythic",
       "a": "#BFE6FA",
       "b": "#FFFFFF",
-      "blurb": "The back of every card."
+      "blurb": "The back of every card.",
+      "pattern": "diamonds"
     },
     {
       "id": "diamond-table",
@@ -39,7 +40,13 @@
       "rarity": "mythic",
       "a": "#2D3E50",
       "b": "#9FD8F5",
-      "blurb": "The table the cards are dealt on."
+      "blurb": "The table the cards are dealt on.",
+      "shape": "oval",
+      "surface": "marble",
+      "rail": "padded",
+      "pattern": "diamonds",
+      "deco": "gems",
+      "c": "#FFFFFF"
     }
   ]
 }

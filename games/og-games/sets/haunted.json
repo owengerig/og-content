@@ -31,7 +31,8 @@
       "rarity": "mythic",
       "a": "#2A1E3D",
       "b": "#9CFF8A",
-      "blurb": "A ghost on every card."
+      "blurb": "A ghost on every card.",
+      "pattern": "webs"
     },
     {
       "id": "haunted-table",
@@ -40,7 +41,13 @@
       "rarity": "mythic",
       "a": "#2B2433",
       "b": "#5E3A87",
-      "blurb": "Old wood and purple fog."
+      "blurb": "Old wood and purple fog.",
+      "shape": "round",
+      "surface": "felt",
+      "rail": "padded",
+      "pattern": "webs",
+      "deco": "candles",
+      "c": "#9CFF8A"
     }
   ]
 }

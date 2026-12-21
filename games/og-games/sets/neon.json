@@ -30,7 +30,8 @@
       "rarity": "rare",
       "a": "#140F2E",
       "b": "#FF4FD8",
-      "blurb": "The back of every card."
+      "blurb": "The back of every card.",
+      "pattern": "grid"
     },
     {
       "id": "neon-table",
@@ -39,7 +40,11 @@
       "rarity": "rare",
       "a": "#101225",
       "b": "#2B1E6B",
-      "blurb": "The table the cards are dealt on."
+      "blurb": "The table the cards are dealt on.",
+      "shape": "rect",
+      "surface": "neon",
+      "rail": "neon",
+      "c": "#FF4FD8"
     }
   ]
 }
