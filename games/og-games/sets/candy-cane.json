@@ -31,7 +31,8 @@
       "rarity": "mythic",
       "a": "#D62B2B",
       "b": "#FFFFFF",
-      "blurb": "Stripes on every card."
+      "blurb": "Stripes on every card.",
+      "pattern": "stripes"
     },
     {
       "id": "candy-cane-table",
@@ -40,7 +41,13 @@
       "rarity": "mythic",
       "a": "#7A1E1E",
       "b": "#1E7A3C",
-      "blurb": "Holly-green felt."
+      "blurb": "Holly-green felt.",
+      "shape": "round",
+      "surface": "felt",
+      "rail": "candy",
+      "pattern": "snowflakes",
+      "deco": "presents",
+      "c": "#FFFFFF"
     }
   ]
 }

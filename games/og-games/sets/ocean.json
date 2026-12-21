@@ -29,16 +29,23 @@
       "rarity": "rare",
       "a": "#1E7FA8",
       "b": "#BFE9F2",
-      "blurb": "The back of every card."
+      "blurb": "The back of every card.",
+      "pattern": "waves"
     },
     {
       "id": "ocean-table",
       "slot": "table",
       "name": "Beach Table",
       "rarity": "rare",
-      "a": "#D9C08C",
-      "b": "#1B5F7A",
-      "blurb": "The table the cards are dealt on."
+      "a": "#8C6A43",
+      "b": "#D9C08C",
+      "blurb": "The table the cards are dealt on.",
+      "shape": "oval",
+      "surface": "sand",
+      "rail": "wood",
+      "pattern": "waves",
+      "deco": "shells",
+      "c": "#1B5F7A"
     }
   ]
 }

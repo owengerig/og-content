@@ -31,7 +31,8 @@
       "rarity": "mythic",
       "a": "#FF8C42",
       "b": "#2EC4B6",
-      "blurb": "A sunset over the lagoon."
+      "blurb": "A sunset over the lagoon.",
+      "pattern": "leaves"
     },
     {
       "id": "tropical-table",
@@ -40,7 +41,13 @@
       "rarity": "mythic",
       "a": "#6B4226",
       "b": "#20B2AA",
-      "blurb": "Bamboo and turquoise felt."
+      "blurb": "Bamboo and turquoise felt.",
+      "shape": "oval",
+      "surface": "felt",
+      "rail": "wood",
+      "pattern": "leaves",
+      "deco": "flowers",
+      "c": "#FF8C42"
     }
   ]
 }

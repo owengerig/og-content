@@ -31,7 +31,8 @@
       "rarity": "mythic",
       "a": "#E86A10",
       "b": "#2E1F12",
-      "blurb": "A grinning pumpkin on every card."
+      "blurb": "A grinning pumpkin on every card.",
+      "pattern": "stars"
     },
     {
       "id": "pumpkin-table",
@@ -40,7 +41,13 @@
       "rarity": "mythic",
       "a": "#4A2C16",
       "b": "#E07A1F",
-      "blurb": "A harvest table."
+      "blurb": "A harvest table.",
+      "shape": "round",
+      "surface": "felt",
+      "rail": "wood",
+      "pattern": "webs",
+      "deco": "pumpkins",
+      "c": "#2E1F12"
     }
   ]
 }
