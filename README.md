@@ -39,6 +39,11 @@ OG Games also has `games/og-games/poser.json` (Poser's word categories) and `gam
 by OG-Games' `tools/words/build.py` from ENABLE (public domain), ranked with wordfreq (Robyn Speer, CC BY-SA 4.0, so
 this file is CC BY-SA 4.0 too), with offensive, crude and insulting words taken out. Remove a word by deleting it here.
 
+`games/og-games/async.json` is the **kill switch** for OG Games' async online play (chess and WORD TILES over days):
+`{"off": true, "message": "..."}` pauses every online move and new game within a minute of **Release content**
+(the server reads `v1`), showing the message; `"off": false` turns it back on. Blocking, reporting and deleting data
+keep working.
+
 ## How apps download it
 
 1. Fetch `versions.json` (a few hundred bytes). If the shared version and this game's version match the copies
