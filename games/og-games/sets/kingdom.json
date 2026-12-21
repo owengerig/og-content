@@ -1,0 +1,18 @@
+{
+  "id": "kingdom",
+  "name": "KINGDOM VS HORDE",
+  "order": 17,
+  "rarity": "epic",
+  "items": [
+    {
+      "id": "kingdom-pieces",
+      "slot": "pieces",
+      "name": "Kingdom vs Horde",
+      "rarity": "epic",
+      "a": "#3D7BE0",
+      "b": "#E8E1D0",
+      "blurb": "LIVING PIECES: knights, mages and rangers against a skeleton horde, with cartoon fights on every capture (checkers use the colours).",
+      "model": "living:kingdom"
+    }
+  ]
+}

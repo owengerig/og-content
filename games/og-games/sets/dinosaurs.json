@@ -1,0 +1,19 @@
+{
+  "id": "dinosaurs",
+  "name": "DINOSAURS",
+  "order": 16,
+  "rarity": "epic",
+  "reward": "chess_wins_25",
+  "items": [
+    {
+      "id": "dinosaurs-pieces",
+      "slot": "pieces",
+      "name": "Dinosaur Pieces",
+      "rarity": "epic",
+      "a": "#F2C94C",
+      "b": "#4F7A3A",
+      "blurb": "LIVING PIECES: a T-rex king, raptor pawns and more, with cartoon fights on every capture. The reward for 25 chess wins (checkers use the colours).",
+      "model": "living:dinosaurs"
+    }
+  ]
+}
