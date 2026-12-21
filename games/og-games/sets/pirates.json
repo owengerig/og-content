@@ -1,0 +1,18 @@
+{
+  "id": "pirates",
+  "name": "PIRATES VS SKELETONS",
+  "order": 18,
+  "rarity": "epic",
+  "items": [
+    {
+      "id": "pirates-pieces",
+      "slot": "pieces",
+      "name": "Pirates vs Skeletons",
+      "rarity": "epic",
+      "a": "#C0392B",
+      "b": "#E8E1D0",
+      "blurb": "LIVING PIECES: Captain Barbarossa's crew against skeletons, a shark and a sea monster, with cartoon fights on every capture (checkers use the colours).",
+      "model": "living:pirates"
+    }
+  ]
+}
