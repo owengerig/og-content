@@ -7,6 +7,8 @@ This repository is public on purpose: released apps read it from the **`v1` bran
 
 **Release:** [Checklist for Release](https://github.com/owengerig/OG-Spec/blob/main/docs/RELEASE-CHECKLIST.md): everything an app needs before it goes to the stores.
 
+**Third-party content and services:** [`THIRD-PARTY.md`](THIRD-PARTY.md): the assets, libraries, APIs, services and tools this uses, with their licences.
+
 **`main` is where changes are made; `v1` is what players get.** Nothing on `main` reaches players until it is
 merged into `v1` (see "Building and releasing" below).
 
@@ -215,12 +217,3 @@ Long-running items left for a later release (see rule 5 in `CLAUDE.md`): moved h
 intentionally not done for the coming release, so **TODO** is clean before each release. Numbered on their own
 ("next TODO 2").
 
-## Credits
-
-- Emotes starting `wf-` (dragons and monsters) are from **WYRMFALL – Dragon & Monster Emotes** by iris (Game
-  Paradise), used under its licence: fine in our games; the images must not be resold or shared as an asset pack.
-- Avatars starting `hog-` (hedgehogs) are from the **avatares-erizo** pack, bought by OG Software for our games.
-- Avatars starting `zed-` (zombies) are 48 of the 100 in the **[Zombie Pixel Avatars](https://mixelsai.itch.io/zombie-pixel-avatars)**
-  pack (Zombie Mega-Pack) by Mixels.ai, put on a round background for our avatar frame. Licence (from the itch.io page):
-  a free download must credit "Mixels.ai" in the project's credits or store page; a paid / donation download needs no
-  credit and allows full commercial use. Every game's credits name Mixels.ai (OG-SPEC CRED-3), so either way is covered.
