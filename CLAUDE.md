@@ -38,10 +38,11 @@ Live content every app downloads at runtime. **Public repo: never put anything p
     core code waits for that release (leave its PR open and say so). Games and apps always point at `v1`, never
     `main`, in what's committed (a local `#main` is fine for testing). Commit `packages-lock.json` /
     `.og-core-version` with the change that updates them.
-11. **Third-party assets are documented.** When a repo gets new third-party content (art, models, sounds, music,
-    fonts, code or packages someone else made), add it to the README's **Third-party assets** section in the same PR:
-    the pack and its author, the licence, what it's used for and where the files are. Check the licence first: files
-    whose licence forbids public repos never go in og-content or any other public repo.
+11. **Third-party content and services are documented.** Each repo lists everything it uses that someone else made or
+    runs on one page, `THIRD-PARTY.md`, linked near the top of its README: assets (art, models, sounds, music, fonts),
+    libraries and packages, APIs and online services, and build tools. Add something new there in the same PR: who
+    makes it, the licence or terms, what it's used for and where it is; for a service, also what it's sent. Check the
+    licence first: files whose licence forbids public repos never go in og-content or any other public repo.
 12. **Links.** Whenever a URL is relevant to what Owen asks (a store page, a console page, docs, a PR, a run), include
     the link.
 13. **PowerShell for what the chat can't do.** When an operation can't be done from the chat but Owen could do it on
