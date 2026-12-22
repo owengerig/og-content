@@ -70,5 +70,12 @@ Live content every app downloads at runtime. **Public repo: never put anything p
     for review), and report what's done, what you did, what's left for Owen (with links and PowerShell) and what
     doesn't apply. Help him get the TODO list clean (rule 5). Never call an app ready while an item is open. Anything
     learned on a release that the checklist doesn't have goes into the checklist in the same chat.
+16. **Release notes.** Every repo that releases keeps one release notes page, linked near the top of its README:
+    an app's or game's `RELEASE-NOTES.md`, the kit's package `CHANGELOG.md`, the OG Core's `CHANGELOG.md`. A pull
+    request that changes what players get (for the kit and the OG Core: what the games and apps get) adds a line
+    under `## Unreleased` in the same PR, written for them. A **Store release** build or the Release workflow turns
+    that section into the version's heading (version, build, date and time, Pacific). When a version reaches a store,
+    or reaches one store and not another, add a line under its heading saying which store and when ("App Store: live
+    Dec 21, 2026 11:57 AM PT"). Paste the version's notes into each store's "What's new" when submitting.
 
 How building, versions, store releases, tags and rebuilding work: project-default-unity's `docs/RELEASING.md`.
