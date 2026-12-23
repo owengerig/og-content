@@ -57,7 +57,7 @@ Live content every app downloads at runtime. **Public repo: never put anything p
     no game engine, Android SDK, emulator or browser (lint, data checks, plain unit tests; about a minute). **The full
     tests run on Owen's PC** with og-utils' `.\fetch-pull-all.ps1 <repo> -Test`, which finds every kind of test the
     same way in every repo (pytest, npm test, Gradle unit tests, Unity EditMode / PlayMode, `tools\*-test.ps1`,
-    Unreal Automation, Playwright end-to-end) and ends by listing the repo's open issues; a new kind of test is added to
+    Unreal Automation, Playwright end-to-end); a new kind of test is added to
     `-Test`, not to a GitHub workflow. A pull request that adds or changes a feature, or fixes a bug that reached
     testers, updates the plan and adds or updates its automated tests in the same PR (a fixed bug gets a test that
     would have caught it). Before every production release (a **Store release** build; for the kit, the OG Core and
