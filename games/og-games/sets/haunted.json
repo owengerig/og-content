@@ -18,11 +18,12 @@
     {
       "id": "haunted-pieces",
       "slot": "pieces",
-      "name": "Haunted Pieces",
+      "name": "Pumpkins vs Ghosts",
       "rarity": "mythic",
       "a": "#C8F7C5",
       "b": "#7A3FB0",
-      "blurb": "Ghostly green against witch purple."
+      "blurb": "LIVING PIECES: the pumpkin patch against the ghosts, with cartoon fights on every capture. For chess and checkers.",
+      "model": "living:monsters"
     },
     {
       "id": "haunted-cardback",
