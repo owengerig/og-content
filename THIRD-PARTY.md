@@ -26,6 +26,15 @@ None: the scripts in `tools/` use only Python's standard library.
 |---|---|---|---|
 | **GitHub** raw file hosting (`raw.githubusercontent.com`) | Apps download this repo's `v1` branch from it | Nothing but the download request (GitHub sees the IP address) | README, "How apps download it" |
 
+## What it can cost
+
+What each service above can charge, checked Dec 22, 2026 against the providers' pricing pages.
+Update it in the same PR when a service, a plan or a limit changes.
+
+| Service | Can it bill us? | Free allowance | Past it | What stops a bill |
+|---|---|---|---|---|
+| GitHub raw file hosting | No | Free | Downloads can be refused; nothing is charged | Not needed |
+
 ## Build and development tools
 
 | Tool (maker) | Licence or terms | Used for | Where |
