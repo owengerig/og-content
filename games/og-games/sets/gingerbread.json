@@ -18,11 +18,12 @@
     {
       "id": "gingerbread-pieces",
       "slot": "pieces",
-      "name": "Gingerbread Pieces",
+      "name": "Snowmen vs Gingerbread",
       "rarity": "mythic",
       "a": "#E3A15E",
       "b": "#5A3418",
-      "blurb": "Fresh-baked against chocolate."
+      "blurb": "LIVING PIECES: snowmen against gingerbread men, with cartoon fights on every capture. For chess and checkers.",
+      "model": "living:frosty"
     },
     {
       "id": "gingerbread-cardback",
