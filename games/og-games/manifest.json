@@ -1,6 +1,10 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "files": [
+    {
+      "path": "games/og-games/async.json",
+      "sha": "00c08ffd12135f55fda7942931a6627837a0c187"
+    },
     {
       "path": "games/og-games/doodle-prompts.json",
       "sha": "789ff20993b292413c4d4e95a12f4860aed5ea86"
@@ -11,7 +15,7 @@
     },
     {
       "path": "games/og-games/poser.json",
-      "sha": "4f29bc3d2a8848c98fba440d2f56cf2ca76212d0"
+      "sha": "be480cde48108020898d02bb23486aeaf22eff76"
     },
     {
       "path": "games/og-games/store.json",
@@ -19,63 +23,75 @@
     },
     {
       "path": "games/og-games/sets/beach.json",
-      "sha": "572d2de86725b73b3cc19622b00653f327f4795f"
+      "sha": "0923561816fc34fd955dae71f38008e84d3621c0"
     },
     {
       "path": "games/og-games/sets/candy-cane.json",
-      "sha": "4646b2607b60f1814476a35db076cbef8c30ce9a"
+      "sha": "94fb05a60e440b88a3bc7cba2f724aad4861fd35"
     },
     {
       "path": "games/og-games/sets/diamond.json",
-      "sha": "705523de458aeca66403e2cc412c87589f99ce53"
+      "sha": "5b15abe7b244e07c94c37601368a5caa24de7715"
+    },
+    {
+      "path": "games/og-games/sets/dinosaurs.json",
+      "sha": "a4dcf2f5dd271e16d7d81da69e6da8abd7088858"
     },
     {
       "path": "games/og-games/sets/garden.json",
-      "sha": "778db6e20933842ca5cd7c402447ab89d254a0da"
+      "sha": "5af4a8bd75357de501f8be184aec82a52d607bd6"
     },
     {
       "path": "games/og-games/sets/gingerbread.json",
-      "sha": "dbc298bb39323b06cc3ffd3908e6901d5c8dda9a"
+      "sha": "93ffe4d5860bae361305664ad9a632ea7d2ff897"
     },
     {
       "path": "games/og-games/sets/golden.json",
-      "sha": "aa67b93e5c000600ef69323be836ce233e665f0b"
+      "sha": "5269694fad0b6c3b8e6bbcf099cc603dde289035"
     },
     {
       "path": "games/og-games/sets/haunted.json",
-      "sha": "a5b4500491b762f761239808767504ecd3acf30a"
+      "sha": "6b3d9c386bfa8d7e45972ee3e06106a4a539cd19"
+    },
+    {
+      "path": "games/og-games/sets/kingdom.json",
+      "sha": "c8592c0ac983df010c6cd348bd26809aa37fedec"
     },
     {
       "path": "games/og-games/sets/lava.json",
-      "sha": "0e69276afd10e72ef56adddbd5aac6b3d464d0c1"
+      "sha": "f33b749f62e80c15c799d2075628ad9f9a63db08"
     },
     {
       "path": "games/og-games/sets/marble.json",
-      "sha": "ccba241db1305c30f399a9aba48e3dfb863095bb"
+      "sha": "da7b227233deb29b9ad1082099c22f55dcb99443"
     },
     {
       "path": "games/og-games/sets/neon.json",
-      "sha": "77f0b9f0b5f1ee5f929a8803e9eaf6f50516f4dc"
+      "sha": "737a26d4157b49ecabf06f0300ba4a10f18cc1b6"
     },
     {
       "path": "games/og-games/sets/ocean.json",
-      "sha": "08393ca5da45dcd6b9f0e478eb763bd82cb66508"
+      "sha": "3a5a9998a304337fa3780c279f3168618cc68bf7"
+    },
+    {
+      "path": "games/og-games/sets/pirates.json",
+      "sha": "39c8c484424fcda32a10638f0ee14731995845f1"
     },
     {
       "path": "games/og-games/sets/pumpkin.json",
-      "sha": "dce0b5cbfe43df15df1b03a00e1a73b592d7abdc"
+      "sha": "5e8067fa3d8f181cce711a237448c4d1e3fa7899"
     },
     {
       "path": "games/og-games/sets/retro.json",
-      "sha": "bb22e92d0990fc11ed54cf42172c78e584dacecf"
+      "sha": "f4b2f706f7dc7cf9418e792ce3f69c7b08d1c8aa"
     },
     {
       "path": "games/og-games/sets/royal.json",
-      "sha": "b2ade1dfe00afed707e9122fd69697b498fa74a8"
+      "sha": "5018838019eca45598d3f65a8e258a37d8ced673"
     },
     {
       "path": "games/og-games/sets/tropical.json",
-      "sha": "e4295b5071e7e38431e9d9b27ca4e71695036bb6"
+      "sha": "b86d163735c88793e1c5c5ce59acfbdf1c205604"
     }
   ]
 }
