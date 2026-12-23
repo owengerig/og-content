@@ -35,6 +35,10 @@ Update it in the same PR when a service, a plan or a limit changes.
 |---|---|---|---|---|
 | GitHub raw file hosting | No | Free | Downloads can be refused; nothing is charged | Not needed |
 
+## Limits, caps and guardrails
+
+Nothing on this page can charge for use, so there are no caps or alerts to set. Anything new that can charge needs a hard stop and an alert before it's used.
+
 ## Build and development tools
 
 | Tool (maker) | Licence or terms | Used for | Where |
