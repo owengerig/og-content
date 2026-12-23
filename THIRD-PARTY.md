@@ -39,6 +39,14 @@ Update it in the same PR when a service, a plan or a limit changes.
 
 Nothing on this page can charge for use, so there are no caps or alerts to set. Anything new that can charge needs a hard stop and an alert before it's used.
 
+## Free tiers and estimated use
+
+What each service gives us free, and how far that goes. Checked Dec 23, 2026. "Used now" is what the provider's own page shows for December; the last two columns are **estimates** worked out from the code, so check them against real use once there are players.
+
+| Service | Free tier | Used now | Estimated use per user | Users the free tier covers |
+|---|---|---|---|---|
+| GitHub raw file hosting | Free, no published allowance; heavy traffic can be slowed or refused | Not shown to us | A few small downloads a session from every game, kept on the device | Not published |
+
 ## Build and development tools
 
 | Tool (maker) | Licence or terms | Used for | Where |
