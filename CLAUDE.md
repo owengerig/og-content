@@ -14,14 +14,15 @@ Live content every app downloads at runtime. **Public repo: never put anything p
    write changes under `## Unreleased` in the CHANGELOG; the Release workflow sets the version.
 4. Say so **before** making a kit or OG Core change that is **breaking** (a game or app on `v1` would no longer compile
    or work): that needs a major release (`v2`), which is Owen's decision.
-5. The README has two numbered TODO lists (no checkboxes, each with its own numbering): **TODOs** (headed "TODOs (see
-   parent TODOs)", linking OG-Spec's [parent TODOs](https://github.com/owengerig/OG-Spec/blob/main/docs/TODO.md)),
-   for the coming release, and under it **Next Release TODOs**, for long-running items left for a later release (a
-   platform not built yet, say). So Owen can say "TODO 4 is done" or "next TODO 2 is done"; when an item is removed or
-   moved, renumber the ones after it in that list. Before a release the TODO list is clean (only standing items):
-   anything intentionally not done moves to **Next Release TODOs**, with Owen's OK. Items for every project, or for
-   several, go once in the parent TODOs ("parent TODO 3", listing the projects they apply to), not in each README;
-   check them too before a release.
+5. **Open items are GitHub issues, in the repo they belong to.** No TODO lists in the README or the docs. Something for
+   several repos, or for every repo, gets a main issue in
+   [OG-Spec](https://github.com/owengerig/OG-Spec/issues?q=is%3Aissue+is%3Aopen+label%3Aparent) (label `parent`) and a
+   sub-issue in each repo it affects. Label `next-release`: a long-running item left for a later release (a platform not
+   built yet, say). Label `note`: something to remember, not a task. Look for an existing issue before opening a new
+   one. When an item is done, close its issue (a pull request can say "Closes #12"), and close a main issue once its
+   sub-issues are. Before a release the repo has no open issues left except the `next-release` and `note` ones:
+   anything intentionally not done gets the `next-release` label, with Owen's OK. og-test and og-content are public
+   repos, so their issues are public too.
 6. Secrets, keys, signing files and anything that needs backing up never go in a repo: they live in
    `C:\og\vault\software secrets` on Owen's PC.
 7. **Store listings:** every app's store age rating and privacy answers say cartoon violence only, no blood, crude
@@ -56,7 +57,7 @@ Live content every app downloads at runtime. **Public repo: never put anything p
     no game engine, Android SDK, emulator or browser (lint, data checks, plain unit tests; about a minute). **The full
     tests run on Owen's PC** with og-utils' `.\fetch-pull-all.ps1 <repo> -Test`, which finds every kind of test the
     same way in every repo (pytest, npm test, Gradle unit tests, Unity EditMode / PlayMode, `tools\*-test.ps1`,
-    Unreal Automation, Playwright end-to-end) and ends by listing the README's TODOs; a new kind of test is added to
+    Unreal Automation, Playwright end-to-end) and ends by listing the repo's open issues; a new kind of test is added to
     `-Test`, not to a GitHub workflow. A pull request that adds or changes a feature, or fixes a bug that reached
     testers, updates the plan and adds or updates its automated tests in the same PR (a fixed bug gets a test that
     would have caught it). Before every production release (a **Store release** build; for the kit, the OG Core and
@@ -69,7 +70,7 @@ Live content every app downloads at runtime. **Public repo: never put anything p
     the whole checklist for that app first: check every item you can (the repo, the store consoles and the OG
     Software site in the browser, og-content), do what the chat can (asking before anything that publishes or sends
     for review), and report what's done, what you did, what's left for Owen (with links and PowerShell) and what
-    doesn't apply. Help him get the TODO list clean (rule 5). Never call an app ready while an item is open. Anything
+    doesn't apply. Help him get the open issues clean (rule 5). Never call an app ready while an item is open. Anything
     learned on a release that the checklist doesn't have goes into the checklist in the same chat.
 16. **Release notes.** Every repo that releases keeps one release notes page, linked near the top of its README:
     an app's or game's `RELEASE-NOTES.md`, the kit's package `CHANGELOG.md`, the OG Core's `CHANGELOG.md`. A pull

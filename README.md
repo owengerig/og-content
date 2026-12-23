@@ -196,7 +196,7 @@ primary and secondary don't look like the set's confirm, back or currency (also 
 look like an active role. An unknown style, finish or decoration only warns (apps skip what they can't draw, so a new
 look can ship before every app draws it). Tests: `python3 -m pytest tools`.
 
-**Not live yet:** no theme has a `buttons` set until the kit and the OG Core draw them (their README TODOs); add the
+**Not live yet:** no theme has a `buttons` set until the kit and the OG Core draw them (their issues); add the
 first sets after those releases.
 
 ## Versions
@@ -205,15 +205,9 @@ Every app's Settings → VERSIONS lists `Content <shared version>` and `Game con
 `1.0.0` and `1.0.3`: the versions in `manifest.json` and `games/<game>/manifest.json` (both restarted at 1.0.0 in
 December 2026; apps only check that the version changed, not that it went up).
 
-## TODOs (see [parent TODOs](https://github.com/owengerig/OG-Spec/blob/main/docs/TODO.md))
+## Open items
 
-1. **First seasonal button sets** (OG-SPEC THEME-11): once the kit and the OG Core releases draw button sets, add
-   `buttons` to the seasonal months (December: holly, a deep red back and pine green confirm; October: cobweb; winter:
-   snow-cap and frost; spring: petals) and run `python3 tools/themes.py check`.
-
-## Next Release TODOs
-
-Long-running items left for a later release (see rule 5 in `CLAUDE.md`): moved here from **TODO** when they're
-intentionally not done for the coming release, so **TODO** is clean before each release. Numbered on their own
-("next TODO 2").
-
+Open items are this repo's [GitHub issues](https://github.com/owengerig/og-content/issues), not a list here (rule 5 in `CLAUDE.md`). Label `next-release`: left
+for a later release; label `note`: something to remember, not a task. Items for several repos have a
+[main issue in OG-Spec](https://github.com/owengerig/OG-Spec/issues?q=is%3Aissue+is%3Aopen+label%3Aparent)
+with a sub-issue in each repo.
