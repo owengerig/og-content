@@ -47,6 +47,9 @@ this file is CC BY-SA 4.0 too), with offensive, crude and insulting words taken 
 (the server reads `v1`), showing the message; `"off": false` turns it back on. Blocking, reporting and deleting data
 keep working.
 
+`games/borderline/online.json` is the same kind of kill switch for Borderline's server: `{"off": true, "message": "..."}`
+pauses every call to it after **Release content**, and `"off": false` turns it back on. Deleting your data keeps working.
+
 ## How apps download it
 
 1. Fetch `versions.json` (a few hundred bytes). If the shared version and this game's version match the copies
