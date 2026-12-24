@@ -509,6 +509,54 @@
         "name": "Lamp Teal",
         "hex": "#3AA6B0"
       }
+    },
+    {
+      "app": "tiki-bee",
+      "label": "Tiki Bee",
+      "primary": {
+        "id": "wisteria-purple",
+        "name": "Wisteria Purple",
+        "hex": "#8B52CC"
+      },
+      "secondary": {
+        "id": "meadow-sky",
+        "name": "Meadow Sky",
+        "hex": "#3A9BDC"
+      },
+      "frame": {
+        "id": "honey-gold",
+        "name": "Honey Gold",
+        "hex": "#FFCF4A"
+      },
+      "ambient": {
+        "id": "sunset-honey",
+        "name": "Sunset Honey",
+        "hex": "#FAB861"
+      }
+    },
+    {
+      "app": "og-mini-golf",
+      "label": "OG Mini Golf",
+      "primary": {
+        "id": "windmill-blue",
+        "name": "Windmill Blue",
+        "hex": "#2F66C8"
+      },
+      "secondary": {
+        "id": "flamingo-pink",
+        "name": "Flamingo Pink",
+        "hex": "#E886AE"
+      },
+      "frame": {
+        "id": "flag-yellow",
+        "name": "Flag Yellow",
+        "hex": "#FFE07A"
+      },
+      "ambient": {
+        "id": "putting-green",
+        "name": "Putting Green",
+        "hex": "#8FD694"
+      }
     }
   ]
 }

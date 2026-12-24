@@ -29,11 +29,12 @@ If a phone is offline, nothing breaks.
 | `switches.json` | **Off switches** for third-party services, read when an app starts. `"off": ["match"]` stops online play in every app; `"apps": {"nato-squad": ["match"]}` in one. Sent to players by **Release content**, like everything here. How it works: the OG Core's `docs/SERVICES.md` | apps on OG Services |
 | `headlines.json` | Random headlines on the victory screen (`wins`), defeat screen (`losses`) and credits screen (`credits`) | games |
 | `games/<game>/manifest.json` | That game's **own version** and a hash of each of its files | that game only |
-| `games/<game>/store.json` | **Game-specific** store items (2D Clash gear, NATO Squad planes and add-ons, Card Combat packs): rarity (which sets the price), optional `price` override, optional `hidden` | that game only |
+| `games/<game>/store.json` | **Game-specific** store items (2D Clash gear, NATO Squad planes and add-ons, Card Combat packs, OG Mini Golf eras): rarity (which sets the price), optional `price` override, optional `hidden`. `fullGameMinutes`: how long the whole game takes, which sets every item's price (OG-SPEC STORE-6) | that game only |
 | `games/<game>/sets/*.json` | **Item sets**: every item a game has (2D Clash weapons, armor and relics; NATO Squad planes and add-ons), each with a fixed rarity, stats and look. Nothing is randomly generated: loot and the store only pick among these. See "Item sets" below. | that game only |
 | `games/<game>/floaters/*.png` | That game's white menu-background shape (cube, jet, card, map, golf ball, book), tinted by the app | that game only |
 
-Game folders: `2d-clash`, `nato-squad`, `card-combat`, `borderline`, `pintally`, `storyhub`, `bumblore`, `og-games` (each app's `gameId`).
+Game folders: `2d-clash`, `nato-squad`, `card-combat`, `borderline`, `pintally`, `storyhub`, `bumblore`, `og-games`,
+`og-mini-golf`, `tiki-bee` (each app's `gameId`).
 An app only ever downloads the shared files and its own game folder; anything that only one game uses belongs in
 that game's folder. A new game needs just a new folder (with at least a `store.json`).
 
