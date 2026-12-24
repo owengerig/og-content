@@ -115,7 +115,7 @@ Items come in themed sets, released over time (2D Clash: `paleolithic`, `copper-
   `christmas`; two per season (BEACH and TROPICAL, HAUNTED and PUMPKIN, CANDY CANE and GINGERBREAD), sold only on the
   store's LIMITED TIME card in June, October and December, never in the stock or loot; once bought they stay.
   A **living pieces set** (DINOSAURS, KINGDOM VS HORDE, PIRATES VS SKELETONS) has only `pieces`, with a `model` that
-  starts with `living:`.
+  starts with `living:`. The seasonal HAUNTED and GINGERBREAD are whole style sets whose pieces are living pieces.
 - Card Combat: `cards` (`games/card-combat/sets/zero.json` is Set Zero) with color, type, cost, attack / health /
   armor, keywords, target and `effects` built from the effect ids the game knows (a new effect needs an app update),
   plus the set's booster `pack`. A downloaded set is used from the next launch.
