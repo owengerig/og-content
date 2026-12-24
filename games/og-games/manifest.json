@@ -1,5 +1,5 @@
 {
-  "version": "1.0.7",
+  "version": "1.0.8",
   "files": [
     {
       "path": "games/og-games/async.json",
@@ -19,7 +19,7 @@
     },
     {
       "path": "games/og-games/store.json",
-      "sha": "5693010ebb3bfd49d449adb7447a0cccead1d5e6"
+      "sha": "fd1cc6ad6d585912a83b84d4d52c408ff0c81e9b"
     },
     {
       "path": "games/og-games/sets/beach.json",

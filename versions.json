@@ -1,13 +1,15 @@
 {
-  "shared": "1.0.6",
+  "shared": "1.0.7",
   "games": {
     "2d-clash": "1.0.0",
     "borderline": "1.0.1",
     "bumblore": "1.0.0",
     "card-combat": "1.0.0",
     "nato-squad": "1.0.7",
-    "og-games": "1.0.7",
+    "og-games": "1.0.8",
+    "og-mini-golf": "1.0.0",
     "pintally": "1.0.0",
-    "storyhub": "1.0.0"
+    "storyhub": "1.0.0",
+    "tiki-bee": "1.0.0"
   }
 }
