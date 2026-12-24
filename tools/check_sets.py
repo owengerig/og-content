@@ -15,7 +15,8 @@ mythic) and #RRGGBB colors. Then the game's own rules:
                stats and/or weapon)
   og-games     one item per slot (board, pieces, cardback, table) with colors a and b; a seasonal set has
                "season" summer / halloween / christmas (sold only on the LIMITED TIME card in its season);
-               a living pieces set (model "living:...") has only its pieces
+               a living pieces set (model "living:...") has only its pieces, unless
+               it's seasonal: then it's a whole style set
 
   python3 tools/check_sets.py
 """
@@ -71,16 +72,17 @@ NATO_NO_SHOT_DAMAGE = {"nuke", "shield"}
 OGG_SLOTS = {"board", "pieces", "cardback", "table"}
 OGG_SEASONS = {"summer", "halloween", "christmas"}
 OGG_CHESS_MODELS = {"bauhaus", "deco", "egypt", "scifi"}   # og-games Resources/OGGames/ChessSets/<model>
-OGG_LIVING_MODELS = {"living:dinosaurs", "living:kingdom", "living:pirates"}   # og-games Resources/OGGames/Living
+OGG_LIVING_MODELS = {"living:dinosaurs", "living:kingdom", "living:pirates",
+                     "living:monsters", "living:frosty"}   # the last two: HAUNTED and GINGERBREAD; og-games Resources/OGGames/Living
 
 
 def check_ogg_set(s, err):
-    """OG Games: a style set has one item per slot; a LIVING PIECES set has only its pieces."""
+    """OG Games: a style set has one item per slot; a LIVING PIECES set has only its pieces, unless it's seasonal."""
     items = s.get("items", [])
     if "season" in s and s["season"] not in OGG_SEASONS:
         err(f"season must be one of {sorted(OGG_SEASONS)}")
     living = any(str(it.get("model", "")).startswith("living:") for it in items)
-    need = ["pieces"] if living else sorted(OGG_SLOTS)
+    need = ["pieces"] if living and "season" not in s else sorted(OGG_SLOTS)
     slots = sorted(it.get("slot", "?") for it in items)
     if slots != need:
         err(f"needs exactly one item per slot {need} (has {slots})")
