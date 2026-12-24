@@ -142,20 +142,22 @@ def in_hue(h, lo, hi):
     return lo <= h <= hi if lo <= hi else (h >= lo or h <= hi)
 
 
-def button_colors(t, fallback):
-    """A theme's button colours by role: its own, else the fallback theme's, else the fixed defaults."""
+def button_colors(t, *fallbacks):
+    """A theme's button colours by role, as the apps work them out (OG-SPEC THEME-11): its own, else each fallback
+    theme's in turn (the app's, then the default), else the fixed defaults. A theme's own primary and secondary count
+    before those of any theme further down."""
     out = dict(BUTTON_DEFAULTS)
-    out["primary"], out["secondary"] = t["primary"]["hex"], t["secondary"]["hex"]
-    for src in (fallback, t):
-        for r, h in ((src or {}).get("buttons") or {}).get("colors", {}).items():
-            out[r] = h
+    for src in reversed((t,) + fallbacks):
+        out["primary"], out["secondary"] = src["primary"]["hex"], src["secondary"]["hex"]
+        out.update((src.get("buttons") or {}).get("colors", {}))
     return out
 
 
-def button_problems(t, fallback=None):
-    """Rules 5 to 7 for a theme's button set, plus rule 8 warnings (prefixed 'warning:')."""
-    b = t.get("buttons")
-    if not b:
+def button_problems(t, *fallbacks):
+    """Rules 5 to 7 for a theme's button set with its gaps filled from the fallbacks, plus rule 8 warnings (prefixed
+    'warning:'). A theme without a set is checked too when a fallback has one: the two are mixed on screen."""
+    b = t.get("buttons") or {}
+    if not b and not any(f.get("buttons") for f in fallbacks):
         return []
     out = []
     for k in b:
@@ -168,7 +170,7 @@ def button_problems(t, fallback=None):
             out.append(f"buttons.colors.{r}: hex must be #RRGGBB uppercase, got {h}")
     if out:
         return out
-    c = button_colors(t, fallback)
+    c = button_colors(t, *fallbacks)
     for r, (lo, hi) in MEANING_HUES.items():
         hue, sat = hue_sat(c[r])
         if not in_hue(hue, lo, hi) or sat < 0.45:
@@ -237,8 +239,11 @@ def check(d):
         for p in problems(t):
             print(f"[{key}] {p}")
             bad += 1
-        fallback = None if key == "default" else d["default"]
-        for p in button_problems(t, fallback):
+        # a month is mixed with the theme of whichever app shows it
+        chains = [()] if key == "default" else [(d["default"],)]
+        if t in d["months"]:
+            chains += [(a, d["default"]) for a in d.get("apps", []) if a.get("buttons")]
+        for p in dict.fromkeys(p for chain in chains for p in button_problems(t, *chain)):
             print(f"[{key}] {p}")
             bad += 0 if p.startswith("warning:") else 1
     print("themes OK" if not bad else f"{bad} problem(s)")
