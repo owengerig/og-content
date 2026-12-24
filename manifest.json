@@ -1,5 +1,5 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "files": [
     {
       "path": "cosmetics.json",
@@ -12,6 +12,10 @@
     {
       "path": "headlines.json",
       "sha": "a5bb68b499c7689b7a8e6146b1038a88a5834341"
+    },
+    {
+      "path": "switches.json",
+      "sha": "ddfa91761adeb1ee9f7681a9b67210b592a4db84"
     },
     {
       "path": "themes.json",

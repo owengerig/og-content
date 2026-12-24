@@ -1,5 +1,5 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "files": [
     {
       "path": "games/og-games/async.json",
@@ -43,7 +43,7 @@
     },
     {
       "path": "games/og-games/sets/gingerbread.json",
-      "sha": "93ffe4d5860bae361305664ad9a632ea7d2ff897"
+      "sha": "d4bfee5c442c4166cf7016d1b6a7f0ce7f5eb210"
     },
     {
       "path": "games/og-games/sets/golden.json",
@@ -51,7 +51,7 @@
     },
     {
       "path": "games/og-games/sets/haunted.json",
-      "sha": "6b3d9c386bfa8d7e45972ee3e06106a4a539cd19"
+      "sha": "e0de142d0db3be8acece273335046eeb607c2e65"
     },
     {
       "path": "games/og-games/sets/kingdom.json",
