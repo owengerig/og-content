@@ -1,4 +1,5 @@
 {
-  "_comment": "OG Games' own store items: the STYLES (boards, piece sets, card backs, tables) from sets/. Rarity comes from the set and sets the price; list an item here only to override it: { \"id\": \"neon-board\", \"price\": 3000 } or { \"id\": \"...\", \"hidden\": true }.",
+  "_comment": "OG Games' own store items: the STYLES (boards, piece sets, card backs, tables) from sets/. Rarity comes from the set and sets the price; list an item here only to override it: { \"id\": \"neon-board\", \"price\": 3000 } or { \"id\": \"...\", \"hidden\": true }. fullGameMinutes: OG Games has no end, so one game finish is 10 typical matches of 8 minutes (OG-SPEC STORE-6).",
+  "fullGameMinutes": 80,
   "items": []
 }

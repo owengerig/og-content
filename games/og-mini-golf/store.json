@@ -1,0 +1,9 @@
+{
+  "_comment": "OG Mini Golf sells the putters, balls and stickers of its item sets, priced by rarity. The prices below are the ones built into the game, for the eras sold for gold: change 'price' to re-price an era, or set 'hidden' to make it free (a seasonal era then opens in its month). List an item id to override its price or take it out of the store ('hidden').",
+  "items": [
+    { "id": "era-modern", "price": 50000 },
+    { "id": "era-christmas", "price": 40000 },
+    { "id": "era-halloween", "price": 40000 },
+    { "id": "era-summer", "price": 40000 }
+  ]
+}
