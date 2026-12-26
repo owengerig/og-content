@@ -5,7 +5,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import themes  # noqa: E402
 
 DATA = json.load(open(themes.PATH))
-DEC = next(m for m in DATA["months"] if m["month"] == "12")
+DECEMBER = next(m for m in DATA["months"] if m["month"] == "12")
+DEC = {k: v for k, v in DECEMBER.items() if k != "buttons"}   # the tests below give it a set of their own
 
 
 def with_buttons(t, b):
@@ -85,3 +86,24 @@ def test_a_month_is_checked_with_every_apps_buttons():
     app = with_buttons(DATA["apps"][0], {"colors": {"disabled": "#2F70E6"}})
     assert errors(month) == []
     assert not themes.check(dict(DATA, months=[month], apps=[app]))
+
+
+def test_seasonal_sets():
+    """The seasons' decorations, and no style: each app keeps its own."""
+    sets = {m["month"]: m.get("buttons") for m in DATA["months"]}
+    want = {"12": "holly", "01": "snow-cap", "02": "snow-cap", "03": "petals", "04": "petals", "05": "petals", "10": "cobweb"}
+    assert {k: b.get("decoration") for k, b in sets.items() if b} == want
+    assert all("style" not in b for b in sets.values() if b)
+
+
+def test_every_set_passes_with_every_app():
+    """No warnings either: every published look is one the apps can draw."""
+    for m in DATA["months"]:
+        for a in DATA["apps"]:
+            assert themes.button_problems(m, a, DATA["default"]) == [], (m["label"], a["app"])
+
+
+def test_december_can_be_told_apart():
+    c = themes.button_colors(DECEMBER, DATA["default"])
+    for a, b in (("confirm", "back"), ("confirm", "primary"), ("back", "primary"), ("confirm", "secondary"), ("back", "secondary")):
+        assert min(themes.de(c[a], c[b], v) for v in (None, *themes.CVD)) >= 12, (a, b)

@@ -47,6 +47,10 @@
         "id": "midnight-navy",
         "name": "Midnight Navy",
         "hex": "#1B2A4A"
+      },
+      "buttons": {
+        "finish": "frost",
+        "decoration": "snow-cap"
       }
     },
     {
@@ -73,6 +77,10 @@
         "id": "true-crimson",
         "name": "True Crimson",
         "hex": "#B3122E"
+      },
+      "buttons": {
+        "finish": "frost",
+        "decoration": "snow-cap"
       }
     },
     {
@@ -97,6 +105,9 @@
         "id": "cerulean-blue",
         "name": "Cerulean Blue",
         "hex": "#2A7DE1"
+      },
+      "buttons": {
+        "decoration": "petals"
       }
     },
     {
@@ -122,6 +133,9 @@
         "id": "kelly-green",
         "name": "Kelly Green",
         "hex": "#4CBB17"
+      },
+      "buttons": {
+        "decoration": "petals"
       }
     },
     {
@@ -146,6 +160,9 @@
         "id": "bright-coral",
         "name": "Bright Coral",
         "hex": "#FF6F61"
+      },
+      "buttons": {
+        "decoration": "petals"
       }
     },
     {
@@ -266,6 +283,9 @@
         "id": "jet-black",
         "name": "Jet Black",
         "hex": "#1A1A1D"
+      },
+      "buttons": {
+        "decoration": "cobweb"
       }
     },
     {
@@ -314,6 +334,13 @@
         "id": "pine-green",
         "name": "Pine Green",
         "hex": "#1F5D3B"
+      },
+      "buttons": {
+        "colors": {
+          "confirm": "#1C8055",
+          "back": "#B81414"
+        },
+        "decoration": "holly"
       }
     }
   ],

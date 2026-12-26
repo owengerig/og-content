@@ -203,8 +203,18 @@ primary and secondary don't look like the set's confirm, back or currency (also 
 look like an active role. An unknown style, finish or decoration only warns (apps skip what they can't draw, so a new
 look can ship before every app draws it). Tests: `python3 -m pytest tools`.
 
-**Not live yet:** no theme has a `buttons` set until the kit and the OG Core draw them (their issues); add the
-first sets after those releases.
+The sets so far. The style is left out on purpose, so each app keeps its own:
+
+| Months | Set |
+|---|---|
+| January, February | `frost` finish, `snow-cap` decoration |
+| March, April, May | `petals` decoration |
+| October | `cobweb` decoration |
+| December | pine green confirm, deep red back, `holly` decoration |
+
+An app made before button sets skips `buttons` and keeps the month's four colors and the usual green, red and gold.
+**Before a Release content that first brings sets**, the kit and the OG Core that draw them are released, and so is
+every app that keeps its own button style and has to switch the theme's off (see the pull request that added the sets).
 
 ## Versions
 
