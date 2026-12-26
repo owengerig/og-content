@@ -22,7 +22,8 @@
       "rarity": "mythic",
       "a": "#FFD23F",
       "b": "#FF5E78",
-      "blurb": "Mango and hibiscus."
+      "blurb": "Coconuts, toucans, palms and a pineapple king.",
+      "model": "tropical"
     },
     {
       "id": "tropical-cardback",

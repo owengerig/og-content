@@ -20,7 +20,8 @@
       "rarity": "epic",
       "a": "#FFD86B",
       "b": "#7A1E3A",
-      "blurb": "Pieces for chess and checkers."
+      "blurb": "Crowns, velvet, jewels and gold trim.",
+      "model": "royal"
     },
     {
       "id": "royal-cardback",
