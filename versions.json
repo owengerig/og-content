@@ -1,10 +1,11 @@
 {
-  "shared": "1.0.7",
+  "shared": "1.0.8",
   "games": {
     "2d-clash": "1.0.0",
     "borderline": "1.0.1",
     "bumblore": "1.0.0",
     "card-combat": "1.0.0",
+    "fish-logger": "1.0.0",
     "nato-squad": "1.0.7",
     "og-games": "1.0.9",
     "og-mini-golf": "1.0.0",
