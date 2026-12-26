@@ -1,6 +1,5 @@
 """Tests for tools/check_sets.py's OG Games rules. Run: python3 -m pytest tools"""
-import glob
-import json, json, os, sys
+import glob, json, os, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import check_sets  # noqa: E402
