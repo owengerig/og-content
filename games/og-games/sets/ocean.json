@@ -20,7 +20,8 @@
       "rarity": "rare",
       "a": "#FFF6E0",
       "b": "#0E3D5C",
-      "blurb": "Pieces for chess and checkers."
+      "blurb": "Pearls, seahorses, spiral shells and a king with a trident.",
+      "model": "ocean"
     },
     {
       "id": "ocean-cardback",

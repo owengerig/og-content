@@ -20,7 +20,8 @@
       "rarity": "epic",
       "a": "#FFB13B",
       "b": "#2B1D1D",
-      "blurb": "Pieces for chess and checkers."
+      "blurb": "Volcanoes, dragons and living flame.",
+      "model": "lava"
     },
     {
       "id": "lava-cardback",

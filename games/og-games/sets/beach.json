@@ -22,7 +22,8 @@
       "rarity": "mythic",
       "a": "#FFFFFF",
       "b": "#2FA4D6",
-      "blurb": "Seashell white against ocean blue."
+      "blurb": "Beach balls, sandcastles, parasols and a lighthouse king.",
+      "model": "beach"
     },
     {
       "id": "beach-cardback",

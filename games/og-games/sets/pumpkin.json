@@ -22,7 +22,8 @@
       "rarity": "mythic",
       "a": "#FFB347",
       "b": "#2E1F12",
-      "blurb": "Candlelight orange and night brown."
+      "blurb": "Black cats, candles and a grinning jack-o'-lantern king.",
+      "model": "pumpkin"
     },
     {
       "id": "pumpkin-cardback",

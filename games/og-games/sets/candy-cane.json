@@ -22,7 +22,8 @@
       "rarity": "mythic",
       "a": "#FFF5F5",
       "b": "#C21F2F",
-      "blurb": "Peppermint white against candy red."
+      "blurb": "Peppermints, gingerbread towers, cupcakes and a lollipop king.",
+      "model": "candy-cane"
     },
     {
       "id": "candy-cane-cardback",

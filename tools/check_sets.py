@@ -71,7 +71,9 @@ NATO_NO_SHOT_DAMAGE = {"nuke", "shield"}
 
 OGG_SLOTS = {"board", "pieces", "cardback", "table"}
 OGG_SEASONS = {"summer", "halloween", "christmas"}
-OGG_CHESS_MODELS = {"bauhaus", "deco", "egypt", "scifi"}   # og-games Resources/OGGames/ChessSets/<model>
+# og-games Resources/OGGames/ChessSets/<model>; an app from before a model shows the classic pieces in the colors a and b
+OGG_CHESS_MODELS = {"bauhaus", "deco", "egypt", "scifi",
+                    "ocean", "garden", "lava", "royal", "diamond", "beach", "tropical", "pumpkin", "candy-cane"}
 OGG_LIVING_MODELS = {"living:dinosaurs", "living:kingdom", "living:pirates",
                      "living:monsters", "living:frosty"}   # the last two: HAUNTED and GINGERBREAD; og-games Resources/OGGames/Living
 
