@@ -20,7 +20,8 @@
       "rarity": "common",
       "a": "#FFE07A",
       "b": "#B4452F",
-      "blurb": "Pieces for chess and checkers."
+      "blurb": "Toadstools, tulips, daisies and a king clipped from a hedge.",
+      "model": "garden"
     },
     {
       "id": "garden-cardback",

@@ -36,3 +36,10 @@ def test_a_style_set_still_needs_every_slot():
 
 def test_a_model_the_app_lacks_is_refused():
     assert problems([item("pieces", model="living:robots")])
+
+
+def test_nine_sets_have_their_own_pieces():
+    for name in ("ocean", "garden", "lava", "royal", "diamond", "beach", "tropical", "pumpkin", "candy-cane"):
+        with open(os.path.join(check_sets.ROOT, "games", "og-games", "sets", name + ".json"), encoding="utf-8") as f:
+            pieces = [i for i in json.load(f)["items"] if i["slot"] == "pieces"]
+        assert [i.get("model") for i in pieces] == [name]

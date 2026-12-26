@@ -21,7 +21,8 @@
       "rarity": "mythic",
       "a": "#FFFFFF",
       "b": "#5AA9D6",
-      "blurb": "Pieces for chess and checkers."
+      "blurb": "Every piece cut like a gem.",
+      "model": "diamond"
     },
     {
       "id": "diamond-cardback",
