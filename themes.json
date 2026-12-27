@@ -581,6 +581,30 @@
         "name": "River Teal",
         "hex": "#2C8C99"
       }
+    },
+    {
+      "app": "rotations",
+      "label": "Rotations",
+      "primary": {
+        "id": "alpine-blue",
+        "name": "Alpine Blue",
+        "hex": "#2C5BB4"
+      },
+      "secondary": {
+        "id": "fresh-powder",
+        "name": "Fresh Powder",
+        "hex": "#CFE0F2"
+      },
+      "frame": {
+        "id": "alpenglow",
+        "name": "Alpenglow",
+        "hex": "#FF7FB6"
+      },
+      "ambient": {
+        "id": "glacier",
+        "name": "Glacier",
+        "hex": "#5FA8DC"
+      }
     }
   ]
 }

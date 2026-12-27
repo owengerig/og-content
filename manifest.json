@@ -1,5 +1,5 @@
 {
-  "version": "1.0.8",
+  "version": "1.0.9",
   "files": [
     {
       "path": "cosmetics.json",
@@ -19,7 +19,7 @@
     },
     {
       "path": "themes.json",
-      "sha": "3814c69caf71261cb1c7f4d45b1b9cb8a68f1bb2"
+      "sha": "8bd7bcf2c87520a3d8954676ec3c8d8a93f5412b"
     },
     {
       "path": "avatars/ace.png",
