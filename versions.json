@@ -1,5 +1,5 @@
 {
-  "shared": "1.0.8",
+  "shared": "1.0.9",
   "games": {
     "2d-clash": "1.0.0",
     "borderline": "1.0.1",
@@ -10,6 +10,7 @@
     "og-games": "1.0.9",
     "og-mini-golf": "1.0.0",
     "pintally": "1.0.0",
+    "rotations": "1.0.0",
     "storyhub": "1.0.0",
     "tiki-bee": "1.0.0"
   }
