@@ -1,5 +1,5 @@
 {
-  "version": "1.0.9",
+  "version": "1.0.10",
   "files": [
     {
       "path": "games/og-games/async.json",
@@ -31,7 +31,7 @@
     },
     {
       "path": "games/og-games/sets/diamond.json",
-      "sha": "1169cee10b4e594ae6b22c59085ae6e7c3236c1f"
+      "sha": "ec3446ec08fcbcf07eea7c0f2043c8f216a370be"
     },
     {
       "path": "games/og-games/sets/dinosaurs.json",
@@ -39,7 +39,7 @@
     },
     {
       "path": "games/og-games/sets/garden.json",
-      "sha": "3b95c778bac6bf974028423f04172af51c92cdc0"
+      "sha": "24fab1f2e6235208689a4b6666e84ddad31d8226"
     },
     {
       "path": "games/og-games/sets/gingerbread.json",
@@ -47,7 +47,7 @@
     },
     {
       "path": "games/og-games/sets/golden.json",
-      "sha": "5269694fad0b6c3b8e6bbcf099cc603dde289035"
+      "sha": "af44b0474d276010cada10fe6ab6ddf81107f8bf"
     },
     {
       "path": "games/og-games/sets/haunted.json",
@@ -59,19 +59,19 @@
     },
     {
       "path": "games/og-games/sets/lava.json",
-      "sha": "41286f8020659eec882629552301d63e9065f61c"
+      "sha": "073733465ca8cf77792d9c75bb5e6427aaf02abf"
     },
     {
       "path": "games/og-games/sets/marble.json",
-      "sha": "da7b227233deb29b9ad1082099c22f55dcb99443"
+      "sha": "1dbf1b2e8149c73045048f732455cc42f3cb94f2"
     },
     {
       "path": "games/og-games/sets/neon.json",
-      "sha": "737a26d4157b49ecabf06f0300ba4a10f18cc1b6"
+      "sha": "4ef2b0302e1bcd15b0d7169364b5836a352583ac"
     },
     {
       "path": "games/og-games/sets/ocean.json",
-      "sha": "92e6cc4931abc011de333c2fb095707ec9ae4192"
+      "sha": "e199279b0a7f2758eb34f4d1469237716e13f26a"
     },
     {
       "path": "games/og-games/sets/pirates.json",
@@ -83,11 +83,11 @@
     },
     {
       "path": "games/og-games/sets/retro.json",
-      "sha": "f4b2f706f7dc7cf9418e792ce3f69c7b08d1c8aa"
+      "sha": "ddf1e68a41426388b971131ab5edff5241d20395"
     },
     {
       "path": "games/og-games/sets/royal.json",
-      "sha": "76d91185bc876819ce1d4f3d0844fb5e170ad5b8"
+      "sha": "232b84e81a80040c8cbcf51d56a3348c40384eb6"
     },
     {
       "path": "games/og-games/sets/tropical.json",
