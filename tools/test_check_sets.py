@@ -34,6 +34,12 @@ def test_a_style_set_still_needs_every_slot():
     assert problems([item("pieces", model="deco")])
 
 
+def test_a_board_pattern_the_app_lacks_is_refused():
+    rest = [item(s) for s in ("cardback", "pieces", "table")]
+    assert problems(rest + [item("board", pattern="lava")]) == []
+    assert problems(rest + [item("board", pattern="lego")])
+
+
 def test_a_model_the_app_lacks_is_refused():
     assert problems([item("pieces", model="living:robots")])
 

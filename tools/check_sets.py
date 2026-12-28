@@ -70,6 +70,8 @@ NATO_ADDON_STATS = {"damage", "fireRate", "crit", "armor"}
 NATO_NO_SHOT_DAMAGE = {"nuke", "shield"}
 
 OGG_SLOTS = {"board", "pieces", "cardback", "table"}
+OGG_BOARDS = {"walnut", "marble", "foliage", "rings", "circuit", "scales", "damask", "lava", "sun", "facets",   # painted squares: og-games Rules/Boards/BoardPaint.cs
+              "stripes", "plaid", "stars", "dots", "waves", "webs", "snowflakes", "leaves", "diamonds", "rosette", "grid"}   # faint, one gray
 OGG_SEASONS = {"summer", "halloween", "christmas"}
 # og-games Resources/OGGames/ChessSets/<model>; an app from before a model shows the classic pieces in the colors a and b
 OGG_CHESS_MODELS = {"bauhaus", "deco", "egypt", "scifi",
@@ -92,6 +94,8 @@ def check_ogg_set(s, err):
         for c in ("a", "b"):
             if not HEX.match(str(it.get(c, ""))):
                 err(f"color {c} must be #RRGGBB (uppercase)", it.get("id", "?"))
+        if it.get("slot") == "board" and "pattern" in it and it["pattern"] not in OGG_BOARDS:
+            err(f"a board's pattern must be one of {sorted(OGG_BOARDS)}", it.get("id", "?"))
         if "model" in it and (it.get("slot") != "pieces" or it["model"] not in OGG_CHESS_MODELS | OGG_LIVING_MODELS):
             err(f"model is only for pieces and must be one of {sorted(OGG_CHESS_MODELS | OGG_LIVING_MODELS)}", it.get("id", "?"))
 
