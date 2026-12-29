@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": "games/hunter/store.json",
+      "sha": "f92b7102c4809b1a383cb4c3fd96443cf0b8ebdc"
+    },
+    {
+      "path": "games/hunter/floaters/track.png",
+      "sha": "1deae937fdd235fecdc2a0ad927d9e0446e2c684"
+    }
+  ]
+}
