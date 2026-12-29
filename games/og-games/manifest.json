@@ -1,5 +1,5 @@
 {
-  "version": "1.0.10",
+  "version": "1.0.11",
   "files": [
     {
       "path": "games/og-games/async.json",
@@ -83,7 +83,7 @@
     },
     {
       "path": "games/og-games/sets/retro.json",
-      "sha": "ddf1e68a41426388b971131ab5edff5241d20395"
+      "sha": "f29c4ba02adc702566002343edbe879e438cce53"
     },
     {
       "path": "games/og-games/sets/royal.json",
