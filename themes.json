@@ -605,6 +605,30 @@
         "name": "Glacier",
         "hex": "#5FA8DC"
       }
+    },
+    {
+      "app": "hunter",
+      "label": "Hunter",
+      "primary": {
+        "id": "pine",
+        "name": "Pine",
+        "hex": "#2F5D50"
+      },
+      "secondary": {
+        "id": "canvas",
+        "name": "Canvas",
+        "hex": "#D8CDB4"
+      },
+      "frame": {
+        "id": "blaze-orange",
+        "name": "Blaze Orange",
+        "hex": "#FF8A1E"
+      },
+      "ambient": {
+        "id": "fir",
+        "name": "Fir",
+        "hex": "#4F7A55"
+      }
     }
   ]
 }
