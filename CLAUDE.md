@@ -96,5 +96,12 @@ OG Kit Native. In a game's notes, "the kit" means the kit that game is built on.
     done the same way, with the stores' command-line tools (App Store Connect `asc`, Google Play, Microsoft Store
     `msstore`). GitHub workflows are only for pull-request checks and the kits' and og-content's Release workflows, and
     any run still needs Owen's OK (rule 1).
+18. **Keep the setup and release docs current.** When something changes what a new app needs (accounts and their
+    permissions, keys and signing, the vault, og-utils' scripts, the og-worker, `og-project.json`, a platform's steps)
+    or what a release needs (a store's new requirement, a changed command, a new check), update OG-Spec's
+    [New project setup](https://github.com/owengerig/OG-Spec/blob/main/docs/NEW-PROJECT.md) and
+    [Checklist for Release](https://github.com/owengerig/OG-Spec/blob/main/docs/RELEASE-CHECKLIST.md) in the same chat,
+    with a pull request in OG-Spec, and say so. The same goes for the pages they point to (the kits' new-game setup,
+    og-utils' README, the og-worker's README).
 
 How building, versions, store releases, tags and rebuilding work: project-default-unity's `docs/RELEASING.md`.
