@@ -4,15 +4,26 @@ Live content every app downloads at runtime. **Public repo: never put anything p
 `v1` branch; change content on `main`, and it reaches players only when Owen runs **Release content** (which moves
 `v1` forward). Never push straight to `v1`. See README.md, "Building and releasing".
 
+## Names
+
+Three shared kits (Owen, Dec 29, 2026). Always say which one; never just "the kit" or "the core":
+- **OG Kit Native**: `project-default` (called "the OG Core" before): the spec (`docs/OG-SPEC.md`), the shared data and
+  tests (`shared/`), and the building blocks for native Android, iOS and web apps.
+- **OG Kit Unity**: `project-default-unity` (called "the OG Kit" before): the Unity package the Unity games use.
+- **OG Kit Unreal**: `og-kit-unreal`: the Unreal plugin the Unreal games use.
+
+Older text, issues and file names (`og-core.json`, `.og-core-version`, `og_core_sync.py`) still say "OG Core": it means
+OG Kit Native. In a game's notes, "the kit" means the kit that game is built on.
+
 ## Rules for every chat in this repo
 
 1. **Never run, re-run or dispatch a GitHub Actions workflow** without Owen's explicit OK for that specific run.
    (Pushes may start push-triggered checks; that's expected.)
 2. **Never delete or move version tags** (`v1.2.0`), and never push to, force-push or delete the major-version
-   branches (`v1`, `v2`) of the kit, the OG Core or og-content. Only their Release workflows move them.
-3. **Never bump versions by hand.** Apps: the **Store release** checkbox on the build forms does it. Kit / OG Core:
+   branches (`v1`, `v2`) of the kits (OG Kit Unity, OG Kit Unreal, OG Kit Native) or og-content. Only their Release workflows move them.
+3. **Never bump versions by hand.** Apps: the **Store release** checkbox on the build forms does it. Kits:
    write changes under `## Unreleased` in the CHANGELOG; the Release workflow sets the version.
-4. Say so **before** making a kit or OG Core change that is **breaking** (a game or app on `v1` would no longer compile
+4. Say so **before** making a kit change (OG Kit Unity, Unreal or Native) that is **breaking** (a game or app on `v1` would no longer compile
    or work): that needs a major release (`v2`), which is Owen's decision.
 5. **Open items are GitHub issues, in the repo they belong to.** No TODO lists in the README or the docs. Something for
    several repos, or for every repo, gets a main issue in
@@ -34,9 +45,8 @@ Live content every app downloads at runtime. **Public repo: never put anything p
    (never the work account OwenG-AVISPL).
 9. **Commits** are authored `OG Software <owengerig@hotmail.com>`, with no Claude co-author or session lines.
    Changes go in pull requests that the chat merges once the checks pass, unless Owen says to wait (see rule 10).
-10. **Shared code reaches apps only through a release.** Kit and OG Core changes go on their `main`; games and apps
-    get them only after Owen runs that repo's Release (which moves `v1`). A game change that needs unreleased kit or
-    core code waits for that release (leave its PR open and say so). Games and apps always point at `v1`, never
+10. **Shared code reaches apps only through a release.** Kit changes go on each kit's `main`; games and apps
+    get them only after Owen runs that repo's Release (which moves `v1`). A game change that needs unreleased kit code waits for that release (leave its PR open and say so). Games and apps always point at `v1`, never
     `main`, in what's committed (a local `#main` is fine for testing). Commit `packages-lock.json` /
     `.og-core-version` with the change that updates them.
 11. **Third-party content and services are documented.** Each repo lists everything it uses that someone else made or
@@ -60,8 +70,7 @@ Live content every app downloads at runtime. **Public repo: never put anything p
     Unreal Automation, Playwright end-to-end); a new kind of test is added to
     `-Test`, not to a GitHub workflow. A pull request that adds or changes a feature, or fixes a bug that reached
     testers, updates the plan and adds or updates its automated tests in the same PR (a fixed bug gets a test that
-    would have caught it). Before every production release (a **Store release** build; for the kit, the OG Core and
-    og-content, their Release), `-Test` passes and, for an app, the manual tests are run, with the result added to
+    would have caught it). Before every production release (a **Store release** build; for the kits and og-content, their Release), `-Test` passes and, for an app, the manual tests are run, with the result added to
     the plan's log.
 15. **Release checklist.** OG-Spec's [Checklist for Release](https://github.com/owengerig/OG-Spec/blob/main/docs/RELEASE-CHECKLIST.md) is what makes an app ready for its stores
     (accounts, signing and secrets, the build and its tests, in-app purchases, the OG Software site and privacy pages,
@@ -73,8 +82,8 @@ Live content every app downloads at runtime. **Public repo: never put anything p
     doesn't apply. Help him get the open issues clean (rule 5). Never call an app ready while an item is open. Anything
     learned on a release that the checklist doesn't have goes into the checklist in the same chat.
 16. **Release notes.** Every repo that releases keeps one release notes page, linked near the top of its README:
-    an app's or game's `RELEASE-NOTES.md`, the kit's package `CHANGELOG.md`, the OG Core's `CHANGELOG.md`. A pull
-    request that changes what players get (for the kit and the OG Core: what the games and apps get) adds a line
+    an app's or game's `RELEASE-NOTES.md`, each kit's `CHANGELOG.md`. A pull
+    request that changes what players get (for a kit: what the games and apps get) adds a line
     under `## Unreleased` in the same PR, written for them. A **Store release** build or the Release workflow turns
     that section into the version's heading (version, build, date and time, Pacific). When a version reaches a store,
     or reaches one store and not another, add a line under its heading saying which store and when ("App Store: live
