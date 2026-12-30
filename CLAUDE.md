@@ -88,5 +88,13 @@ OG Kit Native. In a game's notes, "the kit" means the kit that game is built on.
     that section into the version's heading (version, build, date and time, Pacific). When a version reaches a store,
     or reaches one store and not another, add a line under its heading saying which store and when ("App Store: live
     Dec 21, 2026 11:57 AM PT"). Paste the version's notes into each store's "What's new" when submitting.
+17. **Builds run from the command line, not GitHub workflows** (Owen, Dec 30, 2026). Build on Owen's Surface laptop
+    or in the og-worker container with og-utils' scripts; both can build every platform, with these exceptions:
+    **iOS / Apple TV** always through og-utils' `og-test-run.ps1` (never start og-test-workflow or a Build iOS workflow
+    any other way); **Windows** in the worker with Unity's Mono build, or on the Surface; **Xbox** on the Surface;
+    **Unreal** on the Surface (full engine) or in the worker (build and test only). Sending builds to the stores is
+    done the same way, with the stores' command-line tools (App Store Connect `asc`, Google Play, Microsoft Store
+    `msstore`). GitHub workflows are only for pull-request checks and the kits' and og-content's Release workflows, and
+    any run still needs Owen's OK (rule 1).
 
 How building, versions, store releases, tags and rebuilding work: project-default-unity's `docs/RELEASING.md`.
