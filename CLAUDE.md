@@ -49,6 +49,11 @@ OG Kit Native. In a game's notes, "the kit" means the kit that game is built on.
     get them only after Owen runs that repo's Release (which moves `v1`). A game change that needs unreleased kit code waits for that release (leave its PR open and say so). Games and apps always point at `v1`, never
     `main`, in what's committed (a local `#main` is fine for testing). Commit `packages-lock.json` /
     `.og-core-version` with the change that updates them.
+    **Local copies test the kits' newest code** (Owen, Dec 30, 2026): on the Surface and in the og-worker, every Unity
+    game's local copy points its kit at `#main`, kept up to date and never committed (a git hook, the pull-request check
+    and `og-build -Release` refuse a committed `#main`). Apps with a copied-in kit (OG Kit Native, OG Kit Unreal) are
+    tested against that kit's `main` in a throwaway copy (a git worktree), never in the working folder. Test builds show
+    which kit they were built with; store builds are always made from a fresh copy of GitHub with `v1`.
 11. **Third-party content and services are documented.** Each repo lists everything it uses that someone else made or
     runs on one page, `THIRD-PARTY.md`, linked near the top of its README: assets (art, models, sounds, music, fonts),
     libraries and packages, APIs and online services, and build tools. Add something new there in the same PR: who
