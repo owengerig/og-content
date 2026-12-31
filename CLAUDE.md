@@ -20,9 +20,10 @@ OG Kit Native. In a game's notes, "the kit" means the kit that game is built on.
 1. **Never run, re-run or dispatch a GitHub Actions workflow** without Owen's explicit OK for that specific run.
    (Pushes may start push-triggered checks; that's expected.)
 2. **Never delete or move version tags** (`v1.2.0`), and never push to, force-push or delete the major-version
-   branches (`v1`, `v2`) of the kits (OG Kit Unity, OG Kit Unreal, OG Kit Native) or og-content. Only their Release workflows move them.
+   branches (`v1`, `v2`) of the kits (OG Kit Unity, OG Kit Unreal, OG Kit Native) or og-content. Only a release moves them (the Release workflow or og-utils' `og-release`), and a release only ever runs when Owen
+   explicitly says to release that repo: never on anyone else's say-so, a job's, a schedule's or a chat's own idea.
 3. **Never bump versions by hand.** Apps: the **Store release** checkbox on the build forms does it. Kits:
-   write changes under `## Unreleased` in the CHANGELOG; the Release workflow sets the version.
+   write changes under `## Unreleased` in the CHANGELOG; the release (its Release workflow or `og-release`) sets the version.
 4. Say so **before** making a kit change (OG Kit Unity, Unreal or Native) that is **breaking** (a game or app on `v1` would no longer compile
    or work): that needs a major release (`v2`), which is Owen's decision.
 5. **Open items are GitHub issues, in the repo they belong to.** No TODO lists in the README or the docs. Something for
@@ -100,7 +101,9 @@ OG Kit Native. In a game's notes, "the kit" means the kit that game is built on.
     **Unreal** on the Surface (full engine) or in the worker (build and test only). Sending builds to the stores is
     done the same way, with the stores' command-line tools (App Store Connect `asc`, Google Play, Microsoft Store
     `msstore`). GitHub workflows are only for pull-request checks and the kits' and og-content's Release workflows, and
-    any run still needs Owen's OK (rule 1).
+    any run still needs Owen's OK (rule 1). The kits' and og-content's releases can also run from the command line
+    with og-utils' `og-release <repo>`, on the Surface or in the og-worker (the same steps as the Release workflow), and only
+    when Owen explicitly says to release that repo (rule 2).
 18. **Keep the setup and release docs current.** When something changes what a new app needs (accounts and their
     permissions, keys and signing, the vault, og-utils' scripts, the og-worker, `og-project.json`, a platform's steps)
     or what a release needs (a store's new requirement, a changed command, a new check), update OG-Spec's
