@@ -103,8 +103,7 @@ OG Kit Native. In a game's notes, "the kit" means the kit that game is built on.
     `msstore`). GitHub workflows are only for pull-request checks and the kits' and og-content's Release workflows, and
     any run still needs Owen's OK (rule 1). The kits' and og-content's releases can also run from the command line
     with og-utils' `og-release <repo>`, on the Surface or in the og-worker (the same steps as the Release workflow), and only
-    when Owen explicitly says to release that repo (rule 2). `og-release` is being built (og-utils #233): until it's
-    merged, releases run from GitHub only.
+    when Owen explicitly says to release that repo (rule 2).
 18. **Keep the setup and release docs current.** When something changes what a new app needs (accounts and their
     permissions, keys and signing, the vault, og-utils' scripts, the og-worker, `og-project.json`, a platform's steps)
     or what a release needs (a store's new requirement, a changed command, a new check), update OG-Spec's
