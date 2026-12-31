@@ -70,6 +70,8 @@ The same rules are in every OG Software repo and on OG-Spec's [Rules for Claude]
     libraries and packages, APIs and online services, and build tools. Add something new there in the same PR: who
     makes it, the licence or terms, what it's used for and where it is; for a service, also what it's sent. Check the
     licence first: files whose licence forbids public repos never go in og-content or any other public repo.
+    After changing a `THIRD-PARTY.md`, rebuild OG-Spec's [third-party map](https://github.com/owengerig/OG-Spec/blob/main/docs/third-party-map.html)
+    (og-utils' `og-third-party-map`, or `python tools\third_party_map.py`) and commit it to OG-Spec in the same chat.
 12. **Links.** Whenever a URL is relevant to what Owen asks (a store page, a console page, docs, a PR, a run), include
     the link.
 13. **PowerShell for what the chat can't do.** When an operation can't be done from the chat or the og-worker but Owen
