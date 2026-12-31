@@ -133,6 +133,9 @@ The same rules are in every OG Software repo and on OG-Spec's [Rules for Claude]
     `<repo>`", which `og-release` checks), a workflow run, sending for review, publishing, a `--write` store command or
     deleting what can't be restored, unless Owen asked for that in this chat. No secret in a job's text. Read the
     job's results in `jobs\done` before telling Owen it worked.
+    Queue it with og-utils' `og-job add <file.md>` where the chat can run scripts, and **tell Owen about the failed jobs
+    it lists every time a job is queued** ("queued, but 3 jobs failed earlier: ..."); a chat that can only write files
+    reads `jobs\FAILED-JOBS.txt` after adding one (no such file: none failed). Ask him before `og-job retry` or `dismiss`.
 21. **These rules are kept in one place.** OG-Spec's [Rules for Claude](https://github.com/owengerig/OG-Spec/blob/main/docs/CLAUDE-RULES.md)
     holds them, with the names section. When a rule changes (Owen's new decision, or a change he asks for), update
     that page and the rules section of every repo's `CLAUDE.md` in the same chat, with a pull request in each (StoryHub:
