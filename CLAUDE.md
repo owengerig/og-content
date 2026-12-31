@@ -142,5 +142,15 @@ The same rules are in every OG Software repo and on OG-Spec's [Rules for Claude]
     into `dev`, then the `dev` → `main` release), and say so. Rule numbers never change: a new rule gets the next
     number, and a rule that no longer applies stays as "(retired)". A rule for one repo only goes in that repo's own
     section of its `CLAUDE.md`, not here.
+22. **Third-party services: re-check their limits whenever we use them in a new way.** Any change that creates, reads,
+    updates or deletes data through someone else's service (the stores' APIs, GitHub, Cloudflare, AWS, Unity Gaming
+    Services, Epic, Google Cloud, Stripe, a data provider) gets a task issue to re-check that service's limits and caps
+    (rate limits and quotas, free-tier and paid caps, costs, size limits, rules like Google Play's one open edit at a
+    time, keys or tokens that expire) and whether our wrapper (`og-play`, `og-asc`, `og-msstore`, `gh`, the app's own
+    client) handles them: retries and waiting, clear errors, staying under the caps. The issue goes in the repo of the
+    wrapper (og-utils for its tools), else the repo that uses the service, labelled `third-party-limits`. Look for an
+    open one for that service first and add a comment to it instead of opening another. What's found goes in that
+    repo's `THIRD-PARTY.md` entry for the service (rule 11) and, for a tool, in OG-Spec's
+    [Which tool for what](https://github.com/owengerig/OG-Spec/blob/main/docs/TOOLS.md).
 
 How building, versions, store releases, tags and rebuilding work: project-default-unity's `docs/RELEASING.md`.
