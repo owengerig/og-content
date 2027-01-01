@@ -137,7 +137,9 @@ The same rules are in every OG Software repo and on OG-Spec's [Rules for Claude]
     job's results in `jobs\done` before telling Owen it worked.
     Queue it with og-utils' `og-job add <file.md>` where the chat can run scripts, and **tell Owen about the failed jobs
     it lists every time a job is queued** ("queued, but 3 jobs failed earlier: ..."); a chat that can only write files
-    reads `jobs\FAILED-JOBS.txt` after adding one (no such file: none failed). Ask him before `og-job retry` or `dismiss`.
+    reads `jobs\FAILED-JOBS.txt` after adding one (no such file: none failed).
+    **Retry a failed job without asking** (`og-job retry`), at most 3 times per job unless Owen asks for another number:
+    see why it failed and fix that first. After the third, tell him. Ask him before `og-job dismiss`.
 21. **These rules are kept in one place.** OG-Spec's [Rules for Claude](https://github.com/owengerig/OG-Spec/blob/main/docs/CLAUDE-RULES.md)
     holds them, with the names section. When a rule changes (Owen's new decision, or a change he asks for), update
     that page and the rules section of every repo's `CLAUDE.md` in the same chat, with a pull request in each (StoryHub:
